@@ -1,6 +1,6 @@
 @include('clients.blocks.header')
 <style>
-    .blog-item .content h5 {
+    .product_content{
     display: -webkit-box;        /* Hiển thị dạng box dọc */
     -webkit-line-clamp: 2;       /* Giới hạn 2 dòng */
     -webkit-box-orient: vertical; /* Chiều dọc */
@@ -28,7 +28,7 @@
                             <ul class="blog-meta">
                                 <li><i class="fas fa-money-bill"></i>{{ $pro->product_price }}<span> VNĐ</span></li>
                             </ul>
-                            <p>{{ $pro->product_content }}</p>
+                            <p class="product_content">{{ $pro->product_content }}</p>
 
                             <a href="{{ URL::to('/contact/#nhay') }}" class="btn readon2 orange-transparent">
                                 Đăng Ký

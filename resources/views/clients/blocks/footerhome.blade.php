@@ -1,4 +1,36 @@
 <!-- ================= Footer Area Start ================= -->
+<style>
+    /* Footer Logo */
+.footer-logo {
+    text-align: left; /* căn giữa logo */
+    margin-bottom: 20px;
+}
+
+.footer-logo img {
+    max-width: 180px; /* giới hạn kích thước logo */
+    height: auto;      /* giữ tỉ lệ */
+    display: inline-block;
+    transition: transform 0.3s ease; /* hiệu ứng hover */
+}
+
+.footer-logo img:hover {
+    transform: scale(1.05); /* zoom nhẹ khi hover */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .footer-logo img {
+        max-width: 140px;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-logo img {
+        max-width: 120px;
+    }
+}
+
+</style>
 <footer class="main-footer bgs-cover overlay rel z-1 pb-25">
     <div class="container">
         <!-- Footer Top -->
