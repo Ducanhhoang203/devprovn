@@ -13,7 +13,7 @@ margin-left: 15%;
             <tr>
               <th>ID</th>
               <th>logo</th>
-              <th>Mô tả</th>
+         
               <th>slogan</th>
 
     
@@ -26,7 +26,7 @@ margin-left: 15%;
               <tr>
                     <td>{{ $ft->id }}</td>
                 <td><img src="{{ $ft->logo_path }}" alt="" height="100" width="100"></td>
-                <td>{{ $ft->description_text}}</td>
+      
                 <td>{{ $ft->slogan_text}}</td>
 
                 

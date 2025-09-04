@@ -1,5 +1,17 @@
 @include('clients.blocks.header')
+<style>
+    .blog-item .content h5 {
+    display: -webkit-box;        /* Hiển thị dạng box dọc */
+    -webkit-line-clamp: 2;       /* Giới hạn 2 dòng */
+    -webkit-box-orient: vertical; /* Chiều dọc */
+    overflow: hidden;            /* Ẩn phần thừa */
+    text-overflow: ellipsis;     /* Hiển thị dấu ba chấm */
+    line-height: 1.4em;          /* Chiều cao dòng, tùy chỉnh */
+    max-height: 2.8em;           /* 2 dòng x line-height */
+    margin-bottom: 10px;
+}
 
+</style>
 <!-- Blog List Area start -->
 <section class="blog-list-page py-100 rel z-1">
     <div class="container">
@@ -12,7 +24,7 @@
                         </div>
                         <div class="content">
                             <a href="{{ URL::to('/chitietkhoahoc/'.$pro->product_id) }}" class="category">{{ $pro->product_name }}</a>
-                            <h5>{{ $pro->product_desc }}</h5>
+                            <h5 >{{ $pro->product_desc }}</h5>
                             <ul class="blog-meta">
                                 <li><i class="fas fa-money-bill"></i>{{ $pro->product_price }}<span> VNĐ</span></li>
                             </ul>
@@ -63,7 +75,7 @@
                                         <img src="{{ asset('uploads/product/'.$pro->product_image) }}" alt="News">
                                     </div>
                                     <div class="content">
-                                        <h6><a href="{{ URL::to('/chitietkhoahoc/'.$pro->product_id) }}">{{ $pro->product_desc }}</a></h6>
+                                        <h6><a href="{{ URL::to('/chitietkhoahoc/'.$pro->product_id) }}">{{ $pro->product_name }}</a></h6>
                                         <span class="date"><i class=""></i> {{ $pro->product_price }} VNĐ</span>
                                     </div>
                                 </li>

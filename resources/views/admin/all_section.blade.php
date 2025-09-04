@@ -18,7 +18,7 @@
               <th>Image Main</th>
               <th>Description</th>
               <th>Experience Years</th>
-              <th>Popular Destinations</th>
+          
               <th>Satisfied Clients</th>
               <th>Shapes</th>
               <th colspan="2">Hành động</th>
@@ -38,7 +38,7 @@
                 </td>
                 <td>{{ Str::limit($section->description, 100) }}</td>
                 <td>{{ $section->experience_years }}</td>
-                <td>{{ $section->popular_destinations }}</td>
+               
                 <td>{{ $section->satisfied_clients }}</td>
                 <td>
                   @if($section->shapes)

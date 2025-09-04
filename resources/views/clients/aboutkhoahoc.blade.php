@@ -1,5 +1,15 @@
 @include('clients.blocks.header')
-
+<style>
+     .product_desc {
+    display: -webkit-box;          /* Tạo box flex theo chiều dọc */
+    -webkit-line-clamp: 2;         /* Giới hạn 2 dòng */
+    -webkit-box-orient: vertical;  /* Chiều dọc */
+    overflow: hidden;              /* Ẩn phần tràn */
+    text-overflow: ellipsis;       /* Hiển thị dấu ba chấm */
+    line-height: 1.5em;            /* Chiều cao dòng (có thể chỉnh) */
+    max-height: 3em;               /* 2 dòng x line-height */
+}
+</style>
 <section class="tour-list-page py-100 rel z-1">
     <div class="container">
         <div class="row">
@@ -79,7 +89,7 @@
                                 {{ $pro->product_name }}
                             </a>
                         </h5>
-                        <p>{{ $pro->product_desc }}</p>
+                        <p class="product_desc">{{ $pro->product_desc }}</p>
                         <div class="destination-footer">
                             <span class="price">{{ number_format($pro->product_price) }} VNĐ</span>
                             <a href="{{ URL::to('/contact/#nhay' . $pro->product_id) }}" class="theme-btn style-two style-three">

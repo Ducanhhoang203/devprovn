@@ -4985,6 +4985,8 @@ h6, .h6, blockquote {
       line-height: 35px; }
       .tour-grid-wrap .tour-grid.destination-item .content .destination-footer .theme-btn.style-three i {
         margin-left: 0; }
+       
+
 
 /* Tour Details */
 @media only screen and (min-width: 576px) {
@@ -8781,6 +8783,18 @@ margin-left: 20%;
 .tt{
   text-align: center;
 }
+.team-item .content span {
+    display: -webkit-box;       /* tạo khung flexbox theo chiều dọc */
+    -webkit-line-clamp: 2;      /* giới hạn số dòng hiển thị */
+    -webkit-box-orient: vertical;
+    overflow: hidden;           /* ẩn phần tràn */
+    text-overflow: ellipsis;    /* hiển thị dấu "..." */
+    word-wrap: break-word;      /* xuống dòng khi quá dài */
+    line-height: 1.4em;         /* khoảng cách dòng */
+    max-height: 2.8em;          /* bằng line-height * số dòng */
+}
+
+
 
 
 

@@ -1,6 +1,14 @@
 @include('clients.blocks.header')
        
-
+<style>
+    .product-desc {
+    display: -webkit-box;        /* Tạo box flex theo chiều dọc */
+    -webkit-line-clamp: 2;       /* Giới hạn 2 dòng */
+    -webkit-box-orient: vertical; /* Chiều dọc */
+    overflow: hidden;            /* Ẩn phần tràn */
+    text-overflow: ellipsis;     /* Dấu ba chấm */
+}
+</style>
         <!--Form Back Drop-->
         <div class="form-back-drop"></div>
         
@@ -76,7 +84,7 @@
                                     </div>
                                 </div>
                                 <h5><a href="{{ URL::to('/chitietkhoahoc/'.$pro->product_id) }}"> {{ $pro->product_name }}</a></h5>
-                                <p>{{$pro->product_desc }}</p>
+                                <p class="product-desc">{{$pro->product_desc }}</p>
                               
                                 <div class="destination-footer">
                                     <span class="price"><span>{{ $pro->product_price }}</span>/VNĐ</span>

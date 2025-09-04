@@ -14,7 +14,7 @@ margin-left: 15%;
               <th>ID</th>
               <th>Tên danh mục</th>
               <th>Trạng thái</th>
-              <th>Mô tả</th>
+           
               <th colspan="2">Hành động</th>
             </tr>
           </thead>
@@ -30,7 +30,7 @@ margin-left: 15%;
                     <span class="badge badge-success">Hiện</span>
                   @endif
                 </td>
-                <td>{{ $cate_pro->catgory_desc }}</td>
+            
                 <td>
                   <a href="{{ URL::to('/edit-cartegory-product/' . $cate_pro->catgory_id) }}" class="btn btn-primary btn-sm">Sửa</a>
                 </td>

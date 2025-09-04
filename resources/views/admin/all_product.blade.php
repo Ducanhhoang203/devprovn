@@ -18,8 +18,8 @@ margin-left: 15%;
               <th>Danh mục</th>
               <th>Khóa học</th>
               <th>Trang thái</th>
-              <th>Mô tả</th>
-              <th>Nội dung </th>
+           
+     
 
    
 
@@ -43,8 +43,8 @@ margin-left: 15%;
                     <span class="badge badge-success">Hiện</span>
                   @endif
                 </td>
-                <td>{{ $product_pro->product_desc }}</td>
-                <td>{{ $product_pro->product_content }}</td>
+           
+     
                 <td>
                   <a href="{{ URL::to('/edit-product/' . $product_pro->product_id) }}" class="btn btn-primary btn-sm">Sửa</a>
                 </td>

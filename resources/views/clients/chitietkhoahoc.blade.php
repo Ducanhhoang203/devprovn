@@ -4,6 +4,148 @@
     .margin-top {
         margin-top: 20px;
     }
+    .course-overview .inner-box p {
+    word-wrap: break-word;       /* xuống dòng khi từ dài */
+    overflow-wrap: break-word;   /* tương tự */
+    white-space: normal;         /* cho phép xuống dòng bình thường */
+    max-width: 100%;             /* không vượt quá container */
+}
+.course-overview .inner-box {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    font-size: 16px;
+    line-height: 1.7;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    margin: 0;
+    padding: 0;
+}
+
+/* Heading Markdown */
+.course-overview .inner-box h1,
+.course-overview .inner-box h2,
+.course-overview .inner-box h3,
+.course-overview .inner-box h4,
+.course-overview .inner-box h5,
+.course-overview .inner-box h6 {
+    margin: 1.5em 0 0.8em 0;
+    font-weight: 600;
+    line-height: 1.3;
+    color: #222;
+}
+
+/* Heading Markdown - cỡ nhỏ hơn */
+.course-overview .inner-box h1 { font-size: 20px; }
+.course-overview .inner-box h2 { font-size: 18px; }
+.course-overview .inner-box h3 { font-size: 16px; }
+.course-overview .inner-box h4 { font-size: 14px; }
+.course-overview .inner-box h5 { font-size: 13px; }
+.course-overview .inner-box h6 { font-size: 12px; }
+
+
+/* Paragraphs */
+.course-overview .inner-box p {
+    margin: 0 0 1em 0;
+}
+
+/* Lists */
+.course-overview .inner-box ul,
+.course-overview .inner-box ol {
+    margin: 0 0 1em 1.5em;
+    padding: 0;
+}
+
+.course-overview .inner-box ul li,
+.course-overview .inner-box ol li {
+    margin-bottom: 0.5em;
+}
+
+/* Blockquote */
+.course-overview .inner-box blockquote {
+    border-left: 4px solid #d1d5db;
+    background-color: #f9f9f9;
+    padding: 0.8em 1em;
+    margin: 1em 0;
+    color: #555;
+    font-style: italic;
+    border-radius: 4px;
+}
+
+/* Links */
+.course-overview .inner-box a {
+    color: #1a73e8;
+    text-decoration: underline;
+}
+
+.course-overview .inner-box a:hover {
+    color: #0c47b7;
+}
+
+/* Images */
+.course-overview .inner-box img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 1em 0;
+    border-radius: 6px;
+}
+
+/* Code inline */
+.course-overview .inner-box code {
+    background-color: #f5f5f5;
+    padding: 0.2em 0.4em;
+    border-radius: 4px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.95em;
+}
+
+/* Code block */
+.course-overview .inner-box pre {
+    background-color: #f5f5f5;
+    padding: 1em;
+    overflow-x: auto;
+    border-radius: 6px;
+    margin: 1em 0;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.95em;
+}
+
+/* Tables */
+.course-overview .inner-box table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 1em;
+}
+
+.course-overview .inner-box th,
+.course-overview .inner-box td {
+    border: 1px solid #ddd;
+    padding: 0.5em 1em;
+    text-align: left;
+}
+
+.course-overview .inner-box th {
+    background-color: #f0f0f0;
+    font-weight: 600;
+}
+
+/* Horizontal rules */
+.course-overview .inner-box hr {
+    border: none;
+    border-top: 2px solid #eee;
+    margin: 2em 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .course-overview .inner-box {
+        font-size: 15px;
+    }
+    .course-overview .inner-box h1 { font-size: 22px; }
+    .course-overview .inner-box h2 { font-size: 20px; }
+    .course-overview .inner-box h3 { font-size: 18px; }
+}
+
 </style>
 
 <section class="intro-section gray-bg pt-94 pb-100 md-pt-64 md-pb-70 margin-top">
@@ -38,11 +180,11 @@
                             <div class="content white-bg pt-30">
                                 <div class="course-overview">
                                     <div class="inner-box">
-                                        @foreach ($product as $key =>$pro)
-                                            <h4>{{ $pro->product_name }}</h4>
-                                            <p>{{ $pro->product_desc }}</p>
-                                            <p>{{ $pro->product_content }}</p>
-                                        @endforeach
+                                       
+                                            <h4>{{ $product->product_name }}</h4>
+                                 
+                                            <p>{!! $product->product_content_html !!}</p>
+                                 
                                     </div>
                                 </div>
                             </div>
@@ -168,8 +310,6 @@
         </div>
     </div>
 </div>
-
-
         </div>
     </div>
 </section>

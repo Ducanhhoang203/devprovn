@@ -68,8 +68,7 @@
               <th>ID</th>
               <th>Tiêu đề bài viết* </th>
               <th>Mở đầu  </th>
-              <th>Nội dung bài viết  </th>
-              <th>Tóm tắt</th>
+            
               <th>Ảnh chính bài viết*</th>
               <th>Ảnh phụ 1 bài viết*</th>
               <th>Ảnh phụ 2 bài viết*</th>
@@ -89,8 +88,7 @@
                 <td>{{ $posts->id }}</td>
                 <td>{{ $posts->Baiviet_title }}</td>
                 <td>{{ $posts->Baiviet_slug }}</td>
-                <td>{{ $posts->Baiviet_content }}</td>
-                <td>{{ $posts->Baiviet_excerpt }}</td>
+        
                 <td><img src="uploads/posts/{{ $posts->Baiviet_image_main}}" alt="" height="100"width="150"></td>
                 <td><img src="uploads/posts/{{ $posts->Baiviet_image_extra1}}" alt="" height="100"width="150"></td>
                 <td><img src="uploads/posts/{{ $posts->Baiviet_image_extra2}}" alt="" height="100"width="150"></td>

@@ -13,7 +13,7 @@ margin-left: 15%;
             <tr>
               <th>ID</th>
               <th>Tên chương trình</th>
-              <th>Nội dung chương trình</th>
+      
               <th>Khóa học </th>
             <th></th>
               <th colspan="2">Hành động</th>
@@ -24,7 +24,7 @@ margin-left: 15%;
               <tr>
                 <td>{{ $chitiet->curriculums_id }}</td>
                 <td>{{ $chitiet->curriculums_title }}</td>
-                <td>{{ $chitiet->curriculums_content }}</td>
+     
 
                 <td>{{ $chitiet->product_name }}</td>
                 

@@ -7,6 +7,7 @@ use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Redirect;
 use Illuminate\Support\Facades\Session;
 use App\Models\Product;
+use League\CommonMark\CommonMarkConverter;
 
 class ProductController extends Controller
 {
@@ -183,29 +184,36 @@ class ProductController extends Controller
     }
 
     public function detail_product($product_id)
-    {
-        $product = DB::table('tbl_product')
-            ->join('tbl_category_product', 'tbl_category_product.catgory_id', '=', 'tbl_product.category_id')
-            ->join('tbl_brand', 'tbl_brand.brand_id', '=', 'tbl_product.brand_id')
-            ->where('tbl_product.product_id', $product_id)
-            ->get();
+{
+    $product = DB::table('tbl_product')
+    ->join('tbl_category_product', 'tbl_category_product.catgory_id', '=', 'tbl_product.category_id')
+    ->join('tbl_brand', 'tbl_brand.brand_id', '=', 'tbl_product.brand_id')
+    ->where('tbl_product.product_id', $product_id)
+  
+    ->first(); // dùng first() thay vì get()
 
-        if (!$product) {
-            Session::put('message', 'Không tìm thấy sản phẩm!');
-            return Redirect::to('/');
-        }
 
-        $curriculums = DB::table('tbl_curriculums')->where('product_id', $product_id)->get();
-        $instructors = DB::table('tbl_instructors')->where('product_id', $product_id)->get();
-        $faqs = DB::table('tbl_faqschitiet')->where('product_id', $product_id)->get();
-$reviews = DB::table('tbl_review')
-    ->where('product_id', $product_id)
-    ->where('reviews_start', 1) // chỉ lấy review đang hiển thị
-    ->get();
-
-        $instructors3 = DB::table('tbl_instructors')->where('product_id', $product_id)->first();
-
-        $title = "Trang Chi Tiết";
-        return view('clients.chitietkhoahoc', compact('title', 'product', 'curriculums', 'instructors', 'faqs', 'reviews', 'instructors3'));
+    if (!$product) {
+        Session::put('message', 'Không tìm thấy sản phẩm!');
+        return Redirect::to('/');
     }
+
+    // Chuyển Markdown sang HTML
+   $converter = new CommonMarkConverter();
+$product->product_content_html = $converter->convert($product->product_content);
+
+
+    // Các bảng khác
+    $curriculums = DB::table('tbl_curriculums')->where('product_id', $product_id)->get();
+    $instructors = DB::table('tbl_instructors')->where('product_id', $product_id)->get();
+    $faqs = DB::table('tbl_faqschitiet')->where('product_id', $product_id)->get();
+    $reviews = DB::table('tbl_review')
+        ->where('product_id', $product_id)
+        ->where('reviews_start', 1)
+        ->get();
+    $instructors3 = DB::table('tbl_instructors')->where('product_id', $product_id)->first();
+
+    $title = "Trang Chi Tiết";
+    return view('clients.chitietkhoahoc', compact('title', 'product', 'curriculums', 'instructors', 'faqs', 'reviews', 'instructors3'));
+}
 }

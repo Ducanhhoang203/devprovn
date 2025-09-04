@@ -1,15 +1,19 @@
 @include('clients.blocks.headerhome')
         <!--Form Back Drop-->
-     
-        
-        <!-- Hidden Sidebar -->
-        
-        <!--End Hidden Sidebar -->
-       
-        
-    
-        
-        
+ <style>
+    .destination-item .content span {
+    display: -webkit-box;         /* hiển thị dạng box */
+    -webkit-line-clamp: 2;        /* giới hạn 2 dòng */
+    -webkit-box-orient: vertical; /* hướng box theo chiều dọc */
+    overflow: hidden;              /* ẩn phần thừa */
+    text-overflow: ellipsis;       /* hiển thị dấu ... */
+    line-height: 1.4em;            /* khoảng cách dòng */
+    max-height: 2.8em;             /* 2 dòng x 1.4em */
+ 
+
+}
+
+ </style>
         <!-- Destinations Area start -->
         <section class="destinations-area bgc-black pt-100 pb-70 rel z-1">
             <div class="container-fluid">
@@ -32,7 +36,7 @@
                              <div class="content">
 
                                 <h5><a href="{{ URL::to('/chitietkhoahoc/'.$pro->product_id) }}">{{$pro->product_name }}</a></h5>
-                                <span>{{ $pro->product_content }}</span>
+                                <span>{{ $pro->product_desc }}</span>
                             </div>
                             <div class="destination-footer">
                                 <span class="price">{{ number_format($pro->product_price).' '.('VNĐ') }} </span>
@@ -119,7 +123,7 @@
                         <div class="col-lg-12">
                             <div class="section-title text-center counter-text-wrap mb-70" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
                                 <h2>Những sự kiện</h2>
-                                <p>sự kiện mới </p>
+                              
                             </div>
                         </div>
                     </div>
@@ -133,7 +137,7 @@
                                         <img src="{{$eva->image }}" alt="Destination">
                                     </div>
                                     <div class="content">
-                                    <h6><a href="{{ URL::to('/event') }}">{{ $eva->category }}</a></h6>
+                                    <h6><a href="{{ URL::to('/event') }}">{{ $eva->title }}</a></h6>
                                    
                                     <a href="{{ URL::to('/event') }}" class="more"><i class="fas fa-chevron-right"></i></a>
                                 </div>
@@ -164,7 +168,6 @@
                         <div class="blog-item" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
                             <div class="content">
                                 <a href="{{ URL::to('/chitietkhoahoc/'.$new_pro->product_id) }}" class="category">{{ $new_pro->product_name }}</a>
-                                <h5><a href="{{ URL::to('/chitietkhoahoc/'.$new_pro->product_id) }}">{{ $new_pro->product_desc }} </a></h5>
                                 <ul class="blog-meta">
                                    
                                     <li><i class="far fa-money-bill"></i>{{ $new_pro->product_price }} VNĐ</li>

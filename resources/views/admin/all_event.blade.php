@@ -14,7 +14,7 @@ margin-left: 15%;
               <th>ID</th>
               <th>Title</th>
               <th>image </th>
-              <th>Mô tả </th>
+           
 
     
 
@@ -27,7 +27,7 @@ margin-left: 15%;
                     <td>{{ $eve->id }}</td>
                 <td>{{ $eve->title }}</td>
                 <td><img src="{{ $eve->image }}" alt="" height="100" width="100"></td>
-                <td>{{ $eve->category}}</td>
+
 
 
                 
