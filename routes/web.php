@@ -66,7 +66,7 @@ route::post('/save-product',[ProductController::class,'save_product'])->name('sa
 Route::get('/edit-product/{id}',[ProductController::class, 'edit_product'])->name('edit_product')->middleware('auth:admin');
 Route::post('/update-product/{id}',[ProductController::class, 'update_product'])->name('update-product')->middleware('auth:admin');
 Route::get('/delete-product/{id}',[ProductController::class, 'delete_product'])->name('delete-product')->middleware('auth:admin');
-route::get('/abouttwo',[AboutController::class,'index'])->name('abouttwo');
+route::get('/lophoclaptrinh',[AboutController::class,'index'])->name('abouttwo');
 //giang viên
 route::get('/add-student',[StudentController::class,'add_student'])->name('add-student')->middleware('auth:admin'); 
 route::get('/all-student',[StudentController::class,'all_student'])->name('all-student')->middleware('auth:admin'); 
@@ -75,7 +75,7 @@ Route::get('/edit-student/{id}',[StudentController::class, 'edit_student'])->nam
 Route::post('/update-student/{id}',[StudentController::class, 'update_student'])->name('update-student')->middleware('auth:admin');
 Route::get('/delete-student/{id}',[StudentController::class, 'delete_student'])->name('delete-student')->middleware('auth:admin');
 //chitietkhoahoc
-Route::get('/chitietkhoahoc/{product_id}', [ProductController::class, 'detail_product'])->name('chitiet');
+Route::get('/courses/{slug}', [ProductController::class, 'detail_product_by_slug'])->name('chitiet');
 Route::get('/add-chitietkhoahoc',[ChitietkhoahocController::class,'add_chitietkhoahoc'])->name('add-chitietkhoahoc')->middleware('auth:admin');
 route::get('/all-chitietkhoahoc',[ChitietkhoahocController::class,'all_chitietkhoahoc'])->name('all-chitietkhoahoc')->middleware('auth:admin'); 
 route::post('/save-chitietkhoahoc',[ChitietkhoahocController::class,'save_chitietkhoahoc'])->name('save-chitietkhoahoc')->middleware('auth:admin');
@@ -83,15 +83,15 @@ Route::get('/edit-chitietkhoahoc/{id}',[ChitietkhoahocController::class, 'edit_c
 Route::post('/update-chitietkhoahoc/{id}',[ChitietkhoahocController::class, 'update_chitietkhoahoc'])->name('update-chitietkhoahoc')->middleware('auth:admin');
 Route::get('/delete-chitietkhoahoc/{id}',[ChitietkhoahocController::class, 'delete_chitietkhoahoc'])->name('delete-chitietkhoahoc')->middleware('auth:admin');
 // web tinh chua co backend
-route::get('/about',[aboutController::class,'About1'])->name('about');
+route::get('/DevProedu',[aboutController::class,'About1'])->name('about');
 Route::get('/courses',[CoursesController::class,'add_courses']);
-route::get('/faq',[FaqController::class,'index'])->name('faq');
+route::get('/hoidap',[FaqController::class,'index'])->name('faq');
 route::get('/event',[EventController::class,'index'])->name('Event');
 route::get('/gallery',[galleryController::class,'index'])->name('gallery');
 route::get('/hocvien',[galleryhocvienController::class,'index'])->name('galleryhocvien');
 route::get('/blogs',[blogsController::class,'index'])->name('blogs');
 route::get('/blogsider',[BlogssiderController::class,'add_blogsider'])->name('blogsider');
-route::get('/contact',[ContacController::class,'index'])->name('contact');
+route::get('/lienhedevpro',[ContacController::class,'index'])->name('contact');
 route::get('/Formdk',[formdk::class,'index'])->name('formdk');
 route::get('/formsummit',[SummitController::class,'index'])->name('formsummit');
 // quản lý giảng viên
@@ -125,7 +125,8 @@ route::post('/save-baiviet',[Baivietcontroller::class,'save_baiviet']
 Route::get('/edit-baiviet/{id}',[Baivietcontroller::class, 'edit_baiviet'])->name('edit-baiviet')->middleware('auth:admin');
 Route::post('/upload-baiviet/{id}',[Baivietcontroller::class, 'upload_baiviet'])->name('upload-baiviet')->middleware('auth:admin');
 Route::get('/delete-baiviet/{id}',[Baivietcontroller::class, 'delete_baiviet'])->name('delete-baiviet')->middleware('auth:admin');
-Route::get('/chitietbaiviet/{id}',[Baivietcontroller::class ,'chitietbaiviet'])->name('chitietbaiviet');
+Route::get('/baiviet/{baiviet_slug}', [BaivietController::class, 'chitietbaiviet_by_slug'])->name('chitietbaiviet');
+
 //trang cau hoi
 Route::get('/add-faqct',[faqct::class,'add_faqct'])->name('add-faqct')->middleware('auth:admin');
 route::get('/all-faqct',[faqct::class,'all_faqct'])->name('all.faqct')->middleware('auth:admin'); 
@@ -141,8 +142,8 @@ Route::get('/edit-event/{id}',[EventsController::class, 'edit_event'])->name('ed
 Route::post('/update-event/{id}',[EventsController::class, 'update_event'])->name('upload-event')->middleware('auth:admin');
 Route::get('/delete-event/{id}',[EventsController::class, 'delete_event'])->name('event-faqct')->middleware('auth:admin');
 Route::get('/blogs/search', [blogsController::class, 'search'])->name('blogs.search');
-Route::get('/contact', [ContacController::class, 'index'])->name('contact.form');
-Route::post('/contact/send', [ContacController::class, 'send'])->name('contact.send');
+Route::get('/lienhedevpro', [ContacController::class, 'index'])->name('contact.form');
+Route::post('/lienhedevpro/send', [ContacController::class, 'send'])->name('contact.send');
 // trang section
 
 //trang cau hoi

@@ -20,7 +20,7 @@
                             
                             
                             <div class="widget widget-activity" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
-                                <h6 class="widget-title">Danh mục</h6>
+                                <h6 class="widget-title">DevPro Danh mục</h6>
                                 @foreach ($category as $key =>$cate)
                                     
                               
@@ -154,12 +154,12 @@
                                         <i class="fas fa-star"></i>
                                     </div>
                                 </div>
-                                <h5><a href="{{ URL::to('/chitietkhoahoc/'.$pro->product_id) }}">{{ $pro->product_name }}</a></h5>
+                                <h5><a href="{{ url('/courses/'.$pro->slug) }}">{{ $pro->product_name }}</a></h5>
                                 <p class="product_desc">{{ $pro->product_desc }}</p>
                                 
                                 <div class="destination-footer">
                                     <span class="price"><span>{{ number_format($pro->product_price).' '.'VNĐ' }}</span></span>
-                                    <a href="{{ URl::to('/contact/#nhay') }}" class="theme-btn style-two style-three">
+                                    <a href="{{ URl::to('/lienhedevpro/#nhay') }}" class="theme-btn style-two style-three">
                                         <span data-hover="Đăng ký ">Đăng Ký </span>
                                         <i class="fal fa-arrow-right"></i>
                                     </a>

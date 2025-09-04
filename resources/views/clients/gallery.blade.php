@@ -13,11 +13,11 @@
                         <div class="gallery-two-item" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50" data-aos-delay="100">
                             <div class="image">
                               <img src="{{ asset('uploads/posts/' . $baiviet->Baiviet_image_main) }}" alt="Gallery">
-                                <a href="{{ URL::to('/chitietbaiviet/'.$baiviet->id) }}" class="link"><i class="fal fa-arrow-right"></i></a>
+                                <a href="{{ URL::to('/baiviet/'.$baiviet->Baiviet_slug ) }}" class="link"><i class="fal fa-arrow-right"></i></a>
                             </div>
                              <div class="content">
                                 <span class="category">{{ $baiviet->Baiviet_slug  }}</span>
-                                <h5><a href="{{ URL::to('/chitietbaiviet/'.$baiviet->id) }}">{{ $baiviet->Baiviet_title }}</a></h5>
+                                <h5><a href="{{ URL::to('/viet/'.$baiviet->Baiviet_slug ) }}">{{ $baiviet->Baiviet_title }}</a></h5>
                             </div>
                         </div>
                     </div>

@@ -23,16 +23,16 @@
                             <img src="{{ asset('uploads/product/'.$pro->product_image) }}" alt="Blog">
                         </div>
                         <div class="content">
-                            <a href="{{ URL::to('/chitietkhoahoc/'.$pro->product_id) }}" class="category">{{ $pro->product_name }}</a>
+                            <a href="{{ url('/courses/'.$pro->slug) }}" class="category">{{ $pro->product_name }}</a>
                             <h5 >{{ $pro->product_desc }}</h5>
                             <ul class="blog-meta">
                                 <li><i class="fas fa-money-bill"></i>{{ $pro->product_price }}<span> VNĐ</span></li>
                             </ul>
                             <p class="product_content">{{ $pro->product_content }}</p>
 
-                            <a href="{{ URL::to('/contact/#nhay') }}" class="btn readon2 orange-transparent">
-                                Đăng Ký
-                                <span data-hover="Đăng ký ">bấm vào xem </span>
+                            <a href="{{ URL::to('/lienhedevpro/#nhay') }}" class="btn readon2 orange-transparent">
+                          
+                                <span >Đăng Ký</span>
                                 <i class="fal fa-arrow-right"></i>
                             </a>
                         </div>
@@ -75,7 +75,7 @@
                                         <img src="{{ asset('uploads/product/'.$pro->product_image) }}" alt="News">
                                     </div>
                                     <div class="content">
-                                        <h6><a href="{{ URL::to('/chitietkhoahoc/'.$pro->product_id) }}">{{ $pro->product_name }}</a></h6>
+                                        <h6><a href="{{ url('/courses/'.$pro->slug) }}">{{ $pro->product_name }}</a></h6>
                                         <span class="date"><i class=""></i> {{ $pro->product_price }} VNĐ</span>
                                     </div>
                                 </li>

@@ -10,6 +10,16 @@
     .alight-top {
         margin-top: 20px;
     }
+    .product-desc {
+    display: -webkit-box;
+    -webkit-line-clamp: 4;   /* Giới hạn 4 dòng */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 1.5em;      /* chiều cao mỗi dòng */
+    max-height: 6em;         /* 4 dòng x 1.5em */
+}
+
 </style>
 
 <!-- About Area Start -->
@@ -40,7 +50,7 @@
                                 <li>Hỗ trợ 24/7</li>
                                 <li>Các Khóa học chất lượng cao</li>
                             </ul>
-                            <a href="{{ URL::to('/contact/#nhay') }}" class="theme-btn style-three mt-30">
+                            <a href="{{ URL::to('/lienhedevpro/#nhay') }}" class="theme-btn style-three mt-30">
                                 <span data-hover="Đăng ký ngay">Đăng ký ngay</span>
                                 <i class="fal fa-arrow-right"></i>
                             </a>
@@ -59,7 +69,7 @@
         <div class="row justify-content-center">
             <div class="col-lg-12">
                 <div class="section-title text-center counter-text-wrap mb-50" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
-                    <h2>Danh sách giáo viên</h2>
+                    <h2> Giảng Viên - Cố Vấn Giảng Dạy</h2>
                 </div>
             </div>
         </div>
@@ -93,7 +103,7 @@
     <div class="container">
         <div class="section-title text-center text-white counter-text-wrap mb-50" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
  
-            <p>Các khóa học mới nhất </p>
+            <p>Các Khóa Học Mới Nhất </p>
         </div>
         <div class="row">
         
@@ -102,8 +112,8 @@
                 <div class="feature-item style-two">
                     <div class="icon"><i class="flaticon-booking"></i></div>
                     <div class="content">
-                        <h5><a href="{{ URL::to('/chitietkhoahoc/'.$pro->product_id) }}">{{ $pro->product_name }}</a></h5>
-                        <p>
+                        <h5><a href="{{ url('/courses/'.$pro->slug) }}">{{ $pro->product_name }}</a></h5>
+                        <p class="product-desc">
                             {{ $pro->product_desc }}
                         </p>
                     </div>
@@ -142,7 +152,7 @@
     <div class="container alight-top">
         <div class="client-logo-wrap pt-60 pb-55">
             <div class="text-center mb-40" data-aos="zoom-in" data-aos-duration="1500" data-aos-offset="50">
-                <h6>We’re recommended by:</h6>
+                <h6>DevPro Edu – Học Để Làm</h6>
             </div>
             
             </div>

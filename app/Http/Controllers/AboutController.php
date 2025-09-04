@@ -24,7 +24,7 @@ class AboutController extends Controller
         ->orderBy('brand_id', 'desc')
         ->get();
 
-    $title = "Trang About two";
+    $title = "lophoclaptrinh";
     // $all_product = DB::table('tbl_product')
     //     ->join('tbl_category_product', 'tbl_category_product.catgory_id', '=', 'tbl_product.category_id')
     //     ->join('tbl_brand', 'tbl_brand.brand_id', '=', 'tbl_product.brand_id')
@@ -43,7 +43,7 @@ class AboutController extends Controller
         
 }
  public function About1(){
-    $title =' Trang about ';
+    $title ='DevPro Edu';
     $instructors = DB::table('tbl_instructors')->orderBy('instructors_id','desc')->get();
     $product = DB::table('tbl_product')->orderBy('product_id','desc')->limit(4)->get();
 

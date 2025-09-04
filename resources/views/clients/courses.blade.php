@@ -70,7 +70,7 @@
                             <div class="image">
                                 <span class="badge bgc-primary">{{ $pro->brand_name }}</span>
                                 <a href="#" class="heart"><i class="fas fa-heart"></i></a>
-                            <a href="{{ URL::to('/chitietkhoahoc/'.$pro->product_id) }}">    <img src="{{ asset('uploads/product/' . $pro->product_image)}}" alt="Tour List"></a>
+                            <a href="{{ url('/courses/'.$pro->slug) }}">    <img src="{{ asset('uploads/product/' . $pro->product_image)}}" alt="Tour List"></a>
                             </div>
                             <div class="content">
                                 <div class="destination-header">
@@ -83,12 +83,12 @@
                                         <i class="fas fa-star"></i>
                                     </div>
                                 </div>
-                                <h5><a href="{{ URL::to('/chitietkhoahoc/'.$pro->product_id) }}"> {{ $pro->product_name }}</a></h5>
+                                <h5><a href="{{ url('/courses/'.$pro->slug) }}"> {{ $pro->product_name }}</a></h5>
                                 <p class="product-desc">{{$pro->product_desc }}</p>
                               
                                 <div class="destination-footer">
                                     <span class="price"><span>{{ $pro->product_price }}</span>/VNĐ</span>
-                                    <a href="{{ URl::to('/contact/#nhay') }}" class="theme-btn style-two style-three">
+                                    <a href="{{ URl::to('/lienhedevpro/#nhay') }}" class="theme-btn style-two style-three">
                                         <span data-hover="đăng ký ngay ">đăng ký ngay </span>
                                         <i class="fal fa-arrow-right"></i>
                                     </a>

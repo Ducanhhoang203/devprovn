@@ -90,7 +90,7 @@
                         <ul class="list-style-three">
                             @foreach ($product_ft as $pro)
                                 <li>
-                                    <a href="{{ url('/chitietkhoahoc/'.$pro->product_id) }}">{{ $pro->product_name }}</a>
+                                    <a href="{{ url('/courses/'.$pro->slug) }}</a>
                                 </li>
                             @endforeach
                         </ul>
@@ -106,7 +106,7 @@
                         <ul class="list-style-three">
                             @foreach ($posts_ft as $pt)
                                 <li>
-                                    <a href="{{ url('/chitietbaiviet/'.$pt->id) }}">{{ $pt->Baiviet_title }}</a>
+                                    <a href="{{ url('/baiviet/'.$pt->Baiviet_slug ) }}">{{ $pt->Baiviet_title }}</a>
                                 </li>
                             @endforeach
                         </ul>
@@ -133,7 +133,7 @@
                             <h5>Hỗ trợ & Giới thiệu</h5>
                         </div>
                         <ul class="list-style-three">
-                            <li><a href="{{ url('/contact') }}">Liên hệ</a></li>
+                            <li><a href="{{ url('/lienhedevpro') }}">Liên hệ</a></li>
                             <li><a href="{{ url('/') }}">Về chúng tôi</a></li>
                         </ul>
                     </div>

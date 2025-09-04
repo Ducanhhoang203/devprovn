@@ -14,7 +14,7 @@ class AboutTwoController extends Controller
      */
     public function index()
     {
-        $title ="AboutTwo";
+        $title ="DevPro Edu";
         return view('clients.aboutTwo',compact('title'));
     }
 

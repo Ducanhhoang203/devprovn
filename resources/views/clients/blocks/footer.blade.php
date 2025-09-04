@@ -23,7 +23,7 @@
                         </div>
                        <ul class="list-style-three">
                             @foreach ($product_ft as $key =>$pro)
-                                <li><a href="{{ URL::to('/chitietkhoahoc/'.$pro->product_id) }}">{{ $pro->product_name }}</a></li>
+                                <li><a href="{{ url('/courses/'.$pro->product_id) }}">{{ $pro->product_name }}</a></li>
                            @endforeach
                            
                         </ul>
@@ -36,7 +36,7 @@
                         </div>
                           <ul class="list-style-three">
                            @foreach ($posts_ft as $key =>$pt)
-                         <li><a href="{{ URL::to('/chitietbaiviet/'.$pt->id) }}">{{ $pt->Baiviet_title }}</a></li>
+                         <li><a href="{{ URL::to('/baiviet/'.$pt->Baiviet_slug ) }}">{{ $pt->Baiviet_title }}</a></li>
                          @endforeach
                         </ul>
                     </div>

@@ -176,30 +176,24 @@ class BaivietController extends Controller
     }
 
     // Chi tiết bài viết cho client
-   public function chitietbaiviet($id)
+  public function chitietbaiviet_by_slug($baiviet_slug)
 {
-    $title = "Trang bài viết chi tiết";
-
     $baiviet = DB::table('posts')
         ->leftJoin('tbl_category_product','tbl_category_product.catgory_id','=','posts.Baiviet_category')
-        ->where('posts.id',$id)
+        ->where('posts.Baiviet_slug', $baiviet_slug)
         ->first();
 
     if (!$baiviet) return redirect()->back()->with('error','Bài viết không tồn tại!');
 
-    $product = DB::table('tbl_product')
-        ->where('product_status',1)
-        ->orderBy('product_id','desc')
-        ->limit(3)
-        ->get();
+    $product = DB::table('tbl_product')->where('product_status',1)->orderBy('product_id','desc')->limit(3)->get();
 
-    // Khởi tạo CommonMark
     $converter = new CommonMarkConverter();
-
-    // Chuyển Markdown → HTML
     $baiviet->excerpt_html = $converter->convertToHtml($baiviet->Baiviet_excerpt);
     $baiviet->content_html = $converter->convertToHtml($baiviet->Baiviet_content);
 
+    $title = $baiviet->Baiviet_title;
+
     return view('clients.blogsider', compact('baiviet','title','product'));
 }
+
 }
