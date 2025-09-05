@@ -33,7 +33,7 @@
                 <div class="row justify-content-center">
                     <div class="col-lg-12">
                         <div class="section-title text-white text-center counter-text-wrap mb-70" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
-                           <h3>Khóa học nổi bật</h3>
+                           <h3>Khóa Học Nổi Bật</h3>
                         </div>
                     </div>
                 </div>

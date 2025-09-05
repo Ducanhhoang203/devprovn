@@ -24,7 +24,7 @@ class AboutController extends Controller
         ->orderBy('brand_id', 'desc')
         ->get();
 
-    $title = "lophoclaptrinh";
+    $title = "Lớp Học Lập Trình";
     // $all_product = DB::table('tbl_product')
     //     ->join('tbl_category_product', 'tbl_category_product.catgory_id', '=', 'tbl_product.category_id')
     //     ->join('tbl_brand', 'tbl_brand.brand_id', '=', 'tbl_product.brand_id')
