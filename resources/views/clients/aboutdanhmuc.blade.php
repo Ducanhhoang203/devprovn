@@ -122,7 +122,7 @@
 
                             </div>
                             <div class="sort-text mb-15 me-4">
-                                Khóa Học Mới
+                                Lớp Học Mới
                             </div>
                             
                         </div>
