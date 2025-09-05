@@ -137,7 +137,7 @@
                     <div class="row justify-content-center">
                         <div class="col-lg-12">
                             <div class="section-title text-center counter-text-wrap mb-70" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
-                                <h2>Những sự kiện</h2>
+                                <h2>Những Sự Kiện</h2>
                               
                             </div>
                         </div>
@@ -172,7 +172,7 @@
                 <div class="row justify-content-center">
                     <div class="col-lg-12">
                         <div class="section-title text-center counter-text-wrap mb-70" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
-                            <h2>Khóa học mới nhất</h2>
+                            <h2>Khóa Học Mới Nhất</h2>
                             
                         </div>
                     </div>
