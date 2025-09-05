@@ -38,7 +38,7 @@
                                         <img src="{{ asset('uploads/classes/'.$cls->class_image) }}" width="80">
                                     @endif
                                 </td>
-                                <td>{{ $cls->category_name ?? '' }}</td>
+                                <td>{{ $cls->catgory_name ?? '' }}</td>
                                 <td>{{ $cls->class_status == 1 ? 'Hiện' : 'Ẩn' }}</td>
                                 <td>
                                     <a href="{{ URL::to('edit-class/'.$cls->id) }}" class="btn btn-sm btn-primary">Sửa</a>
