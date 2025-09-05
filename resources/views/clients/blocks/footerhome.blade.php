@@ -2,7 +2,7 @@
 <style>
     /* Footer Logo */
 .footer-logo {
-    text-align: left; /* căn giữa logo */
+    text-align: left; /* căn logo */
     margin-bottom: 20px;
 }
 
@@ -29,8 +29,8 @@
         max-width: 120px;
     }
 }
-
 </style>
+
 <footer class="main-footer bgs-cover overlay rel z-1 pb-25">
     <div class="container">
         <!-- Footer Top -->
@@ -41,15 +41,14 @@
                     <div class="footer-widget footer-text">
                         <div class="footer-logo mb-25">
                             <a href="{{ url('/') }}">
-                             @if($footer_info2 && $footer_info2->logo_path)
-    <img src="{{ asset($footer_info2->logo_path) }}" alt="Logo">
-@else
-    <img src="{{ asset('uploads/default-logo.png') }}" alt="Logo">
-@endif
-
+                                @if(!empty($footer_info2) && $footer_info2->logo_path)
+                                    <img src="{{ asset($footer_info2->logo_path) }}" alt="Logo">
+                                @else
+                                    <img src="{{ asset('uploads/default-logo.png') }}" alt="Logo">
+                                @endif
                             </a>
                         </div>
-                <p>{{ $footer_info2->slogan_text ?? 'Slogan mặc định' }}</p>
+                        <p>{{ optional($footer_info2)->slogan_text ?? 'Slogan mặc định' }}</p>
                         <div class="social-style-one mt-15">
                             <a href="https://www.facebook.com/devpro.edu.vn?locale=vi_VN"><i class="fab fa-facebook-f"></i></a>
                             <a href="https://www.youtube.com/@devprovn"><i class="fab fa-youtube"></i></a>
@@ -90,7 +89,7 @@
                         <ul class="list-style-three">
                             @foreach ($product_ft as $pro)
                                 <li>
-                                    <a href="{{ url('/courses/'.$pro->slug) }}</a>
+                                    <a href="{{ url('/courses/'.$pro->slug) }}">{{ $pro->product_name }}</a>
                                 </li>
                             @endforeach
                         </ul>
@@ -163,9 +162,6 @@
 </footer>
 <!-- ================= Footer Area End ================= -->
 
-<!--End pagewrapper-->
-</div>
-
 <!-- Newsletter Ajax -->
 <script>
 document.addEventListener("DOMContentLoaded", function () {
@@ -173,7 +169,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const emailInput = document.getElementById('news-email');
     const messageBox = document.getElementById('newsletter-message');
     const submitBtn = form.querySelector('button[type="submit"]');
-    const token = document.querySelector('input[name="_token"]').value;
+    const token = document.querySelector('meta[name="csrf-token"]').getAttribute('content');
 
     form.addEventListener('submit', function (e) {
         e.preventDefault();
@@ -218,6 +214,3 @@ document.addEventListener("DOMContentLoaded", function () {
 <script src="{{ asset('assets/js/isotope.pkgd.min.js') }}"></script>
 <script src="{{ asset('assets/js/aos.js') }}"></script>
 <script src="{{ asset('assets/js/script.js') }}"></script>
-
-</body>
-</html>
