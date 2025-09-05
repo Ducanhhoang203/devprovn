@@ -129,9 +129,9 @@
                         @foreach ($category_by_id as $key => $pro)
                             <div class="destination-item style-three bgc-lighter" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
                             <div class="image">
-                                <span class="badge bgc-pink">Featured</span>
+                                <span class="badge bgc-pink">{{ $pro->catgory_name }}</span>
                                 <a href="#" class="heart"><i class="fas fa-heart"></i></a>
-                                <img src="{{ asset('uploads/product/' . $pro->class_image) }}" alt="Tour List">
+                                <img src="{{ asset('uploads/classes/' . $pro->class_image) }}" alt="Tour List">
                             </div>
                             <div class="content">
                                 <div class="destination-header">
@@ -144,8 +144,11 @@
                                         <i class="fas fa-star"></i>
                                     </div>
                                 </div>
-                                <h5>{{ $pro->class_name }}</h5>
+                                <a href="">
+                                {{ $pro->class_name }}
+                            </a>
                                 <p class="product_desc">{{ $pro->class_desc }}</p>
+                                <p class="product_desc">{{ $pro->class_content }}</p>
                                 
                                 <div class="destination-footer">
                                     <span class="price"><span>{{ number_format($pro->class_price).' '.'VNĐ' }}</span></span>

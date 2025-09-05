@@ -125,7 +125,7 @@ class DanhmucController extends Controller
         ->join('tbl_category_product', 'classes.category_id', '=', 'tbl_category_product.catgory_id')
         ->where('classes.category_id', $category_id)
         ->where('classes.class_status', 1)
-        ->select('classes.*')
+      
         ->get();
 
     $title = 'Danh mục';

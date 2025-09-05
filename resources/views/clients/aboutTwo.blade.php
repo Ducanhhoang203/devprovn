@@ -127,9 +127,9 @@
                         @foreach ($class as $key => $cla)
                             <div class="destination-item style-three bgc-lighter" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
                             <div class="image">
-                                
+                                   <span class="badge bgc-pink">{{ $pro->catgory_name }}</span>
                                 <a href="#" class="heart"><i class="fas fa-heart"></i></a>
-                                <img src="{{ asset('uploads/product/' . $cla->class_image) }}" alt="course List">
+                                <img src="{{ asset('uploads/classes/' . $cla->class_image) }}" alt="course List">
                             </div>
                             <div class="content">
                                 <div class="destination-header">
@@ -144,6 +144,7 @@
                                 </div>
                                 <h5>{{ $cla->class_name }}</h5>
                                 <p class="product_desc">{{ $cla->class_desc }}</p>
+                                <p class="product_desc">{{ $cla->class_content }}</p>
                                 
                                 <div class="destination-footer">
                                     <span class="price"><span>{{ number_format($cla->class_price).' '.'VNĐ' }}</span></span>
