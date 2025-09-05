@@ -1,6 +1,6 @@
 <?php
 use App\Http\Controllers\about_section;
-
+use App\Http\Controllers\ClassController;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\BrandController;
@@ -183,7 +183,38 @@ Route::get('/edit-banner/{id}', [BannerController::class, 'edit_banner'])->middl
 Route::post('/update-banner/{id}', [BannerController::class, 'update_banner'])->middleware('auth:admin');
 Route::get('/delete-banner/{id}', [BannerController::class, 'delete_banner'])->middleware('auth:admin');
 
+Route::get('/add-class', [ClassController::class, 'add_class'])
+    ->name('add-class')
+    ->middleware('auth:admin'); 
 
+// Lưu lớp
+Route::post('/save-class', [ClassController::class, 'save_class'])
+    ->name('save-class')
+    ->middleware('auth:admin');
+
+// Danh sách tất cả lớp
+Route::get('/all-class', [ClassController::class, 'all_class'])
+    ->name('all-class')
+    ->middleware('auth:admin');
+
+// Chỉnh sửa lớp
+Route::get('/edit-class/{id}', [ClassController::class, 'edit_class'])
+    ->name('edit-class')
+    ->middleware('auth:admin');
+
+Route::post('/update-class/{id}', [ClassController::class, 'update_class'])
+    ->name('update-class')
+    ->middleware('auth:admin');
+
+// Xóa lớp
+Route::get('/delete-class/{id}', [ClassController::class, 'delete_class'])
+    ->name('delete-class')
+    ->middleware('auth:admin');
+
+// ===================== Client =====================
+// Xem chi tiết lớp theo slug
+Route::get('/class/{slug}', [ClassController::class, 'detail_class_by_slug'])
+    ->name('class-detail');
 
 
 

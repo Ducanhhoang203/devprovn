@@ -17,18 +17,7 @@
             <div class="col-lg-3 col-md-6 col-sm-10 rmb-75">
                 <div class="shop-sidebar mb-30">
                     <!-- Khóa Học -->
-                    <div class="widget widget-activity" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
-                        <h6 class="widget-title">Khóa Học</h6>
-                        <ul class="categoryname">
-                        @foreach ($brand_product as $bra)
-                            <li>
-                                <a href="{{ URL::to('/khoa-hoc/' . $bra->brand_id) }}">
-                                    {{ $bra->brand_name }}
-                                </a>
-                            </li>
-                        @endforeach
-                        </ul>
-                    </div>
+                 
 
                     <!-- Reviews -->
                     <div class="widget widget-reviews" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">

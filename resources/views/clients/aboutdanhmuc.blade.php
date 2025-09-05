@@ -114,7 +114,7 @@
                             </ul>
                            <div class="sort-text mb-15 me-4 me-xl-auto">
                                 Số lớp học :
-       @foreach ($product as $pro)
+       @foreach ($category_by_id as $pro)
     @if ($loop->last)
         {{ $loop->iteration }}
     @endif
@@ -122,7 +122,7 @@
 
                             </div>
                             <div class="sort-text mb-15 me-4">
-                                Khóa Học mới
+                                Khóa Học Mới
                             </div>
                             
                         </div>
@@ -131,7 +131,7 @@
                             <div class="image">
                                 <span class="badge bgc-pink">Featured</span>
                                 <a href="#" class="heart"><i class="fas fa-heart"></i></a>
-                                <img src="{{ asset('uploads/product/' . $pro->product_image) }}" alt="Tour List">
+                                <img src="{{ asset('uploads/product/' . $pro->class_image) }}" alt="Tour List">
                             </div>
                             <div class="content">
                                 <div class="destination-header">
@@ -144,12 +144,12 @@
                                         <i class="fas fa-star"></i>
                                     </div>
                                 </div>
-                                <h5><a href="{{ url('/courses/'.$pro->slug) }}">{{ $pro->product_name }}</a></h5>
-                                <p class="product_desc">{{ $pro->product_desc }}</p>
+                                <h5>{{ $pro->class_name }}</h5>
+                                <p class="product_desc">{{ $pro->class_desc }}</p>
                                 
                                 <div class="destination-footer">
-                                    <span class="price"><span>{{ number_format($pro->product_price).' '.'VNĐ' }}</span></span>
-                                    <a href="{{ URL::to('/lienhedevpro/#nhay' . $pro->product_id) }}"class="theme-btn style-two style-three"> 
+                                    <span class="price"><span>{{ number_format($pro->class_price).' '.'VNĐ' }}</span></span>
+                                    <a href="{{ URL::to('/lienhedevpro/#nhay' ) }}"class="theme-btn style-two style-three"> 
                                         <span data-hover="Đăng ký ">Đăng Ký </span>
                                         <i class="fal fa-arrow-right"></i>
                                     </a>

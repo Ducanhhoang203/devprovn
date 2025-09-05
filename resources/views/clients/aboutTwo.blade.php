@@ -99,19 +99,7 @@
                                     </li>
                                 </ul>
                             </div>
-                            
-                            <div class="widget widget-languages" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
-                                <h6 class="widget-title">Khóa Học</h6>
-                                @foreach ($brand as $key =>$bra)
-                                <ul class="categoryname">
-                                    <li>
-                                        <a href="{{ URL::to('/khoa-hoc/{brand_id}') }}">{{ $bra->brand_name }}</a>
-                                    </li>
-                                    
-                                </ul>
-                                @endforeach
-                            </div>
-                            
+                           
                            
                            
                         </div>
@@ -124,7 +112,7 @@
                           
                         <div class="sort-text mb-15 me-4 me-xl-auto">
                             Số lớp học :
-                            @foreach ($product as $pro)
+                            @foreach ($class as $pro)
                             @if ($loop->last)
                                 {{ $loop->iteration }}
                             @endif
@@ -132,16 +120,16 @@
 
                             </div>
                             <div class="sort-text mb-15 me-4">
-                                Khóa Học mới
+                                Khóa Học Mới
                             </div>
                             
                         </div>
-                        @foreach ($product as $key => $pro)
+                        @foreach ($class as $key => $cla)
                             <div class="destination-item style-three bgc-lighter" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
                             <div class="image">
-                                <span class="badge bgc-pink">{{ $pro->brand_name }}</span>
+                                
                                 <a href="#" class="heart"><i class="fas fa-heart"></i></a>
-                                <img src="{{ asset('uploads/product/' . $pro->product_image) }}" alt="course List">
+                                <img src="{{ asset('uploads/product/' . $cla->class_image) }}" alt="course List">
                             </div>
                             <div class="content">
                                 <div class="destination-header">
@@ -154,11 +142,11 @@
                                         <i class="fas fa-star"></i>
                                     </div>
                                 </div>
-                                <h5><a href="{{ url('/courses/'.$pro->slug) }}">{{ $pro->product_name }}</a></h5>
-                                <p class="product_desc">{{ $pro->product_desc }}</p>
+                                <h5>{{ $cla->class_name }}</h5>
+                                <p class="product_desc">{{ $cla->class_desc }}</p>
                                 
                                 <div class="destination-footer">
-                                    <span class="price"><span>{{ number_format($pro->product_price).' '.'VNĐ' }}</span></span>
+                                    <span class="price"><span>{{ number_format($cla->class_price).' '.'VNĐ' }}</span></span>
                                     <a href="{{ URl::to('/lienhedevpro/#nhay') }}" class="theme-btn style-two style-three">
                                         <span data-hover="Đăng ký ">Đăng Ký </span>
                                         <i class="fal fa-arrow-right"></i>

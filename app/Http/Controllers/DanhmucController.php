@@ -100,37 +100,42 @@ class DanhmucController extends Controller
     }
 
     // Hiển thị sản phẩm theo danh mục
-    public function showcategory_about($category_id) 
-    {
-        $product = DB::table('tbl_product')
-            ->where('product_status',1)
-            ->orderBy('product_id','desc')
-            ->get();
+   public function showcategory_about($category_id) 
+{
+    // Lấy toàn bộ class đang active
+    $classes = DB::table('classes')
+        ->where('class_status', 1)
+        ->orderBy('id', 'desc')
+        ->get();
 
-        $cate_product = DB::table('tbl_category_product')
-            ->where('catgory_status', 1)
-            ->orderBy('catgory_id', 'desc')
-            ->get();
+    // Lấy danh mục
+    $cate_product = DB::table('tbl_category_product')
+        ->where('catgory_status', 1)
+        ->orderBy('catgory_id', 'desc')
+        ->get();
 
-        $brand_product = DB::table('tbl_brand')
-            ->where('brand_status', 1)
-            ->orderBy('brand_id', 'desc')
-            ->get();
+    // Lấy brand
+    $brand_product = DB::table('tbl_brand')
+        ->where('brand_status', 1)
+        ->orderBy('brand_id', 'desc')
+        ->get();
 
-        $category_by_id = DB::table('tbl_product')
-            ->join('tbl_category_product', 'tbl_product.category_id', '=', 'tbl_category_product.catgory_id')
-            ->where('tbl_product.category_id', $category_id)
-            ->where('tbl_product.product_status', 1)
-            ->select('tbl_product.*')
-            ->get();
+    // Lấy danh sách class theo danh mục
+    $category_by_id = DB::table('classes')
+        ->join('tbl_category_product', 'classes.category_id', '=', 'tbl_category_product.catgory_id')
+        ->where('classes.category_id', $category_id)
+        ->where('classes.class_status', 1)
+        ->select('classes.*')
+        ->get();
 
-        $title = 'Danh mục';
+    $title = 'Danh mục';
 
-        return view('clients.aboutdanhmuc')
-            ->with('category', $cate_product)
-            ->with('brand_product', $brand_product)
-            ->with('title', $title)
-            ->with('category_by_id', $category_by_id)
-            ->with('product',$product);
-    }
+    return view('clients.aboutdanhmuc')
+        ->with('category', $cate_product)
+        ->with('brand_product', $brand_product)
+        ->with('title', $title)
+        ->with('category_by_id', $category_by_id)
+        ->with('classes', $classes); // đổi 'product' thành 'classes'
+}
+
 }

@@ -12,9 +12,7 @@
 
     <title>Quản trị viên</title>
 
-    <!-- Bootstrap -->
- 
-    <!-- Bootstrap -->
+  
 <!-- Bootstrap -->
 <link href="{{ asset('admin/vendors/bootstrap/dist/css/bootstrap.min.css') }}" rel="stylesheet">
 <!-- Font Awesome -->
@@ -71,6 +69,7 @@
             
                     </ul>
                   </li>
+                  
                   <li><a><i class="fa fa-edit"></i>Quản lý Khóa Học <span class="fa fa-chevron-down"></span></a>
                     <ul class="nav child_menu">
                       <li><a href="{{ URL::to('/add-brand-product') }}">Thêm Khóa học</a></li>
@@ -84,6 +83,13 @@
                       <li><a href="{{ URL::to('/add-product') }}">Thêm lớp học</a></li>
                       <li><a href="{{URL::to('/all-product') }}">liệt kê các lớp học </a></li>
  
+                    </ul>
+                  </li>
+                     <li><a><i class="fa fa-home"></i>Lớp Học mới <span class="fa fa-chevron-down"></span></a>
+                    <ul class="nav child_menu">
+                      <li><a href="{{ URL::to('/add-class') }}">Thêm</a></li>
+                      <li><a href="{{ URL::to('/all-class') }}">Hiển thị</a></li>
+            
                     </ul>
                   </li>
 

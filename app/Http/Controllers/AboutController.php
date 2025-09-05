@@ -14,32 +14,31 @@ class AboutController extends Controller
      */
    public function index()
 {
+    // Lấy danh mục còn hiển thị
     $cate_product = DB::table('tbl_category_product')
-        ->where('catgory_status', 1) // Sửa đúng điều kiện
+        ->where('catgory_status', 1)
         ->orderBy('catgory_id', 'desc')
         ->get();
 
+    // Lấy thương hiệu còn hiển thị
     $brand_product = DB::table('tbl_brand')
-        ->where('brand_status', 1) // Cũng sửa lại đúng điều kiện
+        ->where('brand_status', 1)
         ->orderBy('brand_id', 'desc')
         ->get();
 
     $title = "Lớp Học Lập Trình";
-    // $all_product = DB::table('tbl_product')
-    //     ->join('tbl_category_product', 'tbl_category_product.catgory_id', '=', 'tbl_product.category_id')
-    //     ->join('tbl_brand', 'tbl_brand.brand_id', '=', 'tbl_product.brand_id')
-    //     ->orderBy('tbl_product.product_id', 'desc')
-    //     ->get();
-        $all_product = DB::table('tbl_product')->join('tbl_brand','tbl_product.brand_id','=','tbl_brand.brand_id')
-        ->where('product_status', 1) // Cũng sửa lại đúng điều kiện
-        ->orderBy('product_id', 'desc')
-        ->get();
 
+    // Lấy tất cả lớp học còn hiển thị (class_status = 1)
+    $all_classes = DB::table('classes')
+        ->join('tbl_category_product', 'classes.category_id', '=', 'tbl_category_product.catgory_id')
+        ->where('classes.class_status', 1)
+        ->orderBy('classes.id', 'desc')
+        ->get();
 
     return view('clients.aboutTwo', compact('title'))
         ->with('category', $cate_product)
         ->with('brand', $brand_product)
-        ->with('product',$all_product);
+        ->with('class', $all_classes); // Đổi 'product' thành 'all_classes' nếu muốn
         
 }
  public function About1(){
