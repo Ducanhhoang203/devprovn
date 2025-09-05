@@ -24,7 +24,7 @@
                         </div>
                         <div class="content">
                             <a href="{{ url('/courses/'.$pro->slug) }}" class="category">{{ $pro->product_name }}</a>
-                            <h5 >{{ $pro->product_desc }}</h5>
+                            <h5 class="product_content">{{ $pro->product_desc }}</h5>
                             <ul class="blog-meta">
                                 <li><i class="fas fa-money-bill"></i>{{ $pro->product_price }}<span> VNĐ</span></li>
                             </ul>

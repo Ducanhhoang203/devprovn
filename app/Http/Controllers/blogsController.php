@@ -27,7 +27,7 @@ class BlogsController extends Controller
             ->select('tbl_product.*', 'tbl_category_product.catgory_name')
             ->leftJoin('tbl_category_product', 'tbl_product.category_id', '=', 'tbl_category_product.catgory_id')
             ->orderBy('product_id', 'desc')
-            ->paginate(6);
+            ->paginate(3);
 
         return view('clients.blogs', compact('title', 'products', 'category'));
     }
