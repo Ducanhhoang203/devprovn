@@ -12,6 +12,19 @@
  
 
 }
+.price {
+    font-size: 22px;         /* chữ to hơn */
+    font-weight: bold;       /* in đậm */
+    color: #e63946;          /* màu đỏ nổi bật */
+    display: inline-block;
+    margin-top: 8px;
+}
+
+.price::before {
+    content: "💰 ";          /* icon tiền tệ phía trước (tùy chọn) */
+    font-size: 25px;
+}
+
 
  </style>
         <!-- Destinations Area start -->
@@ -39,7 +52,9 @@
                                 <span>{{ $pro->product_desc }}</span>
                             </div>
                             <div class="destination-footer">
-                                <span class="price">{{ number_format($pro->product_price).' '.('VNĐ') }} </span>
+                 <span class="price">
+    {{ number_format($pro->product_price, 0, ',', '.') }} VNĐ
+</span>
                                 <a href="{{ URL::to('/contact/#nhay') }}" class="read-more">Đăng Kí ngay  <i class="fal fa-angle-right"></i></a>
                             </div>
                         </div>
@@ -170,7 +185,10 @@
                                 <a href="{{ URL::to('/chitietkhoahoc/'.$new_pro->product_id) }}" class="category">{{ $new_pro->product_name }}</a>
                                 <ul class="blog-meta">
                                    
-                                    <li><i class="far fa-money-bill"></i>{{ $new_pro->product_price }} VNĐ</li>
+                                    <li>
+    <i class="far fa-money-bill"></i>
+    {{ number_format($new_pro->product_price, 0, ',', '.') }} VNĐ
+</li>
                                 </ul>
                             </div>
                             <div class="image">
