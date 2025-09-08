@@ -248,27 +248,44 @@
                         </div>
 
                         <!-- FAQ -->
-                        <div class="tab-pane fade" id="prod-faq" role="tabpanel" aria-labelledby="prod-faq-tab">
-                            <div id="accordionFaq" class="accordion-box">
-                                @foreach ($faqs as $key =>$fa)
-                                <div class="card accordion block">
-                                    <div class="card-header" id="faqHeading{{ $key }}">
-                                        <h5 class="mb-0">
-                                            <button class="btn btn-link acc-btn collapsed" data-toggle="collapse" data-target="#faqCollapse{{ $key }}" aria-expanded="false" aria-controls="faqCollapse{{ $key }}">
-                                                {{ $fa->faqs_chitiet_title }}
-                                            </button>
-                                        </h5>
-                                    </div>
-                                    <div id="faqCollapse{{ $key }}" class="collapse" aria-labelledby="faqHeading{{ $key }}" data-parent="#accordionFaq">
-                                        <div class="card-body">
-                                            <p><strong>Câu hỏi:</strong> {{ $fa->faqs_chitiet_cauhoi }}</p>
-                                            <p><strong>Trả lời:</strong> {{ $fa->faqs_chitiet_cautraloi }}</p>
-                                        </div>
-                                    </div>
-                                </div>
-                                @endforeach
-                            </div>
-                        </div>
+                      <<div class="tab-pane fade" id="prod-faq" role="tabpanel" aria-labelledby="prod-faq-tab">
+    <div id="accordionFaq" class="accordion-box">
+        @foreach ($faqs as $key =>$fa)
+        <div class="card accordion block mb-3 shadow-sm rounded-lg">
+            <div class="card-header" id="faqHeading{{ $key }}">
+                <h5 class="mb-0">
+                    <button 
+                        class="btn btn-link acc-btn collapsed text-start w-100 d-flex flex-column align-items-start" 
+                        data-toggle="collapse" 
+                        data-target="#faqCollapse{{ $key }}" 
+                        aria-expanded="false" 
+                        aria-controls="faqCollapse{{ $key }}"
+                    >
+                        <!-- Tiêu đề chính -->
+                        <span class="h6 fw-bold text-dark">
+                            {{ $fa->faqs_chitiet_title }}
+                        </span>
+                        <!-- Câu hỏi nhỏ bên dưới -->
+                        <small class="text-muted ms-2">
+                            {{ $fa->faqs_chitiet_cauhoi }}
+                        </small>
+                    </button>
+                </h5>
+            </div>
+
+            <div id="faqCollapse{{ $key }}" 
+                 class="collapse" 
+                 aria-labelledby="faqHeading{{ $key }}" 
+                 data-parent="#accordionFaq">
+                <div class="card-body">
+                    <p class="mb-0"><strong>Trả lời:</strong> {{ $fa->faqs_chitiet_cautraloi }}</p>
+                </div>
+            </div>
+        </div>
+        @endforeach
+    </div>
+</div>
+
 
                         <!-- Reviews -->
                         <div class="tab-pane fade" id="prod-reviews" role="tabpanel" aria-labelledby="prod-reviews-tab">
@@ -306,7 +323,7 @@
         </div>
 
         <div class="btn-part">
-            <a href="{{ URL::to('/contact/#nhay') }}" class="btn readon2 orange-transparent">Đăng Ký</a>
+            <a href="{{ URL::to('/lienhedevpro/#nhay') }}" class="btn readon2 orange-transparent">Đăng Ký</a>
         </div>
     </div>
 </div>
