@@ -87,8 +87,8 @@
                             <label class="col-form-label col-md-3 col-sm-3 label-align">Hiển thị</label>
                             <div class="col-md-6 col-sm-6">
                                 <select name="faqs_chitiet_status" class="form-control">
-                                    <option value="0" {{ old('faqs_chitiet_status') == '0' ? 'selected' : '' }}>Ẩn</option>
-                                    <option value="1" {{ old('faqs_chitiet_status') == '1' ? 'selected' : '' }}>Hiện</option>
+                                    <option value="0" {{ old('faqs_chitiet_status') == 0 ? 'selected' : '' }}>Ẩn</option>
+                                    <option value="1" {{ old('faqs_chitiet_status') == 1 ? 'selected' : '' }}>Hiện</option>
                                 </select>
                             </div>
                         </div>

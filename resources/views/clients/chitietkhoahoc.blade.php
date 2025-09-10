@@ -248,7 +248,7 @@
                         </div>
 
                         <!-- FAQ -->
-                      <<div class="tab-pane fade" id="prod-faq" role="tabpanel" aria-labelledby="prod-faq-tab">
+                      <div class="tab-pane fade" id="prod-faq" role="tabpanel" aria-labelledby="prod-faq-tab">
     <div id="accordionFaq" class="accordion-box">
         @foreach ($faqs as $key =>$fa)
         <div class="card accordion block mb-3 shadow-sm rounded-lg">
@@ -261,7 +261,7 @@
                         aria-expanded="false" 
                         aria-controls="faqCollapse{{ $key }}"
                     >
-                        <!-- Tiêu đề chính -->
+                      
                         <span class="h6 fw-bold text-dark">
                             {{ $fa->faqs_chitiet_title }}
                         </span>
