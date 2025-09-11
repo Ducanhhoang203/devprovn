@@ -1,55 +1,74 @@
 <!-- ================= Footer Area Start ================= -->
 <style>
-/* Footer chung */
-.main-footer {
-    background: #0d0d0d;
-    color: #fff;
-    position: relative;
-    z-index: 1;
-    padding-bottom: 25px;
-}
-.main-footer a { color: #fff; text-decoration: none; }
-.main-footer a:hover { color: #ffd700; }
-
-/* Footer Logo */
-.footer-logo img {
-    max-width: 180px;
-    height: auto;
-    transition: transform 0.3s ease;
-}
-.footer-logo img:hover { transform: scale(1.05); }
-
-/* Section title */
-.section-title {
-    font-size: 26px;
-    font-weight: bold;
-    line-height: 1.3;
+    /* Footer Logo */
+.footer-logo {
+    text-align: left; /* căn logo */
     margin-bottom: 20px;
+}
+
+.footer-logo img {
+    max-width: 180px; /* giới hạn kích thước logo */
+    height: auto;      /* giữ tỉ lệ */
+    display: inline-block;
+    transition: transform 0.3s ease; /* hiệu ứng hover */
+}
+
+.footer-logo img:hover {
+    transform: scale(1.05); /* zoom nhẹ khi hover */
 }
 
 /* Responsive */
 @media (max-width: 768px) {
-    .footer-logo img { max-width: 140px; }
-    .section-title { font-size: 18px; text-align: center; }
+    .footer-logo img {
+        max-width: 140px;
+    }
 }
+
 @media (max-width: 480px) {
-    .footer-logo img { max-width: 120px; }
+    .footer-logo img {
+        max-width: 120px;
+    }
 }
-.footer-widget { margin-bottom: 35px; }
-.footer-widget ul { list-style: none; padding: 0; margin: 0; }
-.footer-widget ul li { margin-bottom: 8px; }
-.footer-widget ul li a { color: #fff; }
-.footer-widget ul li a:hover { color: #ffd700; }
-.footer-bottom { padding: 15px 0; text-align: center; font-size: 14px; }
+/* Section title chung */
+.section-title.counter-text-wrap {
+    font-size: 28px;       /* kích thước chữ desktop */
+    font-weight: 700;      /* in đậm */
+    line-height: 1.3;      /* khoảng cách dòng */
+    color: #fff;           /* màu chữ */
+    margin-bottom: 20px;   /* khoảng cách dưới */
+    text-align: left;      /* căn trái */
+}
+
+/* Hiệu ứng nổi bật */
+.section-title.counter-text-wrap {
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.5); /* bóng chữ */
+}
+
+/* Responsive cho tablet */
+@media (max-width: 768px) {
+    .section-title.counter-text-wrap {
+        font-size: 22px;
+        text-align: center; /* căn giữa trên tablet */
+    }
+}
+
+/* Responsive cho điện thoại */
+@media (max-width: 480px) {
+    .section-title.counter-text-wrap {
+        font-size: 18px;
+        text-align: center;
+    }
+}
+
 </style>
 
-<footer class="main-footer bgs-cover overlay rel z-1">
+<footer class="main-footer bgs-cover overlay rel z-1 pb-25">
     <div class="container">
         <!-- Footer Top -->
-        <div class="footer-top pt-80 pb-30">
+        <div class="footer-top pt-100 pb-30">
             <div class="row justify-content-between">
                 <!-- Logo + Slogan + Social -->
-                <div class="col-xl-5 col-lg-6" data-aos="fade-up" data-aos-duration="1500">
+                <div class="col-xl-5 col-lg-6" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
                     <div class="footer-widget footer-text">
                         <div class="footer-logo mb-25">
                             <a href="{{ url('/') }}">
@@ -70,7 +89,7 @@
                 </div>
 
                 <!-- Newsletter -->
-                <div class="col-xl-5 col-lg-6" data-aos="fade-up" data-aos-delay="50" data-aos-duration="1500">
+              <div class="col-xl-5 col-lg-6" data-aos="fade-up" data-aos-delay="50" data-aos-duration="1500">
                     <div class="section-title counter-text-wrap">
                        Nhập SĐT để nhận hỗ trợ nhanh nhất
                     </div>
@@ -86,39 +105,51 @@
                 </div>
             </div>
         </div>
+    </div>
 
-        <!-- Footer Widgets -->
-        <div class="widget-area pt-50 pb-45">
+    <!-- Footer Widgets -->
+    <div class="widget-area pt-95 pb-45">
+        <div class="container">
             <div class="row row-cols-xl-5 row-cols-lg-4 row-cols-md-3 row-cols-2">
                 <!-- Khóa học mới -->
-                <div class="col col-small" data-aos="fade-up" data-aos-duration="1500">
+                <div class="col col-small" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
                     <div class="footer-widget footer-links">
-                        <h5>Khóa Học mới</h5>
-                        <ul>
+                        <div class="footer-title">
+                            <h5>Khóa Học mới</h5>
+                        </div>
+                        <ul class="list-style-three">
                             @foreach ($product_ft as $pro)
-                                <li><a href="{{ url('/courses/'.$pro->slug) }}">{{ $pro->product_name }}</a></li>
+                                <li>
+                                    <a href="{{ url('/courses/'.$pro->slug) }}">{{ $pro->product_name }}</a>
+                                </li>
                             @endforeach
                         </ul>
                     </div>
                 </div>
 
                 <!-- Bài viết -->
-                <div class="col col-small" data-aos="fade-up" data-aos-delay="50" data-aos-duration="1500">
+                <div class="col col-small" data-aos="fade-up" data-aos-delay="50" data-aos-duration="1500" data-aos-offset="50">
                     <div class="footer-widget footer-links">
-                        <h5>Bài Viết</h5>
-                        <ul>
+                        <div class="footer-title">
+                            <h5>Bài Viết</h5>
+                        </div>
+                        <ul class="list-style-three">
                             @foreach ($posts_ft as $pt)
-                                <li><a href="{{ url('/baiviet/'.$pt->Baiviet_slug) }}">{{ $pt->Baiviet_title }}</a></li>
+                                <li>
+                                    <a href="{{ url('/baiviet/'.$pt->Baiviet_slug ) }}">{{ $pt->Baiviet_title }}</a>
+                                </li>
                             @endforeach
                         </ul>
                     </div>
                 </div>
 
                 <!-- Event & FAQ -->
-                <div class="col col-small" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1500">
+                <div class="col col-small" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1500" data-aos-offset="50">
                     <div class="footer-widget footer-links">
-                        <h5>Event & FAQ</h5>
-                        <ul>
+                        <div class="footer-title">
+                            <h5>Event & FAQ</h5>
+                        </div>
+                        <ul class="list-style-three">
                             <li><a href="{{ url('/event') }}">Tất cả Event</a></li>
                             <li><a href="{{ url('/faq') }}">Tất cả FAQ</a></li>
                         </ul>
@@ -126,10 +157,12 @@
                 </div>
 
                 <!-- Hỗ trợ & Giới thiệu -->
-                <div class="col col-small" data-aos="fade-up" data-aos-delay="150" data-aos-duration="1500">
+                <div class="col col-small" data-aos="fade-up" data-aos-delay="150" data-aos-duration="1500" data-aos-offset="50">
                     <div class="footer-widget footer-links">
-                        <h5>Hỗ trợ & Giới thiệu</h5>
-                        <ul>
+                        <div class="footer-title">
+                            <h5>Hỗ trợ & Giới thiệu</h5>
+                        </div>
+                        <ul class="list-style-three">
                             <li><a href="{{ url('/lienhedevpro') }}">Liên hệ</a></li>
                             <li><a href="{{ url('/') }}">Về chúng tôi</a></li>
                         </ul>
@@ -137,10 +170,12 @@
                 </div>
 
                 <!-- Địa chỉ -->
-                <div class="col col-md-6 col-10 col-small" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1500">
+                <div class="col col-md-6 col-10 col-small" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1500" data-aos-offset="50">
                     <div class="footer-widget footer-contact">
-                        <h5>Địa chỉ công ty</h5>
-                        <ul>
+                        <div class="footer-title">
+                            <h5>Địa chỉ công ty</h5>
+                        </div>
+                        <ul class="list-style-one">
                             <li><i class="fal fa-map-marked-alt"></i> Tầng 3, Số 147, Phố Mai Dịch, Cầu Giấy, Hà Nội</li>
                             <li><i class="fal fa-envelope"></i> hangmnm@gmail.com</li>
                             <li><i class="fal fa-phone-volume"></i> 0985.95.08.95</li>
@@ -149,15 +184,16 @@
                 </div>
             </div>
         </div>
+    </div>
 
-        <!-- Footer Bottom -->
-        <div class="footer-bottom pt-20 pb-5 text-center">
-            <p>© {{ date('Y') }} DevPro. All rights reserved.</p>
-        </div>
+    <!-- Bottom -->
+    <div class="footer-bottom pt-20 pb-5 text-center">
+        <p>© {{ date('Y') }} DevPro. All rights reserved.</p>
     </div>
 </footer>
+<!-- ================= Footer Area End ================= -->
 
-<!-- Newsletter Ajax Script (như đã fix trước đó) -->
+<!-- Newsletter Ajax -->
 <script>
 document.addEventListener("DOMContentLoaded", function () {
     const form = document.getElementById('newsletter-form');
@@ -214,7 +250,6 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 </script>
-
 
 <!-- JS Files -->
 <script src="{{ asset('assets/js/jquery-3.6.0.min.js') }}"></script>
