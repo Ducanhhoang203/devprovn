@@ -81,7 +81,7 @@
                         <p class="product_desc">{{ $pro->product_desc }}</p>
                         <div class="destination-footer">
                             <span class="price">{{ number_format($pro->product_price) }} VNĐ</span>
-                            <a href="{{ URL::to('/lienhedevpro/#nhay' . $pro->product_id) }}" class="theme-btn style-two style-three">
+                            <a href="{{ URL::to('/lienhedevpro/#formdk' . $pro->product_id) }}" class="theme-btn style-two style-three">
                                 <span data-hover="Đăng ký">Đăng Ký</span>
                                 <i class="fal fa-arrow-right"></i>
                             </a>

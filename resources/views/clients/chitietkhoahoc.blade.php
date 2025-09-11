@@ -323,7 +323,7 @@
         </div>
 
         <div class="btn-part">
-            <a href="{{ URL::to('/lienhedevpro/#nhay') }}" class="btn readon2 orange-transparent">Đăng Ký</a>
+            <a href="{{ URL::to('/lienhedevpro/#formdk') }}" class="btn readon2 orange-transparent">Đăng Ký</a>
         </div>
     </div>
 </div>

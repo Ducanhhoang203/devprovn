@@ -91,7 +91,7 @@
     <span>{{ number_format($pro->product_price, 0, ',', '.') }}</span><span class="currency">/VNĐ</span>
 </span>
 
-                                    <a href="{{ URl::to('/lienhedevpro/#nhay') }}" class="theme-btn style-two style-three">
+                                    <a href="{{ URl::to('/lienhedevpro/#formdk') }}" class="theme-btn style-two style-three">
                                         <span data-hover="đăng ký ngay ">đăng ký ngay </span>
                                         <i class="fal fa-arrow-right"></i>
                                     </a>

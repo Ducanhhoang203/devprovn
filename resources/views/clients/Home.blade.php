@@ -55,7 +55,7 @@
                  <span class="price">
     {{ number_format($pro->product_price, 0, ',', '.') }} VNĐ
 </span>
-                                <a href="{{ URL::to('/contact/#nhay') }}" class="read-more">Đăng Kí ngay  <i class="fal fa-angle-right"></i></a>
+                                <a href="{{ URL::to('/lienhedevpro/#formdk') }}" class="read-more">Đăng Kí ngay  <i class="fal fa-angle-right"></i></a>
                             </div>
                         </div>
                     </div> 
@@ -98,7 +98,7 @@
                                     </div>
                                 </div>
                             </div>
-                            <a href="{{ URL::to('/contact/#nhay') }}" class="theme-btn mt-10 style-two">
+                            <a href="{{ URL::to('/lienhedevpro/#formdk') }}" class="theme-btn mt-10 style-two">
                                 <span data-hover="Đăng Ký Ngay">Đăng ký khóa học </span>
                                 <i class="fal fa-arrow-right"></i>
                             </a>
@@ -194,7 +194,7 @@
                             <div class="image">
                                 <img src="{{URL::to('uploads/product/'.$new_pro->product_image)}}" alt="course">
                             </div>
-                            <a href="{{ URL::to('/contact/#nhay') }}" class="theme-btn">
+                            <a href="{{ URL::to('/lienhedevpro/#formdk') }}" class="theme-btn">
                                 <span data-hover="Đăng ký ngay">Đăng ký ngay </span>
                                 <i class="fal fa-arrow-right"></i>
                             </a>

@@ -167,7 +167,7 @@ Route::post('/save-hocvien', [Gallery2Controller::class, 'save_hocvien'])->middl
 Route::get('/edit-hocvien/{id}', [Gallery2Controller::class, 'edit_hocvien'])->middleware('auth:admin');
 Route::post('/update-hocvien/{id}', [Gallery2Controller::class, 'update_hocvien'])->middleware('auth:admin');
 Route::get('/delete-hocvien/{id}', [Gallery2Controller::class, 'delete_hocvien'])->middleware('auth:admin');
-Route::post('/newsletter', [NewsletterController::class, 'sendEmail'])->name('newsletter.send');
+Route::post('/newsletter', [NewsletterController::class, 'sendPhone'])->name('newsletter.send');
 //menu
 Route::get('menus', [MenuController::class,'index'])->name('menus.index');
 Route::get('menus/add', [MenuController::class,'create'])->name('menus.create')->middleware('auth:admin');

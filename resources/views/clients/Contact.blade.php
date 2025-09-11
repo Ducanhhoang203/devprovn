@@ -1,7 +1,7 @@
 @include('clients.blocks.header')
 
 <!-- Contact Form Area start -->
-<section class="contact-form-area py-70 rel z-1" id="nhay">
+<section class="contact-form-area py-70 rel z-1" id="formdk">
     <div class="container">
         <div class="row align-items-center">
             <!-- Form -->

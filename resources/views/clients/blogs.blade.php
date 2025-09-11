@@ -30,7 +30,7 @@
                             </ul>
                             <p class="product_content">{{ $pro->product_content }}</p>
 
-                            <a href="{{ URL::to('/lienhedevpro/#nhay') }}" class="btn readon2 orange-transparent">
+                            <a href="{{ URL::to('/lienhedevpro/#formdk') }}" class="btn readon2 orange-transparent">
                           
                                 <span >Đăng Ký</span>
                                 <i class="fal fa-arrow-right"></i>

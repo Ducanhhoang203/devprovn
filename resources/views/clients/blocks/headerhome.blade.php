@@ -30,7 +30,22 @@
     <link rel="stylesheet" href="assets/css/slick.min.css">
     <!-- Main Style -->
     <link rel="stylesheet" href="assets/css/style.css">
-    
+    <style>
+        .hero-title {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+/* Khi màn hình nhỏ hơn 768px (tablet, mobile) thì chữ nhỏ lại */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 28px;
+        line-height: 1.2; /* giúp chữ không đè lên nhau */
+        text-align: center; /* căn giữa cho đẹp */
+    }
+}
+
+    </style>
 </head>
 <body>
     <div class="page-wrapper">
@@ -103,7 +118,7 @@
                             <!-- Main Menu End-->
                         </div>
                         <div class="menu-btns py-10">
-                            <a href="{{ URL::to('/lienhedevpro/#nhay') }}" class="theme-btn style-two bgc-secondary">
+                            <a href="{{ URL::to('/lienhedevpro/#formdk') }}" class="theme-btn style-two bgc-secondary">
                                 <span data-hover="Đăng ký ngay ">đăng ký ngay </span>
                                 <i class="fal fa-arrow-right"></i>
                             </a>
