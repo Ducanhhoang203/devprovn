@@ -1,4 +1,39 @@
-   <!-- footer area start -->
+  <style>
+    /* Container map */
+.footer-map {
+    width: 100%;              /* đầy đủ chiều ngang cha */
+    max-width: 300px;         /* giới hạn tối đa */
+    height: 200px;            /* chiều cao mặc định */
+    margin: 0 auto;           /* căn giữa nếu cần */
+    overflow: hidden;         /* tránh tràn */
+    border-radius: 8px;       /* bo góc nhẹ */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2); /* bóng nhẹ */
+}
+
+/* Iframe Google Map */
+.footer-map iframe {
+    width: 100%;             /* chiếm toàn bộ container */
+    height: 100%;            /* chiều cao container */
+    border: 0;               /* bỏ border mặc định */
+    border-radius: 8px;      /* bo góc iframe giống container */
+}
+
+/* Responsive cho mobile */
+@media (max-width: 768px) {
+    .footer-map {
+        max-width: 100%;     /* map rộng hết container cha */
+        height: 180px;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-map {
+        height: 150px;       /* map thấp hơn trên điện thoại */
+    }
+}
+
+  </style>
+  <!-- footer area start -->
    <footer class="main-footer footer-two bgp-bottom bgc-black rel z-15 pt-100 pb-115" style="background-image: url(assets/images/backgrounds/footer-two.png);">
      
     <div class="widget-area">
