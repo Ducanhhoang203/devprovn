@@ -78,9 +78,9 @@
                      
                     </ul>
                   </li>
-                   <li><a><i class="fa fa-edit"></i>Lớp học <span class="fa fa-chevron-down"></span></a>
+                   <li><a><i class="fa fa-edit"></i>Khóa học <span class="fa fa-chevron-down"></span></a>
                     <ul class="nav child_menu">
-                      <li><a href="{{ URL::to('/add-product') }}">Thêm lớp học</a></li>
+                      <li><a href="{{ URL::to('/add-product') }}">Thêm Khóa Học</a></li>
                       <li><a href="{{URL::to('/all-product') }}">liệt kê các lớp học </a></li>
  
                     </ul>

@@ -36,7 +36,10 @@
     
 </head>
 <!-- Meta Pixel Code -->
+<style>
+ 
 
+</style>
 <!-- End Meta Pixel Code -->
 <body>
     <div class="page-wrapper">
@@ -151,7 +154,7 @@
        
         
         <!-- Page Banner Start -->
-        <section class="page-banner-area pt-50 pb-35 rel z-1 bgs-cover" style="background-image: url('{{ asset('assets/images/banner/banner.jpg') }}');">
+        <section class="page-banner-area pt-50 pb-35 rel z-1 bgs-cover" style="background-image: url({{ $banner ? URL::to($banner->image) : asset('assets/images/default-banner.jpg') }});">
             <div class="container">
                 <div class="banner-inner text-white">
                     <h2 class="page-title mb-10" data-aos="fade-left" data-aos-duration="1500" data-aos-offset="50">{{ $title }}</h2>

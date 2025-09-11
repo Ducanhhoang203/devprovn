@@ -4288,7 +4288,7 @@ h6, .h6, blockquote {
   display: -ms-flexbox;
   display: flex;
   overflow: hidden;
-  min-height: 590px;
+  min-height: 450px;
   border-radius: 10px;
   -webkit-box-align: end;
   -ms-flex-align: end;
@@ -8793,7 +8793,11 @@ margin-left: 20%;
     line-height: 1.4em;         /* khoảng cách dòng */
     max-height: 2.8em;          /* bằng line-height * số dòng */
 }
-
+.cs1{
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
 
 
 

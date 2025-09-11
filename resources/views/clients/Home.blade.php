@@ -26,6 +26,7 @@
 }
 
 
+
  </style>
         <!-- Destinations Area start -->
         <section class="destinations-area bgc-black pt-100 pb-70 rel z-1">
@@ -33,7 +34,7 @@
                 <div class="row justify-content-center">
                     <div class="col-lg-12">
                         <div class="section-title text-white text-center counter-text-wrap mb-70" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
-                           <h3>Khóa Học Nổi Bật</h3>
+                           <h3 class="cs2">Khóa Học Nổi Bật</h3>
                         </div>
                     </div>
                 </div>
@@ -137,7 +138,7 @@
                     <div class="row justify-content-center">
                         <div class="col-lg-12">
                             <div class="section-title text-center counter-text-wrap mb-70" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
-                                <h2>Những Sự Kiện</h2>
+                                <h2 class="cs1">Những Sự Kiện</h2>
                               
                             </div>
                         </div>
@@ -172,7 +173,7 @@
                 <div class="row justify-content-center">
                     <div class="col-lg-12">
                         <div class="section-title text-center counter-text-wrap mb-70" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
-                            <h2>Khóa Học Mới Nhất</h2>
+                            <h2 class="cs1">Khóa Học Mới Nhất</h2>
                             
                         </div>
                     </div>

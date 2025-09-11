@@ -31,19 +31,51 @@
     <!-- Main Style -->
     <link rel="stylesheet" href="assets/css/style.css">
     <style>
-        .hero-title {
-    font-size: 40px;
-    font-weight: bold;
+        .hero-area {
+    height: 650px; /* tăng chiều cao */
+    position: relative;
 }
 
-/* Khi màn hình nhỏ hơn 768px (tablet, mobile) thì chữ nhỏ lại */
+.main-hero-image {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-end; /* đẩy xuống dưới */
+    justify-content: center;
+    padding-bottom: 200px; /* tạo khoảng cách chữ so với đáy */
+    overflow: hidden;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.5); /* overlay tối để chữ nổi bật */
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+.hero-title {
+    font-size: 40px;
+    font-weight: bold;
+    color: #fff;
+}
+
+/* Responsive */
 @media (max-width: 768px) {
     .hero-title {
         font-size: 28px;
-        line-height: 1.2; /* giúp chữ không đè lên nhau */
-        text-align: center; /* căn giữa cho đẹp */
+        line-height: 1.2;
     }
 }
+
 
     </style>
 </head>
@@ -131,17 +163,16 @@
             <!--End Header Upper-->
         </header>
            <!-- Hero Area Start -->
-        <section class="hero-area bgc-black pt-200 rpt-120 rel z-2">
-            <div class="container-fluid">
-                <p class="hero-title" data-aos="flip-up" data-aos-delay="50" data-aos-duration="1500" data-aos-offset="50">
-    {{ $banner->tile_baner ?? 'Devpro' }}
-                </p>
- <div class="main-hero-image bgs-cover" 
-     style="background-image: url({{ $banner ? URL::to($banner->image) : asset('assets/images/default-banner.jpg') }});">
-</div>
+        <section class="hero-area rel z-2">
+    <div class="main-hero-image" 
+         style="background-image: url({{ $banner ? URL::to($banner->image) : asset('assets/images/default-banner.jpg') }});">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-title cs" data-aos="flip-up" data-aos-delay="50" data-aos-duration="1500" data-aos-offset="50">
+                {{ $banner->tile_baner ?? 'Devpro' }}
+            </p>
+        </div>
+    </div>
+</section>
 
-               
-            </div>
-            
-        </section>
         <!-- Hero Area End -->

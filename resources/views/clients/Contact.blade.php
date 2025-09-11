@@ -1,8 +1,8 @@
 @include('clients.blocks.header')
 
 <!-- Contact Form Area start -->
-<section class="contact-form-area py-70 rel z-1" >
-    <div class="container" id="formdk">
+<section class="contact-form-area py-70 rel z-1" id="formdk">
+    <div class="container" >
         <div class="row align-items-center">
             <!-- Form -->
             <div class="col-lg-7">
@@ -30,14 +30,14 @@
                         @csrf
 
                         <div class="section-title mb-3">
-                            <h2 class="text-dark">Liên hệ với chúng tôi</h2>
+                            <h2 class="text-dark" >Liên hệ với chúng tôi</h2 >
                             <p class="tt text-muted">Vui lòng nhập đầy đủ thông tin để nhận được tư vấn nhanh nhất</p>
                         </div>
 
                         <div id="formAlert"></div> {{-- Nơi hiển thị thông báo AJAX --}}
 
                         <div class="row mt-3">
-                            <div class="col-md-6 mb-3">
+                            <div class="col-md-6 mb-3" >
                                 <input type="text" name="name" class="form-control" placeholder="Tên của bạn" required>
                             </div>
                             <div class="col-md-6 mb-3">
