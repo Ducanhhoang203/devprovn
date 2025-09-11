@@ -11,7 +11,7 @@
     <!-- Title -->
     <title>DevproVN-{{ $title }}</title>
     <!-- Favicon Icon -->
-    <link rel="shortcut icon" href="assets/images/logos/favicon.png" type="image/x-icon">
+    <link rel="shortcut icon" href="assets/images/logos/favicon1.png" type="image/x-icon">
     <!-- Google Fonts -->
    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap&subset=vietnamese" rel="stylesheet">
     <!-- Flaticon -->
