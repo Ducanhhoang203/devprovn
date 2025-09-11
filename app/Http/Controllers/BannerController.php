@@ -43,7 +43,7 @@ class BannerController extends Controller
     {
       $all_banner = DB::table('tbl_banner')
         ->orderBy('id', 'desc')
-        ->paginate(1); // 5 banner mỗi trang
+        ->paginate(5); // 5 banner mỗi trang
 
     return view('admin.all_banner', compact('all_banner'));
     }

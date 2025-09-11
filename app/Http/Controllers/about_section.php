@@ -84,7 +84,7 @@ class about_section extends Controller
 
     public function all_section()
     {
-        $about_sections = DB::table('about_sections')->orderBy('id', 'desc')->get();
+        $about_sections = DB::table('about_sections')->orderBy('id', 'desc')->paginate(6);
         return view('admin.all_section', compact('about_sections'));
     }
 

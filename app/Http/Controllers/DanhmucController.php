@@ -19,7 +19,7 @@ class DanhmucController extends Controller
     // Hiển thị danh sách tất cả danh mục
     public function all_cartegory_product()
     {
-        $all_category_product = DB::table('tbl_category_product')->get();
+        $all_category_product = DB::table('tbl_category_product')->paginate(5); ;
 
         return view('admin.all_cartegory_product')
             ->with('all_category_product', $all_category_product);

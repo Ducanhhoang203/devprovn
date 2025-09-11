@@ -61,7 +61,7 @@ class ReviewsController extends Controller
         $all_reviews = DB::table('tbl_review')
             ->join('tbl_product','tbl_product.product_id','=','tbl_review.product_id')
             ->orderBy('reviews_id','desc')
-            ->get();
+            ->paginate(6);
 
         return view('admin.all_reviews', compact('all_reviews'));
     }

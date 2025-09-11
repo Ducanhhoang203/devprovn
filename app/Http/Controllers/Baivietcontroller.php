@@ -76,7 +76,7 @@ class BaivietController extends Controller
         $all_posts = DB::table('posts')
             ->leftJoin('tbl_category_product','tbl_category_product.catgory_id','=','posts.Baiviet_category')
             ->orderBy('id','desc')
-            ->get();
+             ->paginate(6);
         return view('admin.all_baiviet', compact('all_posts'));
     }
 

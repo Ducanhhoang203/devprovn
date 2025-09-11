@@ -18,7 +18,7 @@ class FooterController extends Controller
     // Hiển thị tất cả footer
     public function all_footer()
     {
-        $footer_info = DB::table('footer_infor')->orderBy('id', 'desc')->get();
+        $footer_info = DB::table('footer_infor')->orderBy('id', 'desc')->paginate(6);
         return view('admin.all_footer', compact('footer_info'));
     }
 

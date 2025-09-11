@@ -20,7 +20,7 @@ class GalleryController extends Controller
      */
     public function all_hocvien()
     {
-        $all_gallery = DB::table('tbl_galleries')->orderBy('id', 'desc')->get();
+        $all_gallery = DB::table('tbl_galleries')->orderBy('id', 'desc')->paginate(6);
         return view('clients.gallery.all_hocvien')->with('all_gallery', $all_gallery);
     }
 

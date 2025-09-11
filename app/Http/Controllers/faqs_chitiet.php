@@ -66,7 +66,7 @@ class faqs_chitiet extends Controller
         $faqs_chitiet = DB::table('tbl_faqschitiet')
             ->join('tbl_product','tbl_faqschitiet.product_id','=','tbl_product.product_id')
             ->orderBy('faqs_chitiet_id', 'desc')
-            ->get();
+           ->paginate(6);
 
         return view('admin.all_faqs_chitiet', compact('faqs_chitiet'));
     }

@@ -41,6 +41,10 @@ margin-left: 15%;
             @endforeach
           </tbody>
         </table>
+              <!-- Thêm phân trang -->
+      <div class="d-flex justify-content-center">
+        {{ $events->links('pagination::bootstrap-4') }}
+      </div>
       </div>
     </div>
   </div>

@@ -80,7 +80,7 @@ class ClassController extends Controller
         $all_class = DB::table('classes')
             ->join('tbl_category_product', 'tbl_category_product.catgory_id', '=', 'classes.category_id')
             ->orderBy('classes.id', 'desc')
-            ->get();
+    ->paginate(6);
 
         return view('admin.all_class', compact('all_class'));
     }

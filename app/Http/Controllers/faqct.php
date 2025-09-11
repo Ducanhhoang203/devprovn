@@ -47,7 +47,7 @@ class faqct extends Controller
 
     // Hiển thị tất cả câu hỏi chi tiết
     public function all_faqct(){
-        $all_faqct = DB::table('faqct')->orderBy('id','desc')->get();
+        $all_faqct = DB::table('faqct')->orderBy('id','desc')->paginate(6);
         return view('admin.all_faqct', compact('all_faqct'));
     }
 

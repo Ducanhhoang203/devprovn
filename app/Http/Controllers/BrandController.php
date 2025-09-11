@@ -18,7 +18,7 @@ class BrandController extends Controller
     // Hiển thị danh sách tất cả danh mục
     public function all_brand_product()
     {
-        $all_category_product = DB::table('tbl_brand')->get();
+        $all_category_product = DB::table('tbl_brand')->paginate(5); //;
 
         return view('admin.all_brand_product')
             ->with('all_brand_product', $all_category_product);

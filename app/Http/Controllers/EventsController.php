@@ -60,7 +60,7 @@ class EventsController extends Controller
     // Hiển thị tất cả sự kiện
     public function all_event()
     {
-        $events = DB::table('tbl_event')->orderBy('id', 'desc')->get();
+        $events = DB::table('tbl_event')->orderBy('id', 'desc')->paginate(6);
         return view('admin.all_event', compact('events'));
     }
 

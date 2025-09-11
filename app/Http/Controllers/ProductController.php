@@ -27,7 +27,7 @@ class ProductController extends Controller
             ->join('tbl_category_product', 'tbl_category_product.catgory_id', '=', 'tbl_product.category_id')
             ->join('tbl_brand', 'tbl_brand.brand_id', '=', 'tbl_product.brand_id')
             ->orderBy('tbl_product.product_id', 'desc')
-            ->get();
+           ->paginate(6);
 
         return view('admin.all_product', compact('all_product'));
     }

@@ -57,7 +57,7 @@ class ChitietkhoahocController extends Controller
         $all_chitiet = DB::table('tbl_curriculums')
             ->join('tbl_product', 'tbl_curriculums.product_id', '=', 'tbl_product.product_id')
             ->orderBy('tbl_curriculums.curriculums_id', 'desc')
-            ->get();
+            ->paginate(6);
 
         return view('admin.all_chitietkhoahoc', compact('all_chitiet'));
     }

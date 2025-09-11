@@ -16,7 +16,7 @@ class Gallery2Controller extends Controller
     // Hiển thị tất cả học viên
     public function all_hocvien()
     {
-        $all_gallery = DB::table('tbl_galleris')->orderBy('id', 'desc')->get();
+        $all_gallery = DB::table('tbl_galleris')->orderBy('id', 'desc')->paginate(6);
         return view('admin.all_hocvien', compact('all_gallery'));
     }
 

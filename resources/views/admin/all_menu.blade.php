@@ -73,6 +73,10 @@
                             @endforeach
                         </tbody>
                     </table>
+                          <!-- Thêm phân trang -->
+      <div class="d-flex justify-content-center">
+        {{ $menus->links('pagination::bootstrap-4') }}
+      </div>
                 </div>
 
             </div>

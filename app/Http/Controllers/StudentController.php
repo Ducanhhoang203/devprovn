@@ -48,7 +48,7 @@ public function save_student(Request $request)
 }
     public function all_student(){
         $all_student = DB::table('tbl_student')->join('tbl_product','tbl_product.product_id','=','tbl_student.product_id')
-        ->orderBy('tbl_student.student_id','desc')->get();
+        ->orderBy('tbl_student.student_id','desc')->paginate(6);
         return view('admin.all_student',compact('all_student'));
     }
    public function edit_student($student_id){

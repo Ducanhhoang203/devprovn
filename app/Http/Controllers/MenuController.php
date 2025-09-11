@@ -11,9 +11,9 @@ class MenuController extends Controller
     public function index()
     {
         // Lấy menu cấp cha
-        $menus = DB::table('menus')->whereNull('parent_id')->orderBy('order', 'desc')->get();
+        $menus = DB::table('menus')->whereNull('parent_id')->orderBy('order', 'desc')->paginate(6);
         // Lấy tất cả menu con
-        $children = DB::table('menus')->whereNotNull('parent_id')->orderBy('order', 'desc')->get();
+        $children = DB::table('menus')->whereNotNull('parent_id')->orderBy('order', 'desc')->paginate(6);
         return view('admin.all_menu', compact('menus', 'children'));
     }
 
