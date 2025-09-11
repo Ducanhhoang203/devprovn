@@ -8,7 +8,11 @@
     overflow: hidden;            /* Ẩn phần tràn */
     text-overflow: ellipsis;     /* Dấu ba chấm */
 }
-
+.cs1{
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
 </style>
         <!--Form Back Drop-->
         <div class="form-back-drop"></div>
