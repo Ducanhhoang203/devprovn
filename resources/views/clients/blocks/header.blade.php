@@ -9,7 +9,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
     <!-- Title -->
-    <title>DevproVn -{{ $title }}</title>
+    <title>DevproVN -{{ $title }}</title>
     <!-- Favicon Icon -->
     <link rel="shortcut icon" href="{{ asset('assets/images/logos/favicon.png') }}" type="image/x-icon">
     <!-- Google Fonts -->
@@ -54,7 +54,7 @@
                           <div class="logo-outer">
                             <a href="{{ URL::to('/') }}">
         @if($footer_info2 && $footer_info2->logo_path)
-              <div class="logo"><img src="{{ asset($footer_info2->logo_path) }}" alt="Logo" title="Logo" ></div>
+              <div class="logo"><img src="{{ asset('assets/images/logos/edu5.png') }}" alt="Logo" title="Logo" ></div>
         @else
             <img src="{{ URL::to('uploads/footer/default-logo.png') }}" alt="Logo" title="Logo">
         @endif

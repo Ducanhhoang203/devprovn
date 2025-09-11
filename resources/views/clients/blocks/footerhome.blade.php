@@ -3,20 +3,13 @@
     /* Footer Logo */
 
 
-
+.footer-logo img:hover {
+    transform: scale(1.05); /* zoom nhẹ khi hover */
+}
 
 /* Responsive */
-@media (max-width: 768px) {
-    .footer-logo img {
-        max-width: 140px;
-    }
-}
 
-@media (max-width: 480px) {
-    .footer-logo img {
-        max-width: 120px;
-    }
-}
+
 /* Section title chung */
 .section-title.counter-text-wrap {
     font-size: 28px;       /* kích thước chữ desktop */
