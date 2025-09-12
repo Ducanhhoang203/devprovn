@@ -68,7 +68,7 @@
 										</div>
                                        
                                                                                <div class="item form-group">
-											<label class="col-form-label col-md-3 col-sm-3 label-align" for="last-name">Mở đầu bài viết <span class="required">*</span>
+											<label class="col-form-label col-md-3 col-sm-3 label-align" for="last-name">Đường Dẫn <span class="required">*</span>
 											</label>
 											<div class="col-md-6 col-sm-6 ">
 												<input type="text" id="last-name" name="Baiviet_slug" required="required" class="form-control">

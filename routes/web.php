@@ -89,7 +89,7 @@ route::get('/hoidap',[FaqController::class,'index'])->name('faq');
 route::get('/event',[EventController::class,'index'])->name('Event');
 route::get('/gallery',[galleryController::class,'index'])->name('gallery');
 route::get('/hocvien',[galleryhocvienController::class,'index'])->name('galleryhocvien');
-route::get('/blogs',[blogsController::class,'index'])->name('blogs');
+route::get('/couresit',[blogsController::class,'index'])->name('blogs');
 route::get('/blogsider',[BlogssiderController::class,'add_blogsider'])->name('blogsider');
 route::get('/lienhedevpro',[ContacController::class,'index'])->name('contact');
 route::get('/Formdk',[formdk::class,'index'])->name('formdk');

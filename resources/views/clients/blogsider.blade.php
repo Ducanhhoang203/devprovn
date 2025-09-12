@@ -87,7 +87,7 @@
                  <div class="markdown-content">
     <a href="{{ URL::to('/') }}" class="category">{{ $baiviet->Baiviet_title }}</a>
 
-    <p>{{ $baiviet->Baiviet_slug}}</p>
+   
 
     <div class="image mt-40 mb-30">
         <img src="{{ asset('/uploads/posts/' . $baiviet->Baiviet_image_main) }}" alt="Blog Details">
