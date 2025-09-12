@@ -17,7 +17,7 @@
                             </div>
                              <div class="content">
                                
-                                <h5><a href="{{ URL::to('/viet/'.$baiviet->Baiviet_slug ) }}">{{ $baiviet->Baiviet_title }}</a></h5>
+                                <h5><a href="{{ URL::to('/baiviet/'.$baiviet->Baiviet_slug ) }}">{{ $baiviet->Baiviet_title }}</a></h5>
                             </div>
                         </div>
                     </div>
