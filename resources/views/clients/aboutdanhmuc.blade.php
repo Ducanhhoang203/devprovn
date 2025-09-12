@@ -122,7 +122,7 @@
 
                             </div>
                             <div class="sort-text mb-15 me-4">
-                                Lớp Học Mới
+                               New Class
                             </div>
                             
                         </div>
@@ -130,12 +130,12 @@
                             <div class="destination-item style-three bgc-lighter" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
                             <div class="image">
                                 <span class="badge bgc-pink">{{ $pro->catgory_name }}</span>
-                                <a href="#" class="heart"><i class="fas fa-heart"></i></a>
+
                                 <img src="{{ asset('uploads/classes/' . $pro->class_image) }}" alt="Tour List">
                             </div>
                             <div class="content">
                                 <div class="destination-header">
-                                    <span class="location"><i class="fal fa-map-marker-alt"></i> Ha noi</span>
+                                    <span class="location"><i class="fal fa-map-marker-alt"></i> <a href="https://www.google.com/maps/place/147+P.+Mai+D%E1%BB%8Bch,+Mai+D%E1%BB%8Bch,+C%E1%BA%A7u+Gi%E1%BA%A5y,+H%C3%A0+N%E1%BB%99i,+Vi%E1%BB%87t+Nam/@21.040344,105.774558,16z/data=!4m6!3m5!1s0x313454c90a66a4fd:0x1c9a2fe43fae27dd!8m2!3d21.0403436!4d105.7745576!16s%2Fg%2F11kzj5q8rc?hl=vi&entry=ttu&g_ep=EgoyMDI1MDkwOS4wIKXMDSoASAFQAw%3D%3D">Địa Chỉ</a></span>
                                     <div class="ratting">
                                         <i class="fas fa-star"></i>
                                         <i class="fas fa-star"></i>
