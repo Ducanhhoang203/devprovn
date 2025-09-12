@@ -30,12 +30,12 @@
                         <div class="destination-item tour-grid style-three bgc-lighter" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="100" data-aos-offset="50">
                             <div class="image">
                                 <span class="badge bgc-primary">{{ $pro->brand_name }}</span>
-                                <a href="#" class="heart"><i class="fas fa-heart"></i></a>
-                            <a href="{{ url('/courses/'.$pro->slug) }}">    <img src="{{ asset('uploads/product/' . $pro->product_image)}}" alt="Tour List"></a>
+                               
+                            <a href="{{ url('/courses/'.$pro->slug) }}">    <img src="{{ asset('uploads/product/' . $pro->product_image)}}" alt="courese list"></a>
                             </div>
                             <div class="content">
                                 <div class="destination-header">
-                                    <span class="location"><i class="fal fa-map-marker-alt"></i> hà nội </span>
+                                    <span class="location"><i class="fal fa-map-marker-alt"></i> <a href="https://maps.app.goo.gl/Rh1UrFo2dwb8eQbv5">Địa chỉ</a></span>
                                     <div class="ratting">
                                         <i class="fas fa-star"></i>
                                         <i class="fas fa-star"></i>
@@ -52,7 +52,7 @@
     <span>{{ number_format($pro->product_price, 0, ',', '.') }}</span><span class="currency">/VNĐ</span>
 </span>
 
-                                    <a href="{{ URl::to('/lienhedevpro/#formdk') }}" class="theme-btn style-two style-three">
+                                    <a href="{{ URl::to('/lienhedevpro/#dangkykhoahoc') }}" class="theme-btn style-two style-three">
                                         <span data-hover="đăng ký ngay ">đăng ký ngay </span>
                                         <i class="fal fa-arrow-right"></i>
                                     </a>

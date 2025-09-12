@@ -118,7 +118,7 @@
                         
                         <!-- Menu Button -->
                         <div class="menu-btns py-10">
-                            <a href="{{URL::to('/lienhedevpro/#formdk') }}" class="theme-btn style-two bgc-secondary">
+                            <a href="{{URL::to('/lienhedevpro/#dangkykhoahoc') }}" class="theme-btn style-two bgc-secondary">
                                 <span data-hover="Đăng ký">Đăng ký </span>
                                 <i class="fal fa-arrow-right"></i>
                             </a>

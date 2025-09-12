@@ -1,7 +1,7 @@
 @include('clients.blocks.header')
 
 <!-- Contact Form Area start -->
-<section class="contact-form-area py-70 rel z-1" id="formdk">
+<section class="contact-form-area py-70 rel z-1" id="dangkykhoahoc">
     <div class="container" >
         <div class="row align-items-center">
             <!-- Form -->
@@ -88,7 +88,7 @@
                         </div>
                     </div>
                     <div class="circle-logo mt-3 text-center">
-                        <img src="/assets/images/logos/favicon.png" alt="Logo" class="mb-2">
+                        <img src="/assets/images/logos/favicon1.png" alt="Logo" class="mb-2">
                         <span class="title h2 d-block">Devpro</span>
                     </div>
                 </div>

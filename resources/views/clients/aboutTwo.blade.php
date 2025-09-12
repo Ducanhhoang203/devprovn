@@ -148,7 +148,7 @@
                                 
                                 <div class="destination-footer">
                                     <span class="price"><span>{{ number_format($cla->class_price).' '.'VNĐ' }}</span></span>
-                                    <a href="{{ URl::to('/lienhedevpro/#formdk') }}" class="theme-btn style-two style-three">
+                                    <a href="{{ URl::to('/lienhedevpro/#dangkykhoahoc') }}" class="theme-btn style-two style-three">
                                         <span data-hover="Đăng ký ">Đăng Ký </span>
                                         <i class="fal fa-arrow-right"></i>
                                     </a>
