@@ -2,25 +2,27 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Menu;
 use Illuminate\Http\Request;
-use Illuminate\Support\Facades\DB;
 
 class MenuController extends Controller
 {
     // Hiển thị danh sách menu
     public function index()
     {
-        // Lấy menu cấp cha
-        $menus = DB::table('menus')->whereNull('parent_id')->orderBy('order', 'desc')->paginate(6);
-        // Lấy tất cả menu con
-        $children = DB::table('menus')->whereNotNull('parent_id')->orderBy('order', 'desc')->paginate(6);
-        return view('admin.all_menu', compact('menus', 'children'));
+        // Chỉ phân trang menu cha, kèm children
+        $menus = Menu::with('children')
+            ->whereNull('parent_id')
+            ->orderByDesc('order')
+            ->paginate(6);
+
+        return view('admin.all_menu', compact('menus'));
     }
 
     // Form tạo menu mới
     public function create()
     {
-        $menus = DB::table('menus')->whereNull('parent_id')->get(); // chọn menu cha
+        $menus = Menu::whereNull('parent_id')->get(); // Chọn menu cha
         return view('admin.add_menu', compact('menus'));
     }
 
@@ -28,21 +30,19 @@ class MenuController extends Controller
     public function store(Request $request)
     {
         $request->validate([
-            'title' => 'required|string|max:255',
-            'url' => 'nullable|string|max:255',
+            'title'     => 'required|string|max:255',
+            'url'       => 'nullable|string|max:255',
             'parent_id' => 'nullable|exists:menus,id',
-            'order' => 'nullable|integer',
-            'status' => 'nullable|boolean',
+            'order'     => 'nullable|integer',
+            'status'    => 'nullable|boolean',
         ]);
 
-        DB::table('menus')->insert([
-            'title' => $request->title,
-            'url' => $request->url,
+        Menu::create([
+            'title'     => $request->title,
+            'url'       => $request->url,
             'parent_id' => $request->parent_id,
-            'order' => $request->order ?? 0,
-            'status' => $request->status ?? 1,
-            'created_at' => now(),
-            'updated_at' => now(),
+            'order'     => $request->order ?? 0,
+            'status'    => $request->has('status') ? 1 : 0,
         ]);
 
         return redirect()->route('menus.index')->with('success', 'Menu đã được tạo thành công.');
@@ -51,8 +51,11 @@ class MenuController extends Controller
     // Form sửa menu
     public function edit($id)
     {
-        $menu = DB::table('menus')->where('id', $id)->first();
-        $menus = DB::table('menus')->whereNull('parent_id')->where('id', '!=', $id)->get();
+        $menu  = Menu::findOrFail($id);
+        $menus = Menu::whereNull('parent_id')
+            ->where('id', '!=', $id)
+            ->get();
+
         return view('admin.edit_menu', compact('menu', 'menus'));
     }
 
@@ -60,20 +63,21 @@ class MenuController extends Controller
     public function update(Request $request, $id)
     {
         $request->validate([
-            'title' => 'required|string|max:255',
-            'url' => 'nullable|string|max:255',
-            'parent_id' => 'nullable|exists:menus,id',
-            'order' => 'nullable|integer',
-            'status' => 'nullable|boolean',
+            'title'     => 'required|string|max:255',
+            'url'       => 'nullable|string|max:255',
+            'parent_id' => 'nullable|exists:menus,id|not_in:' . $id,
+            'order'     => 'nullable|integer',
+            'status'    => 'nullable|boolean',
         ]);
 
-        DB::table('menus')->where('id', $id)->update([
-            'title' => $request->title,
-            'url' => $request->url,
+        $menu = Menu::findOrFail($id);
+
+        $menu->update([
+            'title'     => $request->title,
+            'url'       => $request->url,
             'parent_id' => $request->parent_id,
-            'order' => $request->order ?? 0,
-            'status' => $request->status ?? 1,
-            'updated_at' => now(),
+            'order'     => $request->order ?? 0,
+            'status'    => $request->has('status') ? 1 : 0,
         ]);
 
         return redirect()->route('menus.index')->with('success', 'Menu đã được cập nhật.');
@@ -82,23 +86,20 @@ class MenuController extends Controller
     // Xóa menu đệ quy tất cả cấp con
     public function destroy($id)
     {
-        $this->deleteMenuRecursive($id);
+        $menu = Menu::findOrFail($id);
+
+        $this->deleteMenuRecursive($menu);
 
         return redirect()->route('menus.index')->with('success', 'Menu đã được xóa.');
     }
 
-    // Hàm đệ quy xóa menu và tất cả menu con
-    private function deleteMenuRecursive($id)
+    // Hàm đệ quy xoá menu + tất cả menu con
+    private function deleteMenuRecursive(Menu $menu)
     {
-        // Lấy tất cả menu con trực tiếp
-        $children = DB::table('menus')->where('parent_id', $id)->get();
-
-        foreach ($children as $child) {
-            // Xóa đệ quy menu con
-            $this->deleteMenuRecursive($child->id);
+        foreach ($menu->children as $child) {
+            $this->deleteMenuRecursive($child);
         }
 
-        // Xóa menu hiện tại
-        DB::table('menus')->where('id', $id)->delete();
+        $menu->delete();
     }
 }
