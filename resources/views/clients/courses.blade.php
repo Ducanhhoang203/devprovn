@@ -35,7 +35,7 @@
                             </div>
                             <div class="content">
                                 <div class="destination-header">
-                                    <span class="location"><i class="fal fa-map-marker-alt"></i> <a href="https://maps.app.goo.gl/Rh1UrFo2dwb8eQbv5">Địa chỉ</a></span>
+                                    <span class="location"><i class="fal fa-map-marker-alt"></i> <a href="https://www.google.com/maps?ll=21.040344,105.774558&z=16&t=m&hl=vi&gl=US&mapclient=embed&q=147+P.+Mai+D%E1%BB%8Bch+Mai+D%E1%BB%8Bch+C%E1%BA%A7u+Gi%E1%BA%A5y+H%C3%A0+N%E1%BB%99i">Địa chỉ</a></span>
                                     <div class="ratting">
                                         <i class="fas fa-star"></i>
                                         <i class="fas fa-star"></i>
