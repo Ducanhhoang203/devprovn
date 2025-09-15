@@ -1,6 +1,26 @@
 @include('clients.blocks.header')
        
 <style>
+    .row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch; /* ép các col cao bằng nhau */
+}
+    .destination-item {
+    display: flex;
+    flex-direction: column;
+    height: 100%; /* luôn cao bằng col */
+}
+
+.destination-item .content {
+    flex: 1; /* đẩy phần nội dung giãn đầy khung */
+    display: flex;
+    flex-direction: column;
+}
+.destination-item .destination-footer {
+    margin-top: auto; /* footer luôn dính đáy card */
+}
+
  .product-desc {
     display: -webkit-box;
     -webkit-line-clamp: 2;
