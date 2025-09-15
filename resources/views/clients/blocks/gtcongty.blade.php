@@ -374,7 +374,7 @@ body {
 
 .donation-part img {
     width: 100%;
-    max-width: 300px;  /* ảnh lớn hơn */
+    max-width: 400px;  /* ảnh lớn hơn */
     border-radius: 15px;
     margin-bottom: 20px;
 }
@@ -472,8 +472,8 @@ body {
         text-align: center;
     }
     .testi-wrap .img-part {
-        width: 220px;
-        height: 300px;
+        width: 100px;
+        height: 200px;
         margin-bottom: 15px;
     }
 }
@@ -493,7 +493,7 @@ body {
 .about-tabs {
   position: absolute;
   top: 50%;             /* căn giữa dọc theo ảnh */
-  left: 86%;           /* khoảng cách từ mép trái */
+  right:-25%;           /* khoảng cách từ mép trái */
   transform: translateY(-50%);
   display: flex;
   flex-direction: column;
@@ -505,7 +505,7 @@ body {
 
 .about-tabs .nav-link {
   width: 220px;
-  height: 90px;
+  height: 110px;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -925,8 +925,7 @@ body {
 							<div class="sub-title orange">Instructor</div>
 							<h2 class="title mb-0">Expert Teachers</h2>
 					</div>
-					<div class="rs-carousel owl-carousel nav-style2 orange-color" data-loop="true" data-items="3" data-margin="30" data-autoplay="true" data-hoverpause="true" data-autoplay-timeout="5000" data-smart-speed="800" data-dots="false" data-nav="true" data-nav-speed="false" data-center-mode="false" data-mobile-device="1" data-mobile-device-nav="false" data-mobile-device-dots="false" data-ipad-device="2" data-ipad-device-nav="false" data-ipad-device-dots="false" data-ipad-device2="2" data-ipad-device-nav2="false" data-ipad-device-dots2="false" data-md-device="3" data-md-device-nav="true" data-md-device-dots="false">
-						
+					<div class="rs-carousel owl-carousel nav-style2 orange-color" data-loop="true" data-items="3" data-margin="30" data-autoplay="true" data-hoverpause="true" data-autoplay-timeout="5000" data-smart-speed="800" data-dots="false" data-nav="true" data-nav-speed="false" data-center-mode="false" data-mobile-device="1" data-mobile-device-nav="false" data-mobile-device-dots="false" data-ipad-device="2" data-ipad-device-nav="false" data-ipad-device-dots="false" data-ipad-device2="2" data-ipad-device-nav2="false" data-ipad-device-dots2="false" data-md-device="3" data-md-device-nav="true" data-md-device-dots="false">	
 					<div class="row justify-content-center">
       
                 <div class="col-xl-3 col-lg-4 col-sm-6 mb-4">
