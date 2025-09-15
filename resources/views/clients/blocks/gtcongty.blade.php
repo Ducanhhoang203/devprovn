@@ -1,11 +1,58 @@
 @include('clients.blocks.header')
 <style>
-	/* Reset cơ bản */
+	/* ================== RESET ================== */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #333;
+    background: #fff;
+    line-height: 1.6;
+}
+/* Tabs About Section */
+.about-left {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.about-left img {
+  width: 50%;
+  border-radius: 10px;
+}
+
+/* Tabs list */
+.about-tabs {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.about-tabs .nav-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  border-radius: 10px;
+  background: #0b1a2c;
+  color: #fff;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.about-tabs .nav-link.active {
+  background: #ff6600;
+}
+
+.about-tabs .nav-link:hover {
+  background: #ff8533;
+  transform: translateX(5px);
+}
 
 
-
-/* Section Title */
-/* .sec-title .sub-title {
+/* ================== SECTION TITLE ================== */
+.sec-title .sub-title {
     font-size: 15px;
     font-weight: 600;
     color: #ff6600;
@@ -80,7 +127,7 @@
 .rs-cta .video-wrap i {
     font-size: 28px;
     border: 2px solid #fff;
-    border-radius: 50%;
+   
     padding: 10px;
     transition: all 0.4s ease;
 }
@@ -103,60 +150,121 @@
 }
 
 /* ================== COUNTER ================== */
-.rs-counter {
-    background: #f9fafc;
+/* Container chung */
+.rs-counter .counter-item {
+    position: relative; /* tạo context cho số */
+    text-align: center;
 }
-.counter-item {
-    background: #fff;
-    border-radius: 15px;
-    padding: 30px 20px;
-    box-shadow: 0 6px 18px rgba(0,0,0,0.05);
-    transition: transform 0.4s ease, box-shadow 0.4s ease;
+
+/* Background image */
+.rs-counter .counter-bg img {
+    width: 100%;
+    display: block;
 }
-.counter-item:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+
+/* Text (số + tiêu đề) căn giữa ảnh */
+.rs-counter .counter-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
 }
-.counter-text h2 {
-    font-size: 40px;
+
+/* Số (counter) */
+.rs-counter .counter-text .rs-count {
+    font-size: 28px; /* nhỏ hơn mặc định */
     font-weight: 700;
-    color: #ff6600;
-    margin-bottom: 5px;
+    color: #ff6600; /* màu nổi bật */
+    margin: 0;
 }
-.counter-text h4 {
-    font-size: 18px;
+
+/* Nếu muốn thêm K+ hay % */
+.rs-counter .counter-text .rs-count.kplus::after {
+    content: '+';
+    font-size: 28px;
+    margin-left: 2px;
+}
+
+.rs-counter .counter-text .rs-count.percent::after {
+    content: '%';
+    font-size: 28px;
+    margin-left: 2px;
+}
+
+/* Tiêu đề nhỏ gọn */
+.rs-counter .counter-text .title {
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: 5px;
     color: #333;
 }
 
+
 /* ================== TABS (About History) ================== */
+/* ========== ABOUT TABS (History, Mission, Admin) ========== */
+/* Container cho ảnh và tabs */
+.img-part {
+    position: relative;
+}
+
+/* Bọc cả ảnh và tabs */
+.img-part {
+   display: flex;              /* Đặt ảnh và menu cạnh nhau */
+    align-items: flex-start;    /* Căn đỉnh */
+    gap: 20px;     
+}
+
+.img-part img {
+    max-width: 50%;             /* Ảnh chiếm 50% */
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Ảnh chiếm bên trái */
+
+
+/* Tabs nằm bên phải ảnh */
+.histort-part {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+   
+}
+
+/* Style cho từng tab */
 .histort-part .nav-link {
+     display: block;
+    margin-bottom: 15px;
+    padding: 15px 20px;
+    border-radius: 10px;
+    background: #0b1a2c;
+    color: #fff;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+/* Icon trong tab */
+.histort-part .nav-link .icon-part {
+    font-size: 20px;
     display: flex;
     align-items: center;
-    font-weight: 600;
-    color: #444;
-    padding: 12px 18px;
-    border-radius: 8px;
-    background: #f1f1f1;
-    margin-bottom: 10px;
-    transition: all 0.4s ease;
+    justify-content: center;
 }
-.histort-part .nav-link.active,
-.histort-part .nav-link:hover {
+
+/* Tab active */
+.histort-part .nav-link.active {
     background: #ff6600;
     color: #fff;
 }
-.histort-part .icon-part {
-    margin-right: 8px;
-    font-size: 18px;
+
+/* Hover */
+.histort-part .nav-link:hover {
+    background: #ff8533;
+    transform: translateX(5px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
 }
-.tab-content img {
-    border-radius: 12px;
-    margin-top: 20px;
-    transition: transform 0.4s ease;
-}
-.tab-content img:hover {
-    transform: scale(1.03);
-}
+
+
 
 /* ================== TEAM ================== */
 #rs-team {
@@ -207,7 +315,7 @@
     color: #fff;
     width: 32px;
     height: 32px;
-    border-radius: 50%;
+
     transition: all 0.4s ease;
 }
 .team-item .social-links a:hover {
@@ -234,12 +342,11 @@
     box-shadow: 0 8px 25px rgba(0,0,0,0.1);
 }
 .testi-wrap .img-part img {
-    border-radius: 50%;
-    width: 80px;
-    height: 80px;
-    object-fit: cover;
-    border: 3px solid #ff6600;
+    width: 200px;
+    height: 150px;
+    border: 2px solid #ff6600;
 }
+
 .testi-wrap .desc {
     font-size: 15px;
     color: #555;
@@ -254,82 +361,45 @@
 .testi-wrap .designation {
     font-size: 14px;
     color: #ff6600;
-} */
+}
+.rs-about-video .video-img-part {
+    position: relative; /* tạo context cho nút play */
+    text-align: center;
+}
+
+.rs-about-video .video-img-part img {
+    width: 100%;
+    display: block;
+}
+
+.rs-about-video .video-img-part .popup-videos {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 60px; /* kích thước icon */
+    color: #ff6600; /* màu cam nổi bật */
+    background: rgba(255,255,255,0.2); /* nền mờ cho nút */
+    width: 120px;
+    height: 120px;
+    line-height: 80px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.rs-about-video .video-img-part .popup-videos:hover {
+    background: rgba(255,102,0,0.8);
+    color: #fff;
+    transform: translate(-50%, -50%) scale(1.1);
+}
 
 </style>
 
    <!-- Canvas Menu start -->
-                <nav class="right_menu_togle hidden-md">
-                    <div class="close-btn">
-                        <div id="nav-close">
-                            <div class="line">
-                                <span class="line1"></span><span class="line2"></span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="canvas-logo">
-                        <a href="index.html"><img src="assets/images/dark-logo.png" alt="logo"></a>
-                    </div>
-                    <div class="offcanvas-text">
-                        <p>We denounce with righteous indige nationality and dislike men who are so beguiled and demo  by the charms of pleasure of the moment data com so blinded by desire.</p>
-                    </div>
-                    <div class="offcanvas-gallery">
-                        <div class="gallery-img">
-                            <a class="image-popup" href="assets/images/gallery/1.jpg"><img src="assets/images/gallery/1.jpg" alt=""></a>
-                        </div>
-                        <div class="gallery-img">
-                            <a class="image-popup" href="assets/images/gallery/2.jpg"><img src="assets/images/gallery/2.jpg" alt=""></a>
-                        </div>
-                        <div class="gallery-img">
-                            <a class="image-popup" href="assets/images/gallery/3.jpg"><img src="assets/images/gallery/3.jpg" alt=""></a>
-                        </div>
-                        <div class="gallery-img">
-                            <a class="image-popup" href="assets/images/gallery/4.jpg"><img src="assets/images/gallery/4.jpg" alt=""></a>
-                        </div>
-                        <div class="gallery-img">
-                            <a class="image-popup" href="assets/images/gallery/5.jpg"><img src="assets/images/gallery/5.jpg" alt=""></a>
-                        </div>
-                        <div class="gallery-img">
-                            <a class="image-popup" href="assets/images/gallery/6.jpg"><img src="assets/images/gallery/6.jpg" alt=""></a>
-                        </div>
-                    </div>
-                    <div class="map-img">
-                        <img src="assets/images/map.jpg" alt="">
-                    </div>
-                    <div class="canvas-contact">
-                        <ul class="social">
-                            <li><a href="#"><i class="fa fa-facebook"></i></a></li>
-                            <li><a href="#"><i class="fa fa-twitter"></i></a></li>
-                            <li><a href="#"><i class="fa fa-pinterest-p"></i></a></li>
-                            <li><a href="#"><i class="fa fa-linkedin"></i></a></li>
-                        </ul>
-                    </div>
-                </nav>
-                <!-- Canvas Menu end -->
-            </header>
-            <!--Header End-->
-        </div>
-        <!--Full width header End-->
-
-
-		<!-- Main content Start -->
-		<div class="main-content">
-			<!-- Breadcrumbs Start -->
-			<div class="rs-breadcrumbs breadcrumbs-overlay">
-					<div class="breadcrumbs-img">
-							<img src="assets/images/breadcrumbs/2.jpg" alt="Breadcrumbs Image">
-					</div>
-					<div class="breadcrumbs-text white-color">
-							<h1 class="page-title">About Us</h1>
-							<ul>
-								<li>
-									<a class="active" href="index.html">Home</a>
-								</li>
-								<li>About Us</li>
-							</ul>
-					</div>
-			</div>
-			<!-- Breadcrumbs End -->
+         
 
 			<!-- About Section Start -->
 			<div id="rs-about" class="rs-about style1 pt-100 pb-100 md-pt-70 md-pb-70">
@@ -337,7 +407,7 @@
 					<div class="row align-items-center">
 						<div class="col-lg-6 order-last padding-0 md-pl-15 md-pr-15 md-mb-30">
 							<div class="img-part">
-								<img class="" src="assets/images/about/about2orange.png" alt="About Image">
+								<img class="" src="assets/images/icon/about2.png" alt="About Image">
 							</div>
 						</div>
 						<div class="col-lg-6 pr-70 md-pr-15">
@@ -354,31 +424,16 @@
 			<!-- About Section End -->
 
 			<!-- CTA Section Start -->
-			<div class="rs-cta style2">
-				<div class="partition-bg-wrap inner-page">
-					<div class="container">
-						<div class="row y-bottom">
-							<div class="col-lg-6 pb-50 md-pt-70 md-pb-70">
-								<div class="video-wrap">
-									<a class="popup-videos" href="https://www.youtube.com/watch?v=atMUy_bPoQI">
-											<i class="fa fa-play"></i>
-											<h4 class="title mb-0">Take a Video  Tour at Educavo</h4>
-										</a>
-								</div>
-							</div>
-							<div class="col-lg-6 pl-62 pt-134 pb-150 md-pt-50 md-pb-50 md-pl-15">
-								<div class="sec-title mb-40 md-mb-20">
-										<h2 class="title mb-16">Admission Open for 2020</h2>
-										<div class="desc">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed eius to mod tempor incididunt ut labore et dolore magna aliqua. Ut enims ad minim veniam. Aenean massa. Cum sociis natoque penatibus et magnis.</div>
-								</div>
-								<div class="btn-part">
-										<a class="readon2 orange" href="#">Apply Now</a>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
+			   <div id="rs-about-video" class="rs-about-video pt-100 pb-100 md-pt-70 md-pb-70">
+                <div class="container">
+                    <div class="video-img-part media-icon orange-color2">
+                        <img src="assets/images/icon/about-video-bg-orange.png" alt="Video Bg Image">
+                        <a class="popup-videos" href="https://www.youtube.com/watch?v=atMUy_bPoQI">
+                            <i class="fa fa-play"> Video giới thiệu</i>
+                        </a>
+                    </div>
+                </div>
+            </div>
 			<!-- CTA Section End -->
 
 			<!-- Counter Section Start -->
@@ -388,7 +443,7 @@
 						<div class="col-md-4 sm-mb-30">
 							<div class="counter-item text-center">
 								<div class="counter-bg">
-									<img src="assets/images/counter/bg1.png" alt="Counter Image">
+									<img src="assets/images/icon/bg.png" alt="Counter Image">
 								</div>
 								<div class="counter-text">
 									<h2 class="rs-count kplus">2</h2>
@@ -399,7 +454,7 @@
 						<div class="col-md-4 sm-mb-30">
 							<div class="counter-item text-center">
 								<div class="counter-bg">
-									<img src="assets/images/counter/bg2.png" alt="Counter Image">
+									<img src="assets/images/icon/bg2.png" alt="Counter Image">
 								</div>
 								<div class="counter-text">
 									<h2 class="rs-count">3.50</h2>
@@ -410,7 +465,7 @@
 						<div class="col-md-4">
 							<div class="counter-item text-center">
 								<div class="counter-bg">
-									<img src="assets/images/counter/bg3.png" alt="Counter Image">
+									<img src="assets/images/icon/bg3.png" alt="Counter Image">
 								</div>
 								<div class="counter-text">
 									<h2 class="rs-count percent">95</h2>
@@ -423,66 +478,72 @@
 			</div>
 			<!-- Counter Section End -->
 
-			<!-- About Section Start -->
-			<div class="rs-about style1 pt-100 pb-100 md-pt-70 md-pb-70">
-				<div class="container">
-					<div class="row align-items-center">
-						<div class="col-lg-6 padding-0 md-pl-15 md-pr-15 md-mb-30">
-							<div class="img-part">
-								<img class="" src="assets/images/about/history.png" alt="About Image">
-							</div>
-                            <ul class="nav nav-tabs histort-part" id="myTab" role="tablist">
-                                <li class="nav-item tab-btns single-history">
-                                    <a class="nav-link tab-btn active" id="about-history-tab" data-toggle="tab" href="#about-history" role="tab" aria-controls="about-history" aria-selected="true"><span class="icon-part"><i class="flaticon-banknote"></i></span>History</a>
-                                </li>
-                                <li class="nav-item tab-btns single-history">
-                                    <a class="nav-link tab-btn" id="about-mission-tab" data-toggle="tab" href="#about-mission" role="tab" aria-controls="about-mission" aria-selected="false"><span class="icon-part"><i class="flaticon-flower"></i></span>Mission & Vission</a>
-                                </li>
-                                <li class="nav-item tab-btns single-history last-item">
-                                    <a class="nav-link tab-btn" id="about-admin-tab" data-toggle="tab" href="#about-admin" role="tab" aria-controls="about-admin" aria-selected="false"><span class="icon-part"><i class="flaticon-analysis"></i></span>Administration</a>
-                                </li>
-                            </ul>
-						</div>
-						<div class="offset-lg-1"></div>
-						<div class="col-lg-5">
-							<div class="tab-content tabs-content" id="myTabContent">
-                                <div class="tab-pane tab fade show active" id="about-history" role="tabpanel" aria-labelledby="about-history-tab">
-                                    <div class="sec-title mb-25">
-                                        <h2 class="title">Educavo History</h2>
-                                        <div class="desc">At vero eos et accusamus et iusto odio dignissimos ducimus qui blan ditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, sim ilique sunt in culpa.</div>
-                                    </div>
-                                    <div class="tab-img">
-                                        <img class="" src="assets/images/about/tab1.jpg" alt="Tab Image">
-                                    </div>
-                                </div>
-                                <div class="tab-pane fade" id="about-mission" role="tabpanel" aria-labelledby="about-mission-tab">
-                                    <div class="sec-title mb-25">
-                                        <h2 class="title">Educavo Mission</h2>
-                                        <div class="desc">At vero eos et accusamus et iusto odio dignissimos ducimus qui blan ditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, sim ilique sunt in culpa.</div>
-                                    </div>
-                                    <div class="tab-img">
-                                        <img class="" src="assets/images/about/tab2.jpg" alt="Tab Image">
-                                    </div>
-                                </div>
-                                <div class="tab-pane fade" id="about-admin" role="tabpanel" aria-labelledby="about-admin-tab">
-                                    <div class="sec-title mb-25">
-                                        <h2 class="title">Educavo Administration</h2>
-                                        <div class="desc">At vero eos et accusamus et iusto odio dignissimos ducimus qui blan ditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, sim ilique sunt in culpa.</div>
-                                    </div>
-                                    <div class="tab-img">
-                                        <img class="" src="assets/images/about/tab3.jpg" alt="Tab Image">
-                                    </div>
-                                </div>
-                            </div>
-						</div>
-					</div>
-                    <!-- Intro Info Tabs-->
-                    <div class="intro-info-tabs">
-                        
-                    </div>
-				</div>
-			</div>
-			<!-- About Section End -->
+		<!-- About Section Start -->
+<div class="rs-about style1 pt-100 pb-100 md-pt-70 md-pb-70">
+  <div class="container">
+    <div class="row align-items-center">
+      
+      <!-- Cột trái: Ảnh + Tabs -->
+      <div class="col-lg-6 md-mb-30">
+        <div class="about-left">
+          <!-- Ảnh -->
+          <img src="assets/images/icon/history.png" alt="About Image">
+
+          <!-- Tabs -->
+          <ul class="nav nav-tabs about-tabs" id="aboutTab" role="tablist">
+            <li class="nav-item">
+              <a class="nav-link active" id="history-tab" data-toggle="tab" href="#history" role="tab"> 
+                <i class="flaticon-banknote"></i> History
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" id="mission-tab" data-toggle="tab" href="#mission" role="tab"> 
+                <i class="flaticon-flower"></i> Mission & Vision
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" id="admin-tab" data-toggle="tab" href="#admin" role="tab"> 
+                <i class="flaticon-analysis"></i> Administration
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Cột phải: Nội dung Tab -->
+      <div class="col-lg-6">
+        <div class="tab-content" id="aboutTabContent">
+
+          <!-- History -->
+          <div class="tab-pane fade show active" id="history" role="tabpanel" aria-labelledby="history-tab">
+            <h2 class="title">Educavo History</h2>
+            <p>At vero eos et accusamus et iusto odio dignissimos...</p>
+            <img src="assets/images/icon/tab1.jpg" alt="Tab Image" class="img-fluid">
+          </div>
+
+          <!-- Mission -->
+          <div class="tab-pane fade" id="mission" role="tabpanel" aria-labelledby="mission-tab">
+            <h2 class="title">Educavo Mission</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+            <img src="assets/images/about/tab2.jpg" alt="Tab Image" class="img-fluid">
+          </div>
+
+          <!-- Administration -->
+          <div class="tab-pane fade" id="admin" role="tabpanel" aria-labelledby="admin-tab">
+            <h2 class="title">Educavo Administration</h2>
+            <p>Sed ut perspiciatis unde omnis iste natus error sit...</p>
+            <img src="assets/images/about/tab3.jpg" alt="Tab Image" class="img-fluid">
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- About Section End -->
+
 
 			<!-- Team Section Start -->
 			<div id="rs-team" class="rs-team style1 orange-color pt-94 pb-100 md-pt-64 md-pb-70 gray-bg">
@@ -492,45 +553,153 @@
 							<h2 class="title mb-0">Expert Teachers</h2>
 					</div>
 					<div class="rs-carousel owl-carousel nav-style2 orange-color" data-loop="true" data-items="3" data-margin="30" data-autoplay="true" data-hoverpause="true" data-autoplay-timeout="5000" data-smart-speed="800" data-dots="false" data-nav="true" data-nav-speed="false" data-center-mode="false" data-mobile-device="1" data-mobile-device-nav="false" data-mobile-device-dots="false" data-ipad-device="2" data-ipad-device-nav="false" data-ipad-device-dots="false" data-ipad-device2="2" data-ipad-device-nav2="false" data-ipad-device-dots2="false" data-md-device="3" data-md-device-nav="true" data-md-device-dots="false">
-						<div class="team-item">
-							<img src="assets/images/team/1.jpg" alt="">
-							<div class="content-part">
-								<h4 class="name"><a href="team-single.html">Jhon Pedrocas</a></h4>
-								<span class="designation">Professor</span>
-								<ul class="social-links">
-										<li><a href="#"><i class="fa fa-facebook"></i></a></li>
-										<li><a href="#"><i class="fa fa-twitter"></i></a></li>
-										<li><a href="#"><i class="fa fa-linkedin"></i></a></li>
-										<li><a href="#"><i class="fa fa-google-plus"></i></a></li>
-								</ul>
-							</div>
-						</div>
-						<div class="team-item">
-							<img src="assets/images/team/2.jpg" alt="">
-							<div class="content-part">
-								<h4 class="name"><a href="team-single.html">Jesika Albenian</a></h4>
-								<span class="designation">Professor</span>
-								<ul class="social-links">
-										<li><a href="#"><i class="fa fa-facebook"></i></a></li>
-										<li><a href="#"><i class="fa fa-twitter"></i></a></li>
-										<li><a href="#"><i class="fa fa-linkedin"></i></a></li>
-										<li><a href="#"><i class="fa fa-google-plus"></i></a></li>
-								</ul>
-							</div>
-						</div>
-						<div class="team-item">
-							<img src="assets/images/team/3.jpg" alt="">
-							<div class="content-part">
-								<h4 class="name"><a href="team-single.html">Alex Anthony</a></h4>
-								<span class="designation">Professor</span>
-								<ul class="social-links">
-										<li><a href="#"><i class="fa fa-facebook"></i></a></li>
-										<li><a href="#"><i class="fa fa-twitter"></i></a></li>
-										<li><a href="#"><i class="fa fa-linkedin"></i></a></li>
-										<li><a href="#"><i class="fa fa-google-plus"></i></a></li>
-								</ul>
-							</div>
-						</div>
+						
+					<div class="row justify-content-center">
+      
+                <div class="col-xl-3 col-lg-4 col-sm-6 mb-4">
+                    <div class="team-item hover-content" 
+                         data-aos="fade-up" 
+                         data-aos-delay="50" 
+                         data-aos-duration="1500" 
+                         data-aos-offset="50">
+                        <img src="assets/images/team/guide1.jpg" 
+                             alt="" class="img-fluid">
+                        <div class="content">
+                            <h6></h6>
+                            <span></span>
+                            <div class="social-style-one inner-content">
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-lg-4 col-sm-6 mb-4">
+                    <div class="team-item hover-content" 
+                         data-aos="fade-up" 
+                         data-aos-delay="50" 
+                         data-aos-duration="1500" 
+                         data-aos-offset="50">
+                        <img src="assets/images/team/guide1.jpg" 
+                             alt="" class="img-fluid">
+                        <div class="content">
+                            <h6></h6>
+                            <span></span>
+                            <div class="social-style-one inner-content">
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                   <div class="col-xl-3 col-lg-4 col-sm-6 mb-4">
+                    <div class="team-item hover-content" 
+                         data-aos="fade-up" 
+                         data-aos-delay="50" 
+                         data-aos-duration="1500" 
+                         data-aos-offset="50">
+                        <img src="assets/images/team/guide1.jpg" 
+                             alt="" class="img-fluid">
+                        <div class="content">
+                            <h6></h6>
+                            <span></span>
+                            <div class="social-style-one inner-content">
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                   <div class="col-xl-3 col-lg-4 col-sm-6 mb-4">
+                    <div class="team-item hover-content" 
+                         data-aos="fade-up" 
+                         data-aos-delay="50" 
+                         data-aos-duration="1500" 
+                         data-aos-offset="50">
+                        <img src="assets/images/team/guide1.jpg" 
+                             alt="" class="img-fluid">
+                        <div class="content">
+                            <h6></h6>
+                            <span></span>
+                            <div class="social-style-one inner-content">
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                   <div class="col-xl-3 col-lg-4 col-sm-6 mb-4">
+                    <div class="team-item hover-content" 
+                         data-aos="fade-up" 
+                         data-aos-delay="50" 
+                         data-aos-duration="1500" 
+                         data-aos-offset="50">
+                        <img src="assets/images/team/guide1.jpg" 
+                             alt="" class="img-fluid">
+                        <div class="content">
+                            <h6></h6>
+                            <span></span>
+                            <div class="social-style-one inner-content">
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                   <div class="col-xl-3 col-lg-4 col-sm-6 mb-4">
+                    <div class="team-item hover-content" 
+                         data-aos="fade-up" 
+                         data-aos-delay="50" 
+                         data-aos-duration="1500" 
+                         data-aos-offset="50">
+                        <img src="assets/images/team/guide1.jpg" 
+                             alt="" class="img-fluid">
+                        <div class="content">
+                            <h6></h6>
+                            <span></span>
+                            <div class="social-style-one inner-content">
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                   <div class="col-xl-3 col-lg-4 col-sm-6 mb-4">
+                    <div class="team-item hover-content" 
+                         data-aos="fade-up" 
+                         data-aos-delay="50" 
+                         data-aos-duration="1500" 
+                         data-aos-offset="50">
+                        <img src="assets/images/team/guide1.jpg" 
+                             alt="" class="img-fluid">
+                        <div class="content">
+                            <h6></h6>
+                            <span></span>
+                            <div class="social-style-one inner-content">
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+     
+        </div>
+                	
+                			
 					</div>
 				</div>
 			</div>
@@ -542,7 +711,7 @@
 					<div class="row">
 						<div class="col-lg-5 pr-90 md-pr-15 md-mb-30">
 							<div class="donation-part">
-								<img src="assets/images/donor/1.jpg" alt="">
+								<img src="assets/images/icon/1-c.jpg" alt="">
 								<h3 class="title mb-10">Donation helps us</h3>
 								<div class="desc mb-38">Lorem ipsum dolor sit amet, consectetur adipisic ing elit, sed eius to mod tempors incididunt ut labore et dolore magna this aliqua  enims ad minim.</div>
 								<div class="btn-part">
@@ -553,7 +722,7 @@
 						<div class="col-lg-7 lg-pl-0 ml--15 md-ml-0">
 							<div class="testi-wrap mb-50">
 								<div class="img-part">
-									<img src="assets/images/testimonial/style2/1.jpg" alt="">
+									<img src="assets/images/icon/1-c1.jpg" alt="">
 								</div>
 								<div class="content-part new-content pt-12">
 									<div class="desc">Education is the passport to the future for tomorrow belongs to those who prepare for it today</div>
@@ -565,7 +734,7 @@
 							</div>
 							<div class="testi-wrap">
 								<div class="img-part">
-									<img src="assets/images/testimonial/style2/2.jpg" alt="">
+									<img src="assets/images/icon/1-c2.jpg" alt="">
 								</div>
 								<div class="content-part new-content pt-12">
 									<div class="desc">Education is the passport to the future for tomorrow belongs to those who prepare for it today</div>

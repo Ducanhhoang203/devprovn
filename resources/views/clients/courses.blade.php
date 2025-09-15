@@ -33,10 +33,6 @@
 </style>
         <!--Form Back Drop-->
         <div class="form-back-drop"></div>
-        
-        
-
-
         <section class="tour-grid-page py-100 rel z-2">
             <div class="container">
               <h3 class="cs1">Các Khóa Học Tại DevPro</h3>
@@ -46,8 +42,7 @@
                    <div class="col-xl-3 col-md-4 col-sm-6">
                         <div class="destination-item tour-grid style-three bgc-lighter" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="100" data-aos-offset="50">
                             <div class="image">
-                                <span class="badge bgc-primary">{{ $pro->brand_name }}</span>
-                               
+                                <span class="badge bgc-primary">{{ $pro->brand_name }}</span>        
                             <a href="{{ url('/courses/'.$pro->slug) }}">    <img src="{{ asset('uploads/product/' . $pro->product_image)}}" alt="courese list"></a>
                             </div>
                             <div class="content">
