@@ -20,6 +20,12 @@
 .destination-item .destination-footer {
     margin-top: auto; /* footer luôn dính đáy card */
 }
+.destination-item {
+    min-height: 320px;
+    max-height: 400px;
+    overflow: hidden;
+}
+
 
  .product-desc {
     display: -webkit-box;
@@ -58,7 +64,7 @@
                 <hr class="mb-50">
                 <div class="row">
                 @foreach ($all_product as $key =>$pro)
-                   <div class="col-xl-4 col-md-6">
+                   <div class="col-xl-3 col-md-4 col-sm-6">
                         <div class="destination-item tour-grid style-three bgc-lighter" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="100" data-aos-offset="50">
                             <div class="image">
                                 <span class="badge bgc-primary">{{ $pro->brand_name }}</span>
