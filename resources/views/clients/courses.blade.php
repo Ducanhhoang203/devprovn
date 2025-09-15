@@ -9,7 +9,7 @@
 
 /* Nếu muốn card không quá cao thì chỉ set max-height, bỏ min-height */
 .destination-item {
-    height:550px;
+    height:520px;
     overflow: hidden;
 }
 
