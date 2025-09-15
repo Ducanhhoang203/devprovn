@@ -4579,7 +4579,7 @@ h6, .h6, blockquote {
         max-width: none; }
       .destination-item.style-three.tour-grid .content {
         padding: 20px 30px 30px; }
-        @media only screen and (max-width: 375px) {
+        @media only screen and (max-width: 255px) {
           .destination-item.style-three.tour-grid .content {
             padding-left: 20px;
             padding-right: 20px; } }
@@ -4597,7 +4597,7 @@ h6, .h6, blockquote {
     .destination-item.style-four .destination-footer .read-more,
     .destination-item.style-four .destination-footer .price span {
       color: var(--heading-color); }
-    @media only screen and (min-width: 576px) {
+    @media only screen and (min-width: 356px) {
       .destination-item.style-four.image-left {
         display: -webkit-box;
         display: -ms-flexbox;
@@ -4609,7 +4609,7 @@ h6, .h6, blockquote {
       -ms-flex-item-align: center;
       -ms-grid-row-align: center;
       align-self: center; }
-      @media only screen and (min-width: 576px) {
+      @media only screen and (min-width: 356px) {
         .destination-item.style-four.image-left .image {
           max-width: 46%; } }
     .destination-item.style-four.image-left .content {
@@ -4624,7 +4624,7 @@ h6, .h6, blockquote {
       -webkit-box-align: start;
       -ms-flex-align: start;
       align-items: flex-start; }
-      @media only screen and (max-width: 575px) {
+      @media only screen and (max-width: 355px) {
         .destination-item.style-four.image-left .content {
           padding-top: 30px;
           padding-bottom: 40px; } }

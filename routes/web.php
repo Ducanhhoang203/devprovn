@@ -31,6 +31,7 @@ use App\Http\Controllers\Gallery2Controller;
 use App\Http\Controllers\NewsletterController;
 use App\Http\Controllers\MenuController;
 use App\Http\Controllers\BannerController;
+use App\Http\Controllers\GTController;
 
 Route::get('/quanly', [AuthController::class, 'showLoginForm'])->name('login.form'); // form login
 Route::post('/login', [AuthController::class, 'login'])->name('login'); // xử lý login
@@ -215,6 +216,7 @@ Route::get('/delete-class/{id}', [ClassController::class, 'delete_class'])
 // Xem chi tiết lớp theo slug
 Route::get('/class/{slug}', [ClassController::class, 'detail_class_by_slug'])
     ->name('class-detail');
+Route::get('/gtcongty',[GTController::class, 'index'])->name('gtct');
 
 
 
