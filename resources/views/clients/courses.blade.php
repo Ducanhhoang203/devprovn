@@ -30,14 +30,15 @@
 }
 .product-desc {
     display: -webkit-box;
-    -webkit-line-clamp: 2;
+    -webkit-line-clamp: 2;       /* Giới hạn 2 dòng */
     -webkit-box-orient: vertical;
     overflow: hidden;
     text-overflow: ellipsis;
-    display: block; /* fallback cho trình duyệt không hỗ trợ */
-    max-height: 3em; /* ~2 dòng (1.5em mỗi dòng) */
-    line-height: 1.5em;
+    line-height: 1.5em;          /* Chiều cao 1 dòng */
+    max-height: 3em;             /* 2 dòng = 3em */
+    min-height: 3em;             /* Giữ cố định chiều cao */
 }
+
 
 .cs1{
     text-align: center;
