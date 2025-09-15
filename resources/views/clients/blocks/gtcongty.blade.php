@@ -15,39 +15,67 @@ body {
 }
 
 .about-left img {
-  width: 50%;
+  width: 85%;
   border-radius: 10px;
 }
 
 /* Tabs list */
 .about-tabs {
-  list-style: none;
-  padding: 0;
-  margin: 0;
   display: flex;
   flex-direction: column;
-  gap: 15px;
+  width: 250px; /* khung menu */
+  padding: 0;
+  margin: 0;
+  margin-top: 15%;
+  list-style: none;
+}
+
+.about-tabs .nav-item {
+    margin-top: 13%;
+  width: 100%;
 }
 
 .about-tabs .nav-link {
+  width: 100%;
+  height: 60px; /* cùng chiều cao */
   display: flex;
   align-items: center;
-  gap: 10px;
-  padding: 12px 18px;
+  justify-content: flex-start;
+  gap: 12px;
+  padding: 0 20px;
+  font-size: 16px;
+  font-weight: 600;
   border-radius: 10px;
   background: #0b1a2c;
   color: #fff;
-  font-weight: 600;
-  transition: 0.3s;
+  margin-bottom: 15px;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.about-tabs .nav-link i {
+  font-size: 20px;
 }
 
 .about-tabs .nav-link.active {
   background: #ff6600;
+  color: #fff;
 }
 
 .about-tabs .nav-link:hover {
   background: #ff8533;
-  transform: translateX(5px);
+  transform: translateX(8px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+  text-decoration: none;
+}
+
+
+
+/* Căn dọc giữa cột trái */
+.col-lg-3.d-flex {
+  flex-direction: column;
+  justify-content: center; /* căn giữa dọc */
+  height: 100%;
 }
 
 
@@ -215,7 +243,7 @@ body {
 }
 
 .img-part img {
-    max-width: 50%;             /* Ảnh chiếm 50% */
+    max-width: 100%;             /* Ảnh chiếm 50% */
     height: auto;
     border-radius: 8px;
 }
@@ -323,78 +351,382 @@ body {
 }
 
 /* ================== TESTIMONIAL ================== */
+/* ================== TESTIMONIAL & DONATION ================== */
 .rs-testimonial {
     background: #f9f9f9;
-}
-.testi-wrap {
-    display: flex;
-    align-items: center;
-    gap: 20px;
-    margin-bottom: 25px;
-    border-radius: 12px;
-    padding: 20px;
-    background: #fff;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-    transition: transform 0.4s ease, box-shadow 0.4s ease;
-}
-.testi-wrap:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
-}
-.testi-wrap .img-part img {
-    width: 200px;
-    height: 150px;
-    border: 2px solid #ff6600;
+    padding-top: 100px;
+    padding-bottom: 100px;
 }
 
-.testi-wrap .desc {
+.donation-part {
+    text-align: center;
+    padding: 30px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.donation-part:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+.donation-part img {
+    width: 100%;
+    max-width: 300px;  /* ảnh lớn hơn */
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.donation-part .title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #ff6600;
+    margin-bottom: 15px;
+}
+
+.donation-part .desc {
     font-size: 15px;
     color: #555;
-    font-style: italic;
-    margin-bottom: 8px;
-}
-.testi-wrap .name {
-    font-size: 16px;
-    font-weight: 700;
-    color: #222;
-}
-.testi-wrap .designation {
-    font-size: 14px;
-    color: #ff6600;
-}
-.rs-about-video .video-img-part {
-    position: relative; /* tạo context cho nút play */
-    text-align: center;
+    margin-bottom: 20px;
 }
 
-.rs-about-video .video-img-part img {
-    width: 100%;
-    display: block;
-}
-
-.rs-about-video .video-img-part .popup-videos {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    font-size: 60px; /* kích thước icon */
-    color: #ff6600; /* màu cam nổi bật */
-    background: rgba(255,255,255,0.2); /* nền mờ cho nút */
-    width: 120px;
-    height: 120px;
-    line-height: 80px;
-    border-radius: 50%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+.donation-part .btn-part .readon2 {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 30px;
+    background: #ff6600;
+    color: #fff;
+    font-weight: 600;
     transition: all 0.3s ease;
 }
 
-.rs-about-video .video-img-part .popup-videos:hover {
-    background: rgba(255,102,0,0.8);
+.donation-part .btn-part .readon2:hover {
+    background: #222;
     color: #fff;
-    transform: translate(-50%, -50%) scale(1.1);
 }
+/* Testimonial single item */
+/* Container testimonial */
+.testi-wrap {
+    display: flex;
+    align-items: center;
+    gap: 30px; /* tăng khoảng cách giữa ảnh và nội dung */
+    padding: 25px 20px;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testi-wrap:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+/* Ảnh */
+.testi-wrap .img-part {
+    flex-shrink: 0;
+    width: 180px;  /* tăng kích thước ảnh */
+    height: 240px; /* giữ chiều cao tự nhiên */
+}
+
+.testi-wrap .img-part img {
+    width: 100%;
+    height: 100%;
+     /* giữ tỉ lệ ảnh */
+ /* bo góc nhẹ */
+    border: 3px solid #ff6600; /* viền cam nổi bật */
+  
+}
+
+
+
+/* Nội dung bên phải */
+.testi-wrap .content-part {
+    flex: 1;
+}
+
+.testi-wrap .content-part .desc {
+    font-size: 16px;
+    color: #555;
+    font-style: italic;
+    margin-bottom: 12px;
+}
+
+.testi-wrap .content-part .info .name {
+    font-size: 18px;
+    font-weight: 700;
+    color: #222;
+}
+
+.testi-wrap .content-part .info .designation {
+    font-size: 14px;
+    color: #ff6600;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+    .testi-wrap {
+        
+        text-align: center;
+    }
+    .testi-wrap .img-part {
+        width: 220px;
+        height: 300px;
+        margin-bottom: 15px;
+    }
+}
+.image-container {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+
+.image-container img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Menu Tabs */
+.about-tabs {
+  position: absolute;
+  top: 50%;             /* căn giữa dọc theo ảnh */
+  left: 86%;           /* khoảng cách từ mép trái */
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.about-tabs .nav-link {
+  width: 220px;
+  height: 90px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  border-radius: 10px;
+  background: #0b1a2c;
+  color: #fff;
+  font-weight: 600;
+  font-size: 16px;
+  transition: 0.3s;
+  text-align: center;
+}
+
+.about-tabs .nav-link i {
+  font-size: 26px;
+}
+
+.about-tabs .nav-link.active {
+  background: #ff5722;
+}
+
+.about-tabs .nav-link:hover {
+  background: #ff784e;
+  transform: scale(1.05);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+  text-decoration: none;
+}
+
+/* Responsive: trên mobile menu không đè lên ảnh nữa */
+@media (max-width: 768px) {
+  .about-tabs {
+    position: static;
+    transform: none;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 20px;
+  }
+
+  .about-tabs .nav-link {
+    width: auto;
+    flex: 1;
+    height: auto;
+    padding: 15px;
+    flex-direction: row;
+    gap: 10px;
+    font-size: 14px;
+  }
+
+  .about-tabs .nav-link i {
+    font-size: 18px;
+  }
+}
+.cs2{
+    margin-left: 34%;
+}
+.rs-carousel.owl-carousel {
+  display: flex;
+  justify-content: center; /* căn giữa */
+  align-items: center;
+}
+
+.rs-carousel .owl-stage-outer {
+  overflow: hidden;
+}
+
+.rs-carousel .owl-stage {
+  display: flex;
+  justify-content: center; /* các item căn giữa */
+  transition: transform 0.5s ease-in-out;
+}
+
+.rs-carousel .partner-item {
+  flex: 0 0 auto;
+  padding: 20px; /* tạo khoảng cách */
+  text-align: center;
+}
+
+.rs-carousel .partner-item img {
+  max-width: 160px;  /* logo to hơn */
+  height: auto;
+  transition: transform 0.3s ease;
+}
+
+.rs-carousel .partner-item img:hover {
+  transform: scale(1.2); /* phóng to khi hover */
+}
+
+
+/* ================== TESTIMONIAL ================== */
+/* Popup nền mờ */
+.video-popup {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  background: rgba(0,0,0,0.85);
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn 0.3s ease forwards;
+}
+
+/* Hiệu ứng container video */
+.video-popup-content {
+  position: relative;
+  width: 80%;
+  max-width: 850px;
+  background: #000;
+  border-radius: 12px;
+  overflow: hidden;
+  transform: scale(0.8);
+  opacity: 0;
+  animation: zoomIn 0.3s ease forwards;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+}
+
+/* Khung video */
+.video-popup iframe {
+  width: 100%;
+  height: 480px;
+  display: block;
+  border: none;
+  border-radius: 12px;
+}
+
+/* Nút đóng tròn */
+.video-popup .close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 38px;
+  height: 38px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 50%;
+  font-size: 22px;
+  font-weight: bold;
+  color: #fff;
+  text-align: center;
+  line-height: 38px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.video-popup .close:hover {
+  background: rgba(255,255,255,0.5);
+  transform: rotate(90deg);
+}
+
+/* Hiệu ứng mở popup */
+@keyframes fadeIn {
+  from { background: rgba(0,0,0,0); }
+  to   { background: rgba(0,0,0,0.85); }
+}
+
+@keyframes zoomIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to   { transform: scale(1); opacity: 1; }
+}
+.video-img-part {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+}
+
+.video-img-part img {
+  width: 100%;
+  border-radius: 12px;
+  transition: transform 0.4s ease;
+}
+
+.video-img-part:hover img {
+  transform: scale(1.05);
+}
+
+/* Nút play overlay */
+.video-img-part a {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  display: flex;
+  align-items: center;
+  padding: 10px 16px;
+  background: rgba(0,0,0,0.6);
+  border-radius: 50px;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.video-img-part a i {
+  font-size: 24px;
+  margin-right: 8px;
+  color: #ff5722;
+}
+
+.video-img-part a:hover {
+  background: rgba(0,0,0,0.8);
+  transform: translateY(-3px);
+}
+.readon2.orange {
+  display: inline-block;
+  background: linear-gradient(135deg, #ff5722, #ff784e);
+  color: #fff;
+  padding: 14px 32px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px rgba(255, 87, 34, 0.3);
+}
+
+.readon2.orange:hover {
+  background: linear-gradient(135deg, #ff784e, #ff5722);
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(255, 87, 34, 0.5);
+}
+
+
 
 </style>
 
@@ -424,16 +756,48 @@ body {
 			<!-- About Section End -->
 
 			<!-- CTA Section Start -->
-			   <div id="rs-about-video" class="rs-about-video pt-100 pb-100 md-pt-70 md-pb-70">
-                <div class="container">
-                    <div class="video-img-part media-icon orange-color2">
-                        <img src="assets/images/icon/about-video-bg-orange.png" alt="Video Bg Image">
-                        <a class="popup-videos" href="https://www.youtube.com/watch?v=atMUy_bPoQI">
-                            <i class="fa fa-play"> Video giới thiệu</i>
-                        </a>
-                    </div>
-                </div>
-            </div>
+		<div id="rs-about-video" class="rs-about-video pt-100 pb-100 md-pt-70 md-pb-70">
+  <div class="container">
+    <div class="row align-items-center">
+      
+      <!-- Cột trái: Video -->
+      <div class="col-lg-6 col-md-12 mb-4 mb-lg-0">
+        <div class="video-img-part">
+          <img src="assets/images/icon/about-video-bg-orange.png" alt="Video Bg Image" class="img-fluid">
+          <a class="popup-videos" href="#" data-video="https://www.youtube.com/embed/atMUy_bPoQI">
+            <i class="fa fa-play"></i>
+            <span>Take a Video Tour at Educavo</span>
+          </a>
+        </div>
+      </div>
+      
+      <!-- Cột phải: Nội dung -->
+      <div class="col-lg-6 col-md-12">
+        <div class="sec-title mb-40 md-mb-20">
+          <h2 class="title mb-16">Admission Open for 2020</h2>
+          <div class="desc">
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed eius to mod tempor incididunt ut labore et dolore magna aliqua. 
+            Ut enims ad minim veniam. Aenean massa. Cum sociis natoque penatibus et magnis.
+          </div>
+        </div>
+        <div class="btn-part">
+          <a class="readon2 orange" href="#">Apply Now</a>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+<!-- Popup Video -->
+<div id="video-popup" class="video-popup">
+  <div class="video-popup-content">
+    <span class="close">&times;</span>
+    <iframe id="video-frame" src="" frameborder="0" allowfullscreen></iframe>
+  </div>
+</div>
+
+
 			<!-- CTA Section End -->
 
 			<!-- Counter Section Start -->
@@ -486,33 +850,41 @@ body {
       <!-- Cột trái: Ảnh + Tabs -->
       <div class="col-lg-6 md-mb-30">
         <div class="about-left">
-          <!-- Ảnh -->
-          <img src="assets/images/icon/history.png" alt="About Image">
 
-          <!-- Tabs -->
-          <ul class="nav nav-tabs about-tabs" id="aboutTab" role="tablist">
-            <li class="nav-item">
-              <a class="nav-link active" id="history-tab" data-toggle="tab" href="#history" role="tab"> 
-                <i class="flaticon-banknote"></i> History
-              </a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" id="mission-tab" data-toggle="tab" href="#mission" role="tab"> 
-                <i class="flaticon-flower"></i> Mission & Vision
-              </a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" id="admin-tab" data-toggle="tab" href="#admin" role="tab"> 
-                <i class="flaticon-analysis"></i> Administration
-              </a>
-            </li>
-          </ul>
+          <!-- Bọc ảnh trong container -->
+          <div class="image-container">
+            <!-- Ảnh nền -->
+            <img src="assets/images/icon/history.png" alt="About Image" class="img-fluid">
+
+            <!-- Tabs (menu đè lên ảnh) -->
+            <ul class="nav nav-tabs about-tabs" id="aboutTab" role="tablist">
+              <li class="nav-item">
+                <a class="nav-link active" id="history-tab" data-toggle="tab" href="#history" role="tab"> 
+                  <i class="fas fa-money-bill"></i>
+                  <span>History</span>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" id="mission-tab" data-toggle="tab" href="#mission" role="tab"> 
+                  <i class="fas fa-tree"></i>
+                  <span>Mission & Vision</span>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" id="admin-tab" data-toggle="tab" href="#admin" role="tab"> 
+                  <i class="fas fa-chart-pie"></i>
+                  <span>Administration</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+          
         </div>
       </div>
 
       <!-- Cột phải: Nội dung Tab -->
       <div class="col-lg-6">
-        <div class="tab-content" id="aboutTabContent">
+        <div class="tab-content cs2" id="aboutTabContent">
 
           <!-- History -->
           <div class="tab-pane fade show active" id="history" role="tabpanel" aria-labelledby="history-tab">
@@ -541,6 +913,7 @@ body {
     </div>
   </div>
 </div>
+
 
 <!-- About Section End -->
 
@@ -769,8 +1142,54 @@ body {
 					</div>
 				</div> 
 			</div>
+            <div class="rs-partner pb-100 md-pb-70">
+				<div class="container">
+					<div class="rs-carousel owl-carousel" data-loop="true" data-items="5" data-margin="30" data-autoplay="true" data-hoverpause="true" data-autoplay-timeout="5000" data-smart-speed="800" data-dots="false" data-nav="true" data-nav-speed="false" data-center-mode="false" data-mobile-device="1" data-mobile-device-nav="false" data-mobile-device-dots="false" data-ipad-device="2" data-ipad-device-nav="false" data-ipad-device-dots="false" data-ipad-device2="2" data-ipad-device-nav2="false" data-ipad-device-dots2="false" data-md-device="5" data-md-device-nav="true" data-md-device-dots="false">
+    						<div class="partner-item">
+    							<a href="#"><img src="assets/images/icon/dt1.png" alt=""></a>
+    						</div>
+    						<div class="partner-item">
+    							<a href="#"><img src="assets/images/icon/dt2.png" alt=""></a>
+    						</div>
+    						<div class="partner-item">
+    							<a href="#"><img src="assets/images/icon/dt3.png" alt=""></a>
+    						</div>
+    						<div class="partner-item">
+    							<a href="#"><img src="assets/images/icon/dt4.png" alt=""></a>
+    						</div>
+					</div>
+				</div> 
+			</div>
 			<!-- Testimonial Section End -->
+<script>document.addEventListener("DOMContentLoaded", function() {
+  const popupLinks = document.querySelectorAll(".popup-videos");
+  const popup = document.getElementById("video-popup");
+  const iframe = document.getElementById("video-frame");
+  const closeBtn = document.querySelector(".video-popup .close");
 
+  popupLinks.forEach(link => {
+    link.addEventListener("click", function(e) {
+      e.preventDefault();
+      const videoUrl = this.getAttribute("data-video");
+      iframe.src = videoUrl + "?autoplay=1"; // tự động chạy video
+      popup.style.display = "flex";
+    });
+  });
+
+  closeBtn.addEventListener("click", function() {
+    popup.style.display = "none";
+    iframe.src = ""; // dừng video khi đóng
+  });
+
+  // đóng popup khi click ra ngoài
+  popup.addEventListener("click", function(e) {
+    if (e.target === popup) {
+      popup.style.display = "none";
+      iframe.src = "";
+    }
+  });
+});
+</script>
 		@include('clients.blocks.footer')
 	<!-- jQuery (chỉ dùng 1 bản, không lặp lại) -->
 
