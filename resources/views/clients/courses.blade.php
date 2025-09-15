@@ -5,54 +5,30 @@
     display: flex;
     flex-wrap: wrap;
     align-items: stretch; /* Các col cao bằng nhau */
-}
-.destination-item {
-    display: flex;
-    flex-direction: column;
-    height: 100%;
-}
-
-/* Phần content giãn full */
-.destination-item .content {
-    flex: 1; 
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between; /* đẩy footer xuống đáy */
-}
-
-/* Footer luôn sát đáy */
-.destination-item .destination-footer {
-    margin-top: auto;
-}
+   }
 
 /* Nếu muốn card không quá cao thì chỉ set max-height, bỏ min-height */
 .destination-item {
-    max-height: 500px;
+    max-height: 100;
     overflow: hidden;
 }
 
 /* Giữ chiều cao đồng đều cho mô tả */
 .product-desc {
     display: -webkit-box;
-    -webkit-line-clamp: 2;       /* Tối đa 2 dòng */
-    -webkit-box-orient: vertical;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    line-height: 1.5em;          /* Chiều cao 1 dòng */
-    max-height: 3em;             /* Tối đa 2 dòng */
-    /* bỏ min-height để không ép cao */
-}
-.product-desc {
-    display: -webkit-box;
-    -webkit-line-clamp: 2;
+    -webkit-line-clamp: 2; /* Tối đa 2 dòng */
     -webkit-box-orient: vertical;
     overflow: hidden;
     text-overflow: ellipsis;
     line-height: 1.5em;
-    max-height: 3em;   /* 2 dòng */
-    min-height: 1.5em; /* chỉ giữ 1 dòng */
+    max-height: 3em; /* 2 dòng */
 }
 
+.cs1{
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    font-weight: bold;
+}
 
 </style>
         <!--Form Back Drop-->
@@ -91,9 +67,7 @@
                                 <div class="destination-footer">
                                    <span class="price">
     <span>{{ number_format($pro->product_price, 0, ',', '.') }}</span><span class="currency">/VNĐ</span>
-</span>
-
-                                    <a href="{{ URl::to('/lienhedevpro/#dangkykhoahoc') }}" class="theme-btn style-two style-three">
+</span>    <a href="{{ URl::to('/lienhedevpro/#dangkykhoahoc') }}" class="theme-btn style-two style-three">
                                         <span data-hover="đăng ký ngay ">đăng ký ngay </span>
                                         <i class="fal fa-arrow-right"></i>
                                     </a>
