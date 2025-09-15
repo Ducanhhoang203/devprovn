@@ -4814,8 +4814,8 @@ h6, .h6, blockquote {
     .tour-grid-wrap .tour-grid.destination-item .content .blog-meta li:not(:last-child) {
       margin-right: 10px; }
   .tour-grid-wrap .tour-grid.destination-item .content .destination-footer {
-    margin-top: 25px;
-    padding-top: 25px;
+    margin-top: 5px;
+    padding-top: 5px;
     border-top: 1px solid var(--border-color); }
     .tour-grid-wrap .tour-grid.destination-item .content .destination-footer .theme-btn.style-three {
       width: 35px;
@@ -4845,7 +4845,7 @@ h6, .h6, blockquote {
   border: 1px solid var(--border-color); }
   .tour-header-social a:not(:last-child) {
     margin-right: 20px; }
-    @media only screen and (max-width: 375px) {
+    @media only screen and (max-width: 576px) {
       .tour-header-social a:not(:last-child) {
         margin-right: 10px; } }
   .tour-header-social a i {
