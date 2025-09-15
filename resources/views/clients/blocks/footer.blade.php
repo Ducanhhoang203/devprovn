@@ -133,6 +133,9 @@
 <script src="{{ asset('assets/js/aos.js') }}"></script>
 <!-- Custom script -->
 <script src="{{ asset('assets/js/script.js') }}"></script>
+<!-- Magnific Popup -->
+
+
 
 </body>
 

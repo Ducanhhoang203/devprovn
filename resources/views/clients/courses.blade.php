@@ -1,13 +1,24 @@
 @include('clients.blocks.header')
        
 <style>
-    .product-desc {
-    display: -webkit-box;        /* Tạo box flex theo chiều dọc */
-    -webkit-line-clamp: 2;       /* Giới hạn 2 dòng */
-    -webkit-box-orient: vertical; /* Chiều dọc */
-    overflow: hidden;            /* Ẩn phần tràn */
-    text-overflow: ellipsis;     /* Dấu ba chấm */
+ .product-desc {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
+.product-desc {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: block; /* fallback cho trình duyệt không hỗ trợ */
+    max-height: 3em; /* ~2 dòng (1.5em mỗi dòng) */
+    line-height: 1.5em;
+}
+
 .cs1{
     text-align: center;
     font-family: 'Courier New', Courier, monospace;
@@ -70,4 +81,4 @@
         </section>
        
             
-      @include('clients.blocks.footer');
+     @include('clients.blocks.footer')
