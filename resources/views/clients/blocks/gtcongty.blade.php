@@ -999,39 +999,18 @@ body {
 			<div class="rs-partner pb-100 md-pb-70">
 				<div class="container">
 					<div class="rs-carousel owl-carousel" data-loop="true" data-items="5" data-margin="30" data-autoplay="true" data-hoverpause="true" data-autoplay-timeout="5000" data-smart-speed="800" data-dots="false" data-nav="true" data-nav-speed="false" data-center-mode="false" data-mobile-device="1" data-mobile-device-nav="false" data-mobile-device-dots="false" data-ipad-device="2" data-ipad-device-nav="false" data-ipad-device-dots="false" data-ipad-device2="2" data-ipad-device-nav2="false" data-ipad-device-dots2="false" data-md-device="5" data-md-device-nav="true" data-md-device-dots="false">
-    						<div class="partner-item">
-    							<a href="#"><img src="assets/images/partner/1.png" alt=""></a>
+    						@foreach ($partners as $pa)
+                    <div class="partner-item">
+    							<a href="#"><img src="{{ asset('/uploads/partners/'.$pa->partner_logo) }}" alt=""></a>
     						</div>
-    						<div class="partner-item">
-    							<a href="#"><img src="assets/images/partner/2.png" alt=""></a>
-    						</div>
-    						<div class="partner-item">
-    							<a href="#"><img src="assets/images/partner/3.png" alt=""></a>
-    						</div>
-    						<div class="partner-item">
-    							<a href="#"><img src="assets/images/partner/4.png" alt=""></a>
-    						</div>
+                @endforeach
+            
+    						
+    						
 					</div>
 				</div> 
 			</div>
-            <div class="rs-partner pb-100 md-pb-70">
-				<div class="container">
-					<div class="rs-carousel owl-carousel" data-loop="true" data-items="5" data-margin="30" data-autoplay="true" data-hoverpause="true" data-autoplay-timeout="5000" data-smart-speed="800" data-dots="false" data-nav="true" data-nav-speed="false" data-center-mode="false" data-mobile-device="1" data-mobile-device-nav="false" data-mobile-device-dots="false" data-ipad-device="2" data-ipad-device-nav="false" data-ipad-device-dots="false" data-ipad-device2="2" data-ipad-device-nav2="false" data-ipad-device-dots2="false" data-md-device="5" data-md-device-nav="true" data-md-device-dots="false">
-    						<div class="partner-item">
-    							<a href="#"><img src="assets/images/icon/dt1.png" alt=""></a>
-    						</div>
-    						<div class="partner-item">
-    							<a href="#"><img src="assets/images/icon/dt2.png" alt=""></a>
-    						</div>
-    						<div class="partner-item">
-    							<a href="#"><img src="assets/images/icon/dt3.png" alt=""></a>
-    						</div>
-    						<div class="partner-item">
-    							<a href="#"><img src="assets/images/icon/dt4.png" alt=""></a>
-    						</div>
-					</div>
-				</div> 
-			</div>
+       
 			<!-- Testimonial Section End -->
 <script>document.addEventListener("DOMContentLoaded", function() {
   const popupLinks = document.querySelectorAll(".popup-videos");
