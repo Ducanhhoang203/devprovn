@@ -739,15 +739,16 @@ body {
 					<div class="row align-items-center">
 						<div class="col-lg-6 order-last padding-0 md-pl-15 md-pr-15 md-mb-30">
 							<div class="img-part">
-								<img class="" src="assets/images/icon/about2.png" alt="About Image">
+								<img class="" src="{{ asset('/uploads/testimonials/'.$testimonials->testimonial_image)?? '/uploads/testimonials/anh.jpg'}}" alt="About Image">
 							</div>
 						</div>
 						<div class="col-lg-6 pr-70 md-pr-15">
 							<div class="sec-title">
-								<div class="sub-title orange">About Educavo</div>
-								<h2 class="title mb-17">Welcome to The Educavo Online Learning</h2>
-								<div class="bold-text mb-22">Recogizing the need is the primary than we expected Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint ipsa voluptatibus,</div>
-								<div class="desc">Lorem ipsum dolor sit amet, consectetur adipisic ing elit, sed eius to mod tempors incididunt ut labore et dolore magna this aliqua  enims ad minim. Lorem ipsum dolor sit amet, consectetur adipisic ing elit, sed eius to mod tempor. Lorem ipsum dolor sit amet</div>
+							<div class="sub-title orange">{{ $testimonials->name ?? 'Chưa có tên' }}</div>
+
+								<h2 class="title mb-17">{{ $testimonials->designation ?? 'Mô tả Ngắn ' }}</h2>
+							
+								<div class="desc">{{ $testimonials->testimonial_text ?? 'Mô tả dài' }}</div>
 							</div>
 						</div>
 					</div>
@@ -763,10 +764,14 @@ body {
       <!-- Cột trái: Video -->
       <div class="col-lg-6 col-md-12 mb-4 mb-lg-0">
         <div class="video-img-part">
-          <img src="assets/images/icon/about-video-bg-orange.png" alt="Video Bg Image" class="img-fluid">
-          <a class="popup-videos" href="#" data-video="https://www.youtube.com/embed/atMUy_bPoQI">
+  
+          <img src="{{ asset($videos->thumbnail) }}" alt="Video Bg Image" class="img-fluid">
+                  <?php
+    $embedUrl = str_replace("watch?v=", "embed/", $videos->video_url);
+?>
+          <a class="popup-videos" href="#" data-video="{{$embedUrl}}">
             <i class="fa fa-play"></i>
-            <span>Take a Video Tour at Educavo</span>
+            <span>Xem ngay</span>
           </a>
         </div>
       </div>
@@ -774,12 +779,12 @@ body {
       <!-- Cột phải: Nội dung -->
       <div class="col-lg-6 col-md-12">
         <div class="sec-title mb-40 md-mb-20">
-          <h2 class="title mb-16">Admission Open for 2020</h2>
+          <h2 class="title mb-16">{{ $videos->title }}</h2>
           <div class="desc">
-            Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed eius to mod tempor incididunt ut labore et dolore magna aliqua. 
-            Ut enims ad minim veniam. Aenean massa. Cum sociis natoque penatibus et magnis.
+           {{ $videos->description }}
           </div>
         </div>
+
         <div class="btn-part">
           <a class="readon2 orange" href="#">Apply Now</a>
         </div>
@@ -857,26 +862,24 @@ body {
             <img src="assets/images/icon/history.png" alt="About Image" class="img-fluid">
 
             <!-- Tabs (menu đè lên ảnh) -->
-            <ul class="nav nav-tabs about-tabs" id="aboutTab" role="tablist">
-              <li class="nav-item">
-                <a class="nav-link active" id="history-tab" data-toggle="tab" href="#history" role="tab"> 
-                  <i class="fas fa-money-bill"></i>
-                  <span>History</span>
-                </a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" id="mission-tab" data-toggle="tab" href="#mission" role="tab"> 
-                  <i class="fas fa-tree"></i>
-                  <span>Mission & Vision</span>
-                </a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" id="admin-tab" data-toggle="tab" href="#admin" role="tab"> 
-                  <i class="fas fa-chart-pie"></i>
-                  <span>Administration</span>
-                </a>
-              </li>
-            </ul>
+           <ul class="nav nav-tabs about-tabs" id="aboutTab" role="tablist">
+  @foreach($tabs as $key => $ta)
+      <li class="nav-item">
+          <a class="nav-link {{ $key==0 ? 'active' : '' }}" 
+             id="tab-{{ $ta->id }}-tab" 
+             data-toggle="tab" 
+             href="#tab-{{ $ta->id }}" 
+             role="tab">
+              <i class="fas {{ $ta->tab_icon }}"></i>
+              <span>{{ $ta->tab_title }}</span>
+          </a>
+      </li>
+  @endforeach
+</ul>
+
+
+            <!-- Nội dung thay đổi bên trái -->
+            
           </div>
           
         </div>
@@ -885,37 +888,26 @@ body {
       <!-- Cột phải: Nội dung Tab -->
       <div class="col-lg-6">
         <div class="tab-content cs2" id="aboutTabContent">
+  @foreach($tabs as $key => $ta)
+      <div class="tab-pane fade {{ $key==0 ? 'show active' : '' }}" 
+           id="tab-{{ $ta->id }}" 
+           role="tabpanel" 
+           aria-labelledby="tab-{{ $ta->id }}-tab">
+          <h2 class="title">{{ $ta->tab_title }}</h2>
+          <p>{{ $ta->tab_content }}</p>
+          @if($ta->tab_image)
+              <img src="{{ asset($ta->tab_image) }}" alt="{{ $ta->tab_title }}" class="img-fluid">
+          @endif
+      </div>
+  @endforeach
+</div>
 
-          <!-- History -->
-          <div class="tab-pane fade show active" id="history" role="tabpanel" aria-labelledby="history-tab">
-            <h2 class="title">Educavo History</h2>
-            <p>At vero eos et accusamus et iusto odio dignissimos...</p>
-            <img src="assets/images/icon/tab1.jpg" alt="Tab Image" class="img-fluid">
-          </div>
-
-          <!-- Mission -->
-          <div class="tab-pane fade" id="mission" role="tabpanel" aria-labelledby="mission-tab">
-            <h2 class="title">Educavo Mission</h2>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
-            <img src="assets/images/about/tab2.jpg" alt="Tab Image" class="img-fluid">
-          </div>
-
-          <!-- Administration -->
-          <div class="tab-pane fade" id="admin" role="tabpanel" aria-labelledby="admin-tab">
-            <h2 class="title">Educavo Administration</h2>
-            <p>Sed ut perspiciatis unde omnis iste natus error sit...</p>
-            <img src="assets/images/about/tab3.jpg" alt="Tab Image" class="img-fluid">
-          </div>
-
-        </div>
       </div>
 
     </div>
   </div>
 </div>
 
-
-<!-- About Section End -->
 
 
 			<!-- Team Section Start -->
@@ -925,20 +917,21 @@ body {
 							<div class="sub-title orange">Instructor</div>
 							<h2 class="title mb-0">Expert Teachers</h2>
 					</div>
-					<div class="rs-carousel owl-carousel nav-style2 orange-color" data-loop="true" data-items="3" data-margin="30" data-autoplay="true" data-hoverpause="true" data-autoplay-timeout="5000" data-smart-speed="800" data-dots="false" data-nav="true" data-nav-speed="false" data-center-mode="false" data-mobile-device="1" data-mobile-device-nav="false" data-mobile-device-dots="false" data-ipad-device="2" data-ipad-device-nav="false" data-ipad-device-dots="false" data-ipad-device2="2" data-ipad-device-nav2="false" data-ipad-device-dots2="false" data-md-device="3" data-md-device-nav="true" data-md-device-dots="false">	
-					<div class="row justify-content-center">
-      
-                <div class="col-xl-3 col-lg-4 col-sm-6 mb-4">
+
+					
+       <div class="row justify-content-center">
+              @foreach ($instructors as $key =>$istruc)
+                    <div class="col-xl-3 col-lg-4 col-sm-6 mb-4">
                     <div class="team-item hover-content" 
                          data-aos="fade-up" 
                          data-aos-delay="50" 
                          data-aos-duration="1500" 
                          data-aos-offset="50">
-                        <img src="assets/images/team/guide1.jpg" 
+                        <img src="{{asset('/uploads/instructors/'.$istruc->instructors_image)}}" 
                              alt="" class="img-fluid">
                         <div class="content">
-                            <h6></h6>
-                            <span></span>
+                            <h6>{{ $istruc->instructors_name }}</h6>
+                            <span>{{ $istruc->instructors_bio }}</span>
                             <div class="social-style-one inner-content">
                                 <a href="#"><i class="fab fa-twitter"></i></a>
                                 <a href="#"><i class="fab fa-facebook-f"></i></a>
@@ -947,129 +940,11 @@ body {
                             </div>
                         </div>
                     </div>
-                </div>
-                <div class="col-xl-3 col-lg-4 col-sm-6 mb-4">
-                    <div class="team-item hover-content" 
-                         data-aos="fade-up" 
-                         data-aos-delay="50" 
-                         data-aos-duration="1500" 
-                         data-aos-offset="50">
-                        <img src="assets/images/team/guide1.jpg" 
-                             alt="" class="img-fluid">
-                        <div class="content">
-                            <h6></h6>
-                            <span></span>
-                            <div class="social-style-one inner-content">
-                                <a href="#"><i class="fab fa-twitter"></i></a>
-                                <a href="#"><i class="fab fa-facebook-f"></i></a>
-                                <a href="#"><i class="fab fa-instagram"></i></a>
-                                <a href="#"><i class="fab fa-pinterest-p"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                   <div class="col-xl-3 col-lg-4 col-sm-6 mb-4">
-                    <div class="team-item hover-content" 
-                         data-aos="fade-up" 
-                         data-aos-delay="50" 
-                         data-aos-duration="1500" 
-                         data-aos-offset="50">
-                        <img src="assets/images/team/guide1.jpg" 
-                             alt="" class="img-fluid">
-                        <div class="content">
-                            <h6></h6>
-                            <span></span>
-                            <div class="social-style-one inner-content">
-                                <a href="#"><i class="fab fa-twitter"></i></a>
-                                <a href="#"><i class="fab fa-facebook-f"></i></a>
-                                <a href="#"><i class="fab fa-instagram"></i></a>
-                                <a href="#"><i class="fab fa-pinterest-p"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                   <div class="col-xl-3 col-lg-4 col-sm-6 mb-4">
-                    <div class="team-item hover-content" 
-                         data-aos="fade-up" 
-                         data-aos-delay="50" 
-                         data-aos-duration="1500" 
-                         data-aos-offset="50">
-                        <img src="assets/images/team/guide1.jpg" 
-                             alt="" class="img-fluid">
-                        <div class="content">
-                            <h6></h6>
-                            <span></span>
-                            <div class="social-style-one inner-content">
-                                <a href="#"><i class="fab fa-twitter"></i></a>
-                                <a href="#"><i class="fab fa-facebook-f"></i></a>
-                                <a href="#"><i class="fab fa-instagram"></i></a>
-                                <a href="#"><i class="fab fa-pinterest-p"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                   <div class="col-xl-3 col-lg-4 col-sm-6 mb-4">
-                    <div class="team-item hover-content" 
-                         data-aos="fade-up" 
-                         data-aos-delay="50" 
-                         data-aos-duration="1500" 
-                         data-aos-offset="50">
-                        <img src="assets/images/team/guide1.jpg" 
-                             alt="" class="img-fluid">
-                        <div class="content">
-                            <h6></h6>
-                            <span></span>
-                            <div class="social-style-one inner-content">
-                                <a href="#"><i class="fab fa-twitter"></i></a>
-                                <a href="#"><i class="fab fa-facebook-f"></i></a>
-                                <a href="#"><i class="fab fa-instagram"></i></a>
-                                <a href="#"><i class="fab fa-pinterest-p"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                   <div class="col-xl-3 col-lg-4 col-sm-6 mb-4">
-                    <div class="team-item hover-content" 
-                         data-aos="fade-up" 
-                         data-aos-delay="50" 
-                         data-aos-duration="1500" 
-                         data-aos-offset="50">
-                        <img src="assets/images/team/guide1.jpg" 
-                             alt="" class="img-fluid">
-                        <div class="content">
-                            <h6></h6>
-                            <span></span>
-                            <div class="social-style-one inner-content">
-                                <a href="#"><i class="fab fa-twitter"></i></a>
-                                <a href="#"><i class="fab fa-facebook-f"></i></a>
-                                <a href="#"><i class="fab fa-instagram"></i></a>
-                                <a href="#"><i class="fab fa-pinterest-p"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                   <div class="col-xl-3 col-lg-4 col-sm-6 mb-4">
-                    <div class="team-item hover-content" 
-                         data-aos="fade-up" 
-                         data-aos-delay="50" 
-                         data-aos-duration="1500" 
-                         data-aos-offset="50">
-                        <img src="assets/images/team/guide1.jpg" 
-                             alt="" class="img-fluid">
-                        <div class="content">
-                            <h6></h6>
-                            <span></span>
-                            <div class="social-style-one inner-content">
-                                <a href="#"><i class="fab fa-twitter"></i></a>
-                                <a href="#"><i class="fab fa-facebook-f"></i></a>
-                                <a href="#"><i class="fab fa-instagram"></i></a>
-                                <a href="#"><i class="fab fa-pinterest-p"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-     
-        </div>
+                </div>     
+              @endforeach    
+       </div>
+                   
+
                 	
                 			
 					</div>
@@ -1091,31 +966,29 @@ body {
 								</div>
 							</div>
 						</div>
-						<div class="col-lg-7 lg-pl-0 ml--15 md-ml-0">
-							<div class="testi-wrap mb-50">
-								<div class="img-part">
-									<img src="assets/images/icon/1-c1.jpg" alt="">
-								</div>
-								<div class="content-part new-content pt-12">
-									<div class="desc">Education is the passport to the future for tomorrow belongs to those who prepare for it today</div>
-									<div class="info">
-										<h5 class="name">Mahadi mansura</h5>
-										<div class="designation">Head Teacher</div>
-									</div>
-								</div>
-							</div>
-							<div class="testi-wrap">
-								<div class="img-part">
-									<img src="assets/images/icon/1-c2.jpg" alt="">
-								</div>
-								<div class="content-part new-content pt-12">
-									<div class="desc">Education is the passport to the future for tomorrow belongs to those who prepare for it today</div>
-									<div class="info">
-										<h5 class="name">Jonathon Lary</h5>
-										<div class="designation">Math Teacher</div>
-									</div>
-								</div>
-							</div>
+					
+					 <div class="col-lg-7 lg-pl-0 ml--15 md-ml-0">
+                @foreach($chung_nhan as $item)
+                    <div class="testi-wrap mb-50">
+                        <div class="img-part">
+                            @if($item->anh)
+                                <img src="{{ asset('uploads/loi_dung/'.$item->anh) }}" alt="{{ $item->ten }}">
+                            @else
+                                <img src="{{ asset('assets/images/no-avatar.png') }}" alt="No image">
+                            @endif
+                        </div>
+                        <div class="content-part new-content pt-12">
+                            <div class="desc">{{ $item->noi_dung }}</div>
+                            <div class="info">
+                                <h5 class="name">{{ $item->ten }}</h5>
+                                <div class="designation">{{ $item->chuc_danh }}</div>
+                            </div>
+                        </div>
+                    </div>
+                @endforeach
+            </div>
+        </div>
+    </div>
 						</div>
 					</div>
 				</div>
@@ -1186,6 +1059,52 @@ body {
       popup.style.display = "none";
       iframe.src = "";
     }
+  });
+});
+document.addEventListener("DOMContentLoaded", function () {
+  // Lắng nghe sự kiện khi tab được hiển thị
+  $('#aboutTab a[data-toggle="tab"]').on('shown.bs.tab', function (e) {
+    let target = $(e.target).attr("href"); // Lấy id của tab đang active (vd: #history)
+
+    // Reset trước
+    document.querySelectorAll(".image-container .tab-left-content").forEach(el => {
+      el.style.display = "none";
+    });
+
+    // Hiển thị phần tương ứng
+    let activeContent = document.querySelector(`.image-container ${target}-left`);
+    if (activeContent) {
+      activeContent.style.display = "block";
+    }
+  });
+});
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const tabLinks = document.querySelectorAll('#aboutTab a.nav-link');
+
+  tabLinks.forEach(link => {
+    link.addEventListener("click", function (e) {
+      e.preventDefault(); // Ngăn load mặc định
+      const target = this.getAttribute("href"); // vd: #mission
+
+      // Ẩn hết nội dung bên trái
+      document.querySelectorAll(".tab-left-content").forEach(el => {
+        el.style.display = "none";
+      });
+
+      // Hiện nội dung tương ứng bên trái
+      const activeLeft = document.querySelector(target + "-left");
+      if (activeLeft) {
+        activeLeft.style.display = "block";
+      }
+
+      // Xử lý tab Bootstrap mặc định bên phải
+      tabLinks.forEach(l => l.classList.remove("active"));
+      this.classList.add("active");
+      document.querySelectorAll(".tab-pane").forEach(el => el.classList.remove("show", "active"));
+      document.querySelector(target).classList.add("show", "active");
+    });
   });
 });
 </script>

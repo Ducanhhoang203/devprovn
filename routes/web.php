@@ -1,4 +1,7 @@
 <?php
+use App\Http\Controllers\about_tabController;
+use App\Http\Controllers\VideoController;
+use App\Http\Controllers\TestimonialsController;
 use App\Http\Controllers\about_section;
 use App\Http\Controllers\ClassController;
 use Illuminate\Support\Facades\Route;
@@ -32,7 +35,8 @@ use App\Http\Controllers\NewsletterController;
 use App\Http\Controllers\MenuController;
 use App\Http\Controllers\BannerController;
 use App\Http\Controllers\GTController;
-
+use App\Http\Controllers\PartnersController;
+use App\Http\Controllers\LoiDungController;
 Route::get('/quanly', [AuthController::class, 'showLoginForm'])->name('login.form'); // form login
 Route::post('/login', [AuthController::class, 'login'])->name('login'); // xử lý login
 Route::post('/logout', [AuthController::class, 'logout'])->name('logout'); // logout
@@ -217,12 +221,70 @@ Route::get('/delete-class/{id}', [ClassController::class, 'delete_class'])
 Route::get('/class/{slug}', [ClassController::class, 'detail_class_by_slug'])
     ->name('class-detail');
 Route::get('/gtcongty',[GTController::class, 'index'])->name('gtct');
+//
+// Partner CRUD
+Route::get('/add-partner', [PartnersController::class, 'add_partner'])->name('add.partner');
+Route::post('/save-partner', [PartnersController::class, 'save_partner'])->name('save.partner');
+Route::get('/all-partner', [PartnersController::class, 'all_partner'])->name('all.partner');
+Route::get('/edit-partner/{id}', [PartnersController::class, 'edit_partner'])->name('edit.partner');
+Route::post('/update-partner/{id}', [PartnersController::class, 'update_partner'])->name('update.partner');
+Route::get('/delete-partner/{id}', [PartnersController::class, 'delete_partner'])->name('delete.partner');
+///
+Route::get('/add-testimonial', [TestimonialsController::class, 'add_testimonial'])->name('add.testimonial');
 
+// Lưu testimonial mới
+Route::post('/save-testimonial', [TestimonialsController::class, 'save_testimonial'])->name('save.testimonial');
 
+// Hiển thị tất cả testimonial
+Route::get('/all-testimonial', [TestimonialsController::class, 'all_testimonial'])->name('all.testimonial');
 
+// Hiển thị form sửa testimonial
+Route::get('/edit-testimonial/{id}', [TestimonialsController::class, 'edit_testimonial'])->name('edit.testimonial');
 
+// Cập nhật testimonial
+Route::post('/update-testimonial/{id}', [TestimonialsController::class, 'update_testimonial'])->name('update.testimonial');
 
+// Xóa testimonial
+Route::get('/delete-testimonial/{id}', [TestimonialsController::class, 'delete_testimonial'])->name('delete.testimonial');
 
+Route::get('/add-video', [VideoController::class, 'add_video'])->name('add.video');
+
+// Lưu video mới
+Route::post('/save-video', [VideoController::class, 'save_video'])->name('save.video');
+
+// Danh sách video
+Route::get('/all-video', [VideoController::class, 'all_video'])->name('all.video');
+
+// Form sửa video
+Route::get('/edit-video/{id}', [VideoController::class, 'edit_video'])->name('edit.video');
+
+// Cập nhật video
+Route::post('/update-video/{id}', [VideoController::class, 'update_video'])->name('update.video');
+
+// Xóa video
+Route::get('/delete-video/{id}', [VideoController::class, 'delete_video'])->name('delete.video');
+
+//
+Route::prefix('about-tab')->group(function () {
+    Route::get('/add', [about_tabController::class, 'add_tab'])->name('add.tab');
+    Route::post('/save', [about_tabController::class, 'save_tab'])->name('save.tab');
+    Route::get('/all', [about_tabController::class, 'all_tab'])->name('all.tab');
+    Route::get('/edit/{id}', [about_tabController::class, 'edit_tab'])->name('edit.tab');
+    Route::post('/update/{id}', [about_tabController::class, 'update_tab'])->name('update.tab');
+    Route::get('/delete/{id}', [about_tabController::class, 'delete_tab'])->name('delete.tab');
+});
+//
+Route::prefix('loi-dung')->group(function () {
+    Route::get('/them', [LoiDungController::class, 'them'])->name('loidung.them');
+    Route::post('/luu', [LoiDungController::class, 'luu'])->name('loidung.luu');
+
+    Route::get('/tat-ca', [LoiDungController::class, 'tatca'])->name('loidung.tatca');
+
+    Route::get('/sua/{id}', [LoiDungController::class, 'sua'])->name('loidung.sua');
+    Route::post('/cap-nhat/{id}', [LoiDungController::class, 'capnhat'])->name('loidung.capnhat');
+
+    Route::get('/xoa/{id}', [LoiDungController::class, 'xoa'])->name('loidung.xoa');
+});
 
 
 

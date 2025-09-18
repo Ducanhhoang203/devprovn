@@ -166,6 +166,36 @@
                       <li><a href="{{ URl::to('/all-banner')}}">Danh Sách</a></li>
                     </ul>
                   </li> 
+                   <li><a><i class="fa fa-edit"></i>Đối Tác<span class="fa fa-chevron-down"></span></a>
+                    <ul class="nav child_menu">
+                      <li><a href="{{URl::to('/add-partner') }}">Thêm </a></li>
+                      <li><a href="{{ URl::to('/all-partner')}}">Danh Sách</a></li>
+                    </ul>
+                  </li> 
+                    <li><a><i class="fa fa-edit"></i>Phần mở đầu <span class="fa fa-chevron-down"></span></a>
+                    <ul class="nav child_menu">
+                      <li><a href="{{URl::to('/add-testimonial') }}">Thêm </a></li>
+                      <li><a href="{{ URl::to('/all-testimonial')}}">Danh Sách</a></li>
+                    </ul>
+                  </li>
+                   <li><a><i class="fa fa-edit"></i>Video Giới thiệu<span class="fa fa-chevron-down"></span></a>
+                    <ul class="nav child_menu">
+                      <li><a href="{{URl::to('/add-video') }}">Thêm </a></li>
+                      <li><a href="{{ URl::to('/all-video')}}">Danh Sách</a></li>
+                    </ul>
+                  </li> 
+                   <li><a><i class="fa fa-edit"></i>about-tab<span class="fa fa-chevron-down"></span></a>
+                    <ul class="nav child_menu">
+                      <li><a href="{{URl::to('/about-tab/add') }}">Thêm </a></li>
+                      <li><a href="{{ URl::to('/about-tab/all')}}">Danh Sách</a></li>
+                    </ul>
+                  </li>
+                  <li><a><i class="fa fa-edit"></i>Lời đánh giá<span class="fa fa-chevron-down"></span></a>
+                    <ul class="nav child_menu">
+                      <li><a href="{{URl::to('/loi-dung/them') }}">Thêm </a></li>
+                      <li><a href="{{ URl::to('/loi-dung/tat-ca')}}">Danh Sách</a></li>
+                    </ul>
+                  </li>      
                    
                 </ul>
               </div>

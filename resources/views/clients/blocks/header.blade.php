@@ -13,7 +13,7 @@
     <!-- Favicon Icon -->
     <link rel="shortcut icon" href="{{ asset('assets/images/logos/favicon1.png') }}" type="image/x-icon">
     <!-- Google Fonts -->
-    <link rel="stylesheet" href="path/to/flaticon.css">
+   
 
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
 
