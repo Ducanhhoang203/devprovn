@@ -37,6 +37,7 @@ use App\Http\Controllers\BannerController;
 use App\Http\Controllers\GTController;
 use App\Http\Controllers\PartnersController;
 use App\Http\Controllers\LoiDungController;
+use App\Http\Controllers\donations;
 Route::get('/quanly', [AuthController::class, 'showLoginForm'])->name('login.form'); // form login
 Route::post('/login', [AuthController::class, 'login'])->name('login'); // xử lý login
 Route::post('/logout', [AuthController::class, 'logout'])->name('logout'); // logout
@@ -285,7 +286,13 @@ Route::prefix('loi-dung')->group(function () {
 
     Route::get('/xoa/{id}', [LoiDungController::class, 'xoa'])->name('loidung.xoa');
 });
-
+//
+Route::get('add-donation', [donations::class, 'add_donation'])->name('add.donation');
+Route::post('save-donation', [donations::class, 'save_donation'])->name('save.donation');
+Route::get('all-donation', [donations::class, 'all_donation'])->name('all.donation');
+Route::get('edit-donation/{id}', [donations::class, 'edit_donation'])->name('edit.donation');
+Route::post('update-donation/{id}', [donations::class, 'update_donation'])->name('update.donation');
+Route::get('delete-donation/{id}', [donations::class, 'delete_donation'])->name('delete.donation');
 
 
 

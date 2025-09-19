@@ -195,7 +195,13 @@
                       <li><a href="{{URl::to('/loi-dung/them') }}">Thêm </a></li>
                       <li><a href="{{ URl::to('/loi-dung/tat-ca')}}">Danh Sách</a></li>
                     </ul>
-                  </li>      
+                  </li>
+                  <li><a><i class="fa fa-edit"></i>Quyên góp<span class="fa fa-chevron-down"></span></a>
+                    <ul class="nav child_menu">
+                      <li><a href="{{URl::to('/add-donation') }}">Thêm </a></li>
+                      <li><a href="{{ URl::to('all-donation')}}">Danh Sách</a></li>
+                    </ul>
+                  </li>          
                    
                 </ul>
               </div>

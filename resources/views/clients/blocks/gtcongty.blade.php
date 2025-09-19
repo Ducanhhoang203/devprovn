@@ -815,8 +815,8 @@ body {
 									<img src="assets/images/icon/bg.png" alt="Counter Image">
 								</div>
 								<div class="counter-text">
-									<h2 class="rs-count kplus">2</h2>
-									<h4 class="title mb-0">Students</h4>
+									<h2 class="rs-count kplus">3K</h2>
+									<h4 class="title mb-0">Học sinh</h4>
 								</div>
 							</div>
 						</div>
@@ -826,8 +826,8 @@ body {
 									<img src="assets/images/icon/bg2.png" alt="Counter Image">
 								</div>
 								<div class="counter-text">
-									<h2 class="rs-count">3.50</h2>
-									<h4 class="title mb-0">Average CGPA</h4>
+									<h2 class="rs-count">100+</h2>
+									<h4 class="title mb-0">Đối tác</h4>
 								</div>
 							</div>
 						</div>
@@ -837,8 +837,8 @@ body {
 									<img src="assets/images/icon/bg3.png" alt="Counter Image">
 								</div>
 								<div class="counter-text">
-									<h2 class="rs-count percent">95</h2>
-									<h4 class="title mb-0">Graduates</h4>
+									<h2 class="rs-count percent">100</h2>
+									<h4 class="title mb-0">Hài lòng</h4>
 								</div>
 							</div>
 						</div>
@@ -915,7 +915,7 @@ body {
 				<div class="container">
 					<div class="sec-title mb-50 md-mb-30">
 							<div class="sub-title orange">Instructor</div>
-							<h2 class="title mb-0">Expert Teachers</h2>
+							<h2 class="title mb-0">Đội Ngũ Giảng Viên</h2>
 					</div>
 
 					
@@ -958,15 +958,16 @@ body {
 					<div class="row">
 						<div class="col-lg-5 pr-90 md-pr-15 md-mb-30">
 							<div class="donation-part">
-								<img src="assets/images/icon/1-c.jpg" alt="">
-								<h3 class="title mb-10">Donation helps us</h3>
-								<div class="desc mb-38">Lorem ipsum dolor sit amet, consectetur adipisic ing elit, sed eius to mod tempors incididunt ut labore et dolore magna this aliqua  enims ad minim.</div>
+								<img src="{{ asset('uploads/donations/'.$donations->image) }}" alt="">
+								<h3 class="title mb-10">{{ $donations->title }}</h3>
+								<div class="desc mb-38">{{ $donations->description }}</div>
 								<div class="btn-part">
-										<a class="readon2 orange" href="#">Become a donor</a>
+										<a class="readon2 orange" href="{{ $donations->button_link }}">{{ $donations->button_text }}</a>
 								</div>
 							</div>
 						</div>
-					
+
+
 					 <div class="col-lg-7 lg-pl-0 ml--15 md-ml-0">
                 @foreach($chung_nhan as $item)
                     <div class="testi-wrap mb-50">

@@ -16,7 +16,8 @@ public function index(){
       $testimonials = DB::table('testimonials')->orderBy('id', 'desc')->first();
        $videos = DB::table('videos')->orderBy('id', 'desc')->first();
        $tabs = DB::table('about_tabs')->orderBy('id', 'desc')->limit(3)->get();
-         $chung_nhan = DB::table('loi_dung')->orderBy('id','desc')->limit(3)->get();
-    return view('clients.blocks.gtcongty',compact('title','instructors','partners','testimonials','videos','tabs','chung_nhan'));
+      $chung_nhan = DB::table('loi_dung')->orderBy('id','desc')->limit(3)->get();
+      $donations = DB::table('donations')->orderBy('id', 'desc')->first();
+    return view('clients.blocks.gtcongty',compact('title','instructors','partners','testimonials','videos','tabs','chung_nhan','donations'));
 }
 }
