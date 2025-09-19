@@ -1,12 +1,49 @@
 <!DOCTYPE html>
 <html lang="zxx">
 <head>
-    
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Trang chủ",
+      "item": "https://www.devpro.edu.vn"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Khóa học",
+      "item": "https://www.devpro.edu.vn/khoa-hoc"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Lập trình PHP",
+      "item": "https://www.devpro.edu.vn/"
+    }
+  ]
+}
+
+</script>
+
     <!-- Required meta tags -->
     <meta charset="utf-8">
-    <meta name="description" content="">
+<meta name="description" content="{{ $description ?? Str::limit(strip_tags($title), 160) }}">
+
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $description ?? $title }}">
+<meta property="og:image" content="{{ $banner ? URL::to($banner->image) : asset('assets/images/default-banner.jpg') }}">
+<meta property="og:url" content="{{ url()->current() }}">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ $title }}">
+<meta name="twitter:description" content="{{ $description ?? $title }}">
+<meta name="twitter:image" content="{{ $banner ? URL::to($banner->image) : asset('assets/images/default-banner.jpg') }}">
 
     <!-- Title -->
     <title>DevproVN -{{ $title }}</title>
@@ -14,7 +51,7 @@
     <link rel="shortcut icon" href="{{ asset('assets/images/logos/favicon1.png') }}" type="image/x-icon">
     <!-- Google Fonts -->
    
-
+<link rel="canonical" href="{{ url()->current() }}">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
 
 
