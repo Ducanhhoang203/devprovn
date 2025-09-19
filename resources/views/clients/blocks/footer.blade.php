@@ -136,7 +136,7 @@
 <!-- Magnific Popup -->
 
 
-
+  @include('layouts.messenger')
 </body>
 
 <!-- Mirrored from webtendtheme.net/html/2024/ravelo/tour-list.html by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Oct 2024 09:28:05 GMT -->

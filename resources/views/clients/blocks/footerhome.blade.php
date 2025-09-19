@@ -172,6 +172,8 @@
     <div class="footer-bottom pt-20 pb-5 text-center">
         <p>© {{ date('Y') }} DevPro. All rights reserved.</p>
     </div>
+
+
 </footer>
 <!-- ================= Footer Area End ================= -->
 
@@ -245,3 +247,8 @@ document.addEventListener("DOMContentLoaded", function () {
 <script src="{{ asset('assets/js/isotope.pkgd.min.js') }}"></script>
 <script src="{{ asset('assets/js/aos.js') }}"></script>
 <script src="{{ asset('assets/js/script.js') }}"></script>
+
+</body>
+    @include('layouts.messenger')
+<!-- Mirrored from webtendtheme.net/html/2024/ravelo/tour-list.html by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Oct 2024 09:28:05 GMT -->
+</html>

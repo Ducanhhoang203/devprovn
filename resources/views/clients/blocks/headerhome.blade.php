@@ -16,7 +16,7 @@
       "@type": "ListItem",
       "position": 2,
       "name": "Khóa học",
-      "item": "http://uat.devpro.edu.vn"
+      "item": "http://uat.devpro.edu.vn/courses"
     },
     {
       "@type": "ListItem",
