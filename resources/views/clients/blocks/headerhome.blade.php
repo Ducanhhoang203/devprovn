@@ -16,9 +16,14 @@
       "@type": "ListItem",
       "position": 2,
       "name": "Khóa học",
-      "item": "http://uat.devpro.edu.vn/courses"
+      "item": "http://uat.devpro.edu.vn"
     },
-  
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Lập trình PHP",
+      "item": "https://www.devpro.edu.vn/"
+    }
   ]
 }
 </script>
