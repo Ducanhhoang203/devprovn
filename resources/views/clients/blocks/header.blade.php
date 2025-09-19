@@ -46,7 +46,12 @@
 <meta name="twitter:image" content="{{ $banner ? URL::to($banner->image) : asset('assets/images/default-banner.jpg') }}">
 
     <!-- Title -->
-    <title>DevproVN -{{ $title }}</title>
+    @include('layouts.seo', [
+    'title' => $title ?? 'Trang chủ DevproVN',
+    'description' => $description ?? 'DevproVN',
+    'keywords' => $keywords ?? null,
+    'image' => $banner ? URL::to($banner->image) : asset('assets/images/default-banner.jpg')
+])
     <!-- Favicon Icon -->
     <link rel="shortcut icon" href="{{ asset('assets/images/logos/favicon1.png') }}" type="image/x-icon">
     <!-- Google Fonts -->
