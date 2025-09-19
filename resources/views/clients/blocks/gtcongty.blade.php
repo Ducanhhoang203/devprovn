@@ -815,7 +815,7 @@ body {
 									<img src="assets/images/icon/bg.png" alt="Counter Image">
 								</div>
 								<div class="counter-text">
-									<h2 class="rs-count kplus">3K</h2>
+									<h2 class="rs-count kplus">108599+</h2>
 									<h4 class="title mb-0">Học sinh</h4>
 								</div>
 							</div>
