@@ -963,7 +963,7 @@ body {
         <h3 class="title mb-10">{{ $donations->title }}</h3>
         <div class="desc mb-38">{{ $donations->description }}</div>
         <div class="btn-part">
-            <a class="readon2 orange" href="{{ $donations->button_link }}">{{ $donation->button_text }}</a>
+            <a class="readon2 orange" href="{{ $donations->button_link }}">{{ $donations->button_text }}</a>
         </div>
     @endif
 </div>
