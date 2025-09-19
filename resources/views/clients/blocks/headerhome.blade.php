@@ -16,14 +16,9 @@
       "@type": "ListItem",
       "position": 2,
       "name": "Khóa học",
-      "item": "https://www.devpro.edu.vn/khoa-hoc"
+      "item": "http://uat.devpro.edu.vn/courses"
     },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "Lập trình PHP",
-      "item": "https://www.devpro.edu.vn/khoa-hoc-lap-trinh-php"
-    }
+  
   ]
 }
 </script>
