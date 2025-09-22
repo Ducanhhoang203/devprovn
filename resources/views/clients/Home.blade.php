@@ -222,17 +222,6 @@
             </div>
         </section>
         <!-- Blog Area end -->
-       <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-<script>
-$(document).ready(function() {
-    $('.heart').click(function(e) {
-        e.preventDefault();
-        $(this).toggleClass('liked');
-        let productId = $(this).closest('.destination-item').data('product-id');
-        console.log('Liked product id:', productId);
-        // TODO: Gửi ajax lưu trạng thái nếu muốn
-    });
-});
-</script>
+  
 
-        @include('clients.blocks.footerhome');
+        @include('clients.blocks.footerhome')

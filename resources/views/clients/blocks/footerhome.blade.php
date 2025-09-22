@@ -115,183 +115,175 @@
         </div>
     </div>
 
-    <!-- Footer Widgets -->
+        <!-- Footer Widgets -->
     <div class="widget-area pt-95 pb-45">
-        <div class="container">
-            <div class="row row-cols-xl-5 row-cols-lg-4 row-cols-md-3 row-cols-2">
-                <!-- Khóa học mới -->
-                <div class="col col-small" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
-                    <div class="footer-widget footer-links">
-                        <div class="footer-title">
-                            <h5>Khóa Học mới</h5>
-                        </div>
-                        <ul class="list-style-three">
-                            @foreach ($product_ft as $pro)
-                                <li>
-                                    <a href="{{ url('/courses/'.$pro->slug) }}">{{ $pro->product_name }}</a>
-                                </li>
-                            @endforeach
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Bài viết -->
-                <div class="col col-small" data-aos="fade-up" data-aos-delay="50" data-aos-duration="1500" data-aos-offset="50">
-                    <div class="footer-widget footer-links">
-                        <div class="footer-title">
-                            <h5>Bài Viết</h5>
-                        </div>
-                        <ul class="list-style-three">
-                            @foreach ($posts_ft as $pt)
-                                <li>
-                                    <a href="{{ url('/baiviet/'.$pt->Baiviet_slug ) }}">{{ $pt->Baiviet_title }}</a>
-                                </li>
-                            @endforeach
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Event & FAQ -->
-                <div class="col col-small" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1500" data-aos-offset="50">
-                    <div class="footer-widget footer-links">
-                        <div class="footer-title">
-                            <h5>Event & FAQ</h5>
-                        </div>
-                        <ul class="list-style-three">
-                            <li><a href="{{ url('/event') }}">Tất cả Event</a></li>
-                            <li><a href="{{ url('/faq') }}">Tất cả FAQ</a></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Hỗ trợ & Giới thiệu -->
-                <div class="col col-small" data-aos="fade-up" data-aos-delay="150" data-aos-duration="1500" data-aos-offset="50">
-                    <div class="footer-widget footer-links">
-                        <div class="footer-title">
-                            <h5>Hỗ trợ & Giới thiệu</h5>
-                        </div>
-                        <ul class="list-style-three">
-                            <li><a href="{{ url('/lienhedevpro') }}">Liên hệ</a></li>
-                            <li><a href="{{ url('/') }}">Về chúng tôi</a></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Địa chỉ -->
-                <div class="col col-md-6 col-10 col-small" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1500" data-aos-offset="50">
-                    <div class="footer-widget footer-contact">
-                        <div class="footer-title">
-                            <h5>Địa chỉ công ty</h5>
-                        </div>
-                        <ul class="list-style-one">
-                            <li><i class="fal fa-map-marked-alt"></i> Tầng 3, Số 147, Phố Mai Dịch, Cầu Giấy, Hà Nội</li>
-                            <li><i class="fal fa-envelope"></i> hangmnm@gmail.com</li>
-                            <li><i class="fal fa-phone-volume"></i> 0985.95.08.95</li>
-                        </ul>
-                    </div>
-                </div>
+      <div class="container">
+        <div class="row row-cols-xl-5 row-cols-lg-4 row-cols-md-3 row-cols-2">
+          <!-- Khóa học mới -->
+          <div class="col col-small" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
+            <div class="footer-widget footer-links">
+              <div class="footer-title">
+                <h5>Khóa Học mới</h5>
+              </div>
+              <ul class="list-style-three">
+                @foreach ($product_ft as $pro)
+                  <li><a href="{{ url('/courses/'.$pro->slug) }}">{{ $pro->product_name }}</a></li>
+                @endforeach
+              </ul>
             </div>
+          </div>
+
+          <!-- Bài viết -->
+          <div class="col col-small" data-aos="fade-up" data-aos-delay="50" data-aos-duration="1500" data-aos-offset="50">
+            <div class="footer-widget footer-links">
+              <div class="footer-title"><h5>Bài Viết</h5></div>
+              <ul class="list-style-three">
+                @foreach ($posts_ft as $pt)
+                  <li><a href="{{ url('/baiviet/'.$pt->Baiviet_slug) }}">{{ $pt->Baiviet_title }}</a></li>
+                @endforeach
+              </ul>
+            </div>
+          </div>
+
+          <!-- Event & FAQ -->
+          <div class="col col-small" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1500" data-aos-offset="50">
+            <div class="footer-widget footer-links">
+              <div class="footer-title"><h5>Event & FAQ</h5></div>
+              <ul class="list-style-three">
+                <li><a href="{{ url('/event') }}">Tất cả Event</a></li>
+                <li><a href="{{ url('/faq') }}">Tất cả FAQ</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Hỗ trợ & Giới thiệu -->
+          <div class="col col-small" data-aos="fade-up" data-aos-delay="150" data-aos-duration="1500" data-aos-offset="50">
+            <div class="footer-widget footer-links">
+              <div class="footer-title"><h5>Hỗ trợ & Giới thiệu</h5></div>
+              <ul class="list-style-three">
+                <li><a href="{{ url('/lienhedevpro') }}">Liên hệ</a></li>
+                <li><a href="{{ url('/') }}">Về chúng tôi</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Địa chỉ -->
+          <div class="col col-md-6 col-10 col-small" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1500" data-aos-offset="50">
+            <div class="footer-widget footer-contact">
+              <div class="footer-title"><h5>Địa chỉ công ty</h5></div>
+              <ul class="list-style-one">
+                <li><i class="fal fa-map-marked-alt"></i> Tầng 3, Số 147, Phố Mai Dịch, Cầu Giấy, Hà Nội</li>
+                <li><i class="fal fa-envelope"></i> hangmnm@gmail.com</li>
+                <li><i class="fal fa-phone-volume"></i> 0985.95.08.95</li>
+              </ul>
+            </div>
+          </div>
         </div>
+      </div>
     </div>
 
     <!-- Bottom -->
     <div class="footer-bottom pt-20 pb-5 text-center">
-        <p>© {{ date('Y') }} DevPro. All rights reserved.</p>
+      <p>© {{ date('Y') }} DevPro. All rights reserved.</p>
     </div>
+  </footer>
+  <!-- ================= Footer Area End ================= -->
 
-
-</footer>
-<!-- ================= Footer Area End ================= -->
-
-<!-- Newsletter Ajax -->
+  <!-- Newsletter Ajax -->
+       <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 <script>
-document.addEventListener("DOMContentLoaded", function () {
-    const form = document.getElementById('newsletter-form');
-    const phoneInput = document.getElementById('news-phone');
-    const messageBox = document.getElementById('newsletter-message');
-    const submitBtn = form.querySelector('button[type="submit"]');
-    const token = form.querySelector('input[name="_token"]').value;
+$(document).ready(function() {
+    $('.heart').click(function(e) {
+        e.preventDefault();
+        $(this).toggleClass('liked');
+        let productId = $(this).closest('.destination-item').data('product-id');
+        console.log('Liked product id:', productId);
+        // TODO: Gửi ajax lưu trạng thái nếu muốn
+    });
+});
+</script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const form = document.getElementById('newsletter-form');
+      const phoneInput = document.getElementById('news-phone');
+      const messageBox = document.getElementById('newsletter-message');
+      const submitBtn = form.querySelector('button[type="submit"]');
+      const token = form.querySelector('input[name="_token"]').value;
 
-    form.addEventListener('submit', function (e) {
+      form.addEventListener('submit', function (e) {
         e.preventDefault();
         messageBox.innerHTML = '';
         const phone = phoneInput.value.trim();
         if (!/^[0-9]{9,15}$/.test(phone)) {
-            messageBox.innerHTML = '<p style="color:red">Vui lòng nhập SĐT hợp lệ (9–15 số)</p>';
-            return;
+          messageBox.innerHTML = '<p style="color:red">Vui lòng nhập SĐT hợp lệ (9–15 số)</p>';
+          return;
         }
 
         submitBtn.disabled = true;
         const originalBtn = submitBtn.innerHTML;
 
-        // Hiển thị "Đang gửi..." với 3 chấm động
         let dotCount = 0;
         submitBtn.innerHTML = '<span data-hover="Đang gửi">Đang gửi</span>';
         const interval = setInterval(() => {
-            dotCount = (dotCount + 1) % 4; // 0,1,2,3
-            submitBtn.querySelector('span').textContent = 'Đang gửi' + '.'.repeat(dotCount);
+          dotCount = (dotCount + 1) % 4;
+          submitBtn.querySelector('span').textContent = 'Đang gửi' + '.'.repeat(dotCount);
         }, 500);
 
         fetch("{{ route('newsletter.send') }}", {
-            method: "POST",
-            headers: {
-                "Content-Type": "application/json",
-                "Accept": "application/json",
-                "X-CSRF-TOKEN": token
-            },
-            body: JSON.stringify({ phone })
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "Accept": "application/json",
+            "X-CSRF-TOKEN": token
+          },
+          body: JSON.stringify({ phone })
         })
         .then(async res => {
-            const data = await res.json().catch(()=>({}));
-            if (res.ok) {
-                messageBox.innerHTML = `<p style="color:green">${data.message || 'Gửi thành công'}</p>`;
-                form.reset();
-            } else {
-                messageBox.innerHTML = `<p style="color:red">${data.message || 'Có lỗi xảy ra'}</p>`;
-            }
+          const data = await res.json().catch(()=>({}));
+          if (res.ok) {
+            messageBox.innerHTML = `<p style="color:green">${data.message || 'Gửi thành công'}</p>`;
+            form.reset();
+          } else {
+            messageBox.innerHTML = `<p style="color:red">${data.message || 'Có lỗi xảy ra'}</p>`;
+          }
         })
         .catch(()=>messageBox.innerHTML='<p style="color:red">Không thể kết nối server</p>')
         .finally(()=>{
-            clearInterval(interval); // dừng animation
-            submitBtn.disabled = false;
-            submitBtn.innerHTML = originalBtn; // phục hồi nút
+          clearInterval(interval);
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = originalBtn;
         });
+      });
     });
-});
+  </script>
 
-</script>
+  <!-- JS Files -->
+  <script src="{{ asset('assets/js/jquery-3.6.0.min.js') }}"></script>
+  <script src="{{ asset('assets/js/bootstrap.min.js') }}"></script>
+  <script src="{{ asset('assets/js/appear.min.js') }}"></script>
+  <script src="{{ asset('assets/js/slick.min.js') }}"></script>
+  <script src="{{ asset('assets/js/jquery.magnific-popup.min.js') }}"></script>
+  <script src="{{ asset('assets/js/jquery.nice-select.min.js') }}"></script>
+  <script src="{{ asset('assets/js/imagesloaded.pkgd.min.js') }}"></script>
+  <script src="{{ asset('assets/js/skill.bars.jquery.min.js') }}"></script>
+  <script src="{{ asset('assets/js/isotope.pkgd.min.js') }}"></script>
+  <script src="{{ asset('assets/js/aos.js') }}"></script>
+  <script src="{{ asset('assets/js/script.js') }}"></script>
+  <script src="https://sp.zalo.me/plugins/sdk.js"></script>
 
-<!-- JS Files -->
-<script src="{{ asset('assets/js/jquery-3.6.0.min.js') }}"></script>
-<script src="{{ asset('assets/js/bootstrap.min.js') }}"></script>
-<script src="{{ asset('assets/js/appear.min.js') }}"></script>
-<script src="{{ asset('assets/js/slick.min.js') }}"></script>
-<script src="{{ asset('assets/js/jquery.magnific-popup.min.js') }}"></script>
-<script src="{{ asset('assets/js/jquery.nice-select.min.js') }}"></script>
-<script src="{{ asset('assets/js/imagesloaded.pkgd.min.js') }}"></script>
-<script src="{{ asset('assets/js/skill.bars.jquery.min.js') }}"></script>
-<script src="{{ asset('assets/js/isotope.pkgd.min.js') }}"></script>
-<script src="{{ asset('assets/js/aos.js') }}"></script>
-<script src="{{ asset('assets/js/script.js') }}"></script>
+  <!-- Zalo & Facebook Chat -->
+  <div class="zalo-chat-widget" 
+       data-oaid="1906943302261076404" 
+       data-welcome-message="Xin chào! DevproVN có thể giúp gì cho bạn?"
+       data-autopopup="0"
+       data-width="350"
+       data-height="420">
+  </div>
 
-</body>
-<div class="zalo-chat-widget" 
-     data-oaid="1906943302261076404" 
-     data-welcome-message="Xin chào! DevproVN có thể giúp gì cho bạn?"
-     data-autopopup="0"
-     data-width="350"
-     data-height="420">
-     <a href="https://www.facebook.com/messages/t/1024334354261395" target="_blank">
-  <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" 
-       alt="Facebook" 
-       style="width:50px;height:50px;position:fixed;bottom:120px;right:60px;z-index:1000;">
-</a>
-</div>
+  <a href="https://www.facebook.com/messages/t/1024334354261395" target="_blank">
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" 
+         alt="Facebook" 
+         style="width:50px;height:50px;position:fixed;bottom:120px;right:60px;z-index:1000;">
+  </a>
 
-
-
-<script src="https://sp.zalo.me/plugins/sdk.js"></script>
-
-    @include('layouts.messenger')
-<!-- Mirrored from webtendtheme.net/html/2024/ravelo/tour-list.html by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Oct 2024 09:28:05 GMT -->
-</html>
+</body></html>

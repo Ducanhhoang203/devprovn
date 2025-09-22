@@ -8044,50 +8044,68 @@ blockquote {
 /* Footer Bottom */
 .footer-bottom {
   position: relative;
-  background: #54544d; }
-  .footer-bottom .copyright-text a {
-    color: var(--secondary-color); }
-  .footer-bottom .scroll-top {
-    top: -30px;
-    position: absolute;
-    left: calc(50% - 28px); }
-
-.footer-bottom-nav {
-  -ms-flex-wrap: wrap;
-  flex-wrap: wrap;
-  display: -webkit-inline-box;
-  display: -ms-inline-flexbox;
-  display: inline-flex;
-  margin-left: -13px;
-  margin-right: -13px;
-  -webkit-box-pack: center;
-  -ms-flex-pack: center;
-  justify-content: center; }
-  .footer-bottom-nav li {
-    margin: 0 13px 5px; }
-  
-    .logo img{
-      width: auto;
-      height: 30px;
-    }
- .alight{
-           margin-left: 30%
-        }
-        .alight p{
-            text-align: center;
-        }
-  .section-title h2 {
-    display: block;          /* Đảm bảo nó không bị ẩn */
-    visibility: visible;     /* Hiển thị */
-    opacity: 1;              /* Đảm bảo không bị mờ */
-    color: white;             /* Màu chữ đậm, dễ đọc (có thể đổi theo giao diện) */
-    font-size: 32px;         /* Tùy chọn kích thước chữ */
-    font-weight: 700;        /* In đậm */
-    margin-bottom: 15px;     /* Tạo khoảng cách dưới */
-    z-index: 1;              /* Đảm bảo không bị che */
-    position: relative;      /* Cho phép z-index hoạt động */
-    text-align: center;
+  background: #54544d;
+  padding: 15px 0;
+  text-align: center;
 }
+
+.footer-bottom .copyright-text a {
+  color: var(--secondary-color);
+  text-decoration: none;
+}
+
+.footer-bottom .scroll-top {
+  position: absolute;
+  top: -100px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Menu trong footer */
+.footer-bottom-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 10px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-bottom-nav li {
+  margin: 0 13px 5px;
+}
+
+/* Logo trong footer */
+.logo img {
+  height: 40px;   /* để logo rõ hơn */
+  width: auto;
+}
+
+/* Căn giữa phần alight */
+.alight {
+  text-align: center;
+  margin: 10px 0;
+}
+
+.alight p {
+  text-align: center;
+  margin: 0;
+}
+
+/* Tiêu đề section */
+.section-title h2 {
+  display: block;
+  visibility: visible;
+  opacity: 1;
+  color: #fff;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  position: relative;
+  text-align: center;
+  z-index: 1;
+}
+
 /* Container cho Tabs */
 .intro-tabs {
     display: flex;
