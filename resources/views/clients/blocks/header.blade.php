@@ -1,88 +1,72 @@
 <!DOCTYPE html>
-<html lang="zxx">
+<html lang="vi">
 <head>
+    <!-- Structured Data: Breadcrumb -->
     <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
     {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Trang chủ",
-      "item": "https://www.devpro.edu.vn"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Khóa học",
-      "item": "http://uat.devpro.edu.vn/courses"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "Lập trình PHP",
-      "item": "https://www.devpro.edu.vn/"
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Trang chủ",
+          "item": "https://www.devpro.edu.vn"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Khóa học",
+          "item": "https://www.devpro.edu.vn/courses"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Lập trình PHP",
+          "item": "https://www.devpro.edu.vn/khoa-hoc/lap-trinh-php"
+        }
+      ]
     }
-  ]
-}
-
-</script>
+    </script>
 
     <!-- Required meta tags -->
     <meta charset="utf-8">
-<meta name="description" content="{{ $description ?? Str::limit(strip_tags($title), 160) }}">
-
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<meta property="og:title" content="{{ $title }}">
-<meta property="og:description" content="{{ $description ?? $title }}">
-<meta property="og:image" content="{{ $banner ? URL::to($banner->image) : asset('assets/images/default-banner.jpg') }}">
-<meta property="og:url" content="{{ url()->current() }}">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{{ $title }}">
-<meta name="twitter:description" content="{{ $description ?? $title }}">
-<meta name="twitter:image" content="{{ $banner ? URL::to($banner->image) : asset('assets/images/default-banner.jpg') }}">
 
-    <!-- Title -->
+    <!-- SEO Meta (import từ layouts.seo) -->
     @include('layouts.seo', [
-    'title' => $title ?? 'Trang chủ DevproVN',
-    'description' => $description ?? 'DevproVN',
-    'keywords' => $keywords ?? null,
-    'image' => $banner ? URL::to($banner->image) : asset('assets/images/default-banner.jpg')
-])
-    <!-- Favicon Icon -->
+        'title' => $title ?? 'DevproVN - Học lập trình chuyên nghiệp',
+        'description' => $description ?? 'Học lập trình PHP, Laravel, Java chuyên sâu cùng DevproVN. Khóa học thực chiến giúp bạn đi làm chỉ sau 3-6 tháng.',
+        'keywords' => $keywords ?? 'học lập trình, devpro, học php, học laravel, khóa học devpro',
+        'image' => $banner ? URL::to($banner->image) : asset('assets/images/default-banner.jpg')
+    ])
+
+    <!-- Favicon -->
     <link rel="shortcut icon" href="{{ asset('assets/images/logos/favicon1.png') }}" type="image/x-icon">
-    <!-- Google Fonts -->
-   
-<link rel="canonical" href="{{ url()->current() }}">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
 
+    <!-- Google Fonts (preload để tăng tốc) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
 
-<style>
-    .page-banner-area{
-         min-height: 450px;
-    }
-</style>
-    <!-- Flaticon -->
+    <!-- Styles -->
     <link rel="stylesheet" href="{{ asset('assets/css/flaticon.min.css') }}">
-    <!-- Font Awesome -->
     <link rel="stylesheet" href="{{ asset('assets/css/fontawesome-5.14.0.min.css') }}">
-    <!-- Bootstrap -->
     <link rel="stylesheet" href="{{ asset('assets/css/bootstrap.min.css') }}">
-    <!-- Magnific Popup -->
     <link rel="stylesheet" href="{{ asset('assets/css/magnific-popup.min.css') }}">
-    <!-- Nice Select -->
     <link rel="stylesheet" href="{{ asset('assets/css/nice-select.min.css') }}">
-    <!-- Animate -->
     <link rel="stylesheet" href="{{ asset('assets/css/aos.css') }}">
-    <!-- Slick -->
     <link rel="stylesheet" href="{{ asset('assets/css/slick.min.css') }}">
-    <!-- Main Style -->
     <link rel="stylesheet" href="{{ asset('assets/css/style.css') }}">
-    
+
+    <style>
+        .page-banner-area {
+            min-height: 450px;
+        }
+    </style>
 </head>
+
 <!-- Meta Pixel Code -->
 <style>
  

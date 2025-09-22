@@ -2,7 +2,33 @@
 <style>
     /* Footer Logo */
 
+.zalo-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 55px;
+  height: 55px;
+  background: #fff;
+  border-radius: 50%;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  transition: all 0.3s ease;
+}
 
+.zalo-btn img {
+  width: 32px;
+  height: 32px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.zalo-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.25);
+}
 .footer-logo img:hover {
     transform: scale(1.05); /* zoom nhẹ khi hover */
 }
@@ -249,6 +275,16 @@ document.addEventListener("DOMContentLoaded", function () {
 <script src="{{ asset('assets/js/script.js') }}"></script>
 
 </body>
+<div class="zalo-chat-widget" 
+     data-oaid="1906943302261076404" 
+     data-welcome-message="Xin chào! DevproVN có thể giúp gì cho bạn?"
+     data-autopopup="0"
+     data-width="350"
+     data-height="420">
+</div>
+
+<script src="https://sp.zalo.me/plugins/sdk.js"></script>
+
     @include('layouts.messenger')
 <!-- Mirrored from webtendtheme.net/html/2024/ravelo/tour-list.html by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Oct 2024 09:28:05 GMT -->
 </html>

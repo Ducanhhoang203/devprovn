@@ -291,7 +291,7 @@ Route::get('add-donation', [donations::class, 'add_donation'])->name('add.donati
 Route::post('save-donation', [donations::class, 'save_donation'])->name('save.donation');
 Route::get('all-donation', [donations::class, 'all_donation'])->name('all.donation');
 Route::get('edit-donation/{id}', [donations::class, 'edit_donation'])->name('edit.donation');
-Route::post('update-donation/{id}', [donations::class, 'update_donation'])->name('update.donation');
+Route::post('update-donation/{id}', [donations::class, 'update_donation'])->name('update.donation'); 
 Route::get('delete-donation/{id}', [donations::class, 'delete_donation'])->name('delete.donation');
 
 
