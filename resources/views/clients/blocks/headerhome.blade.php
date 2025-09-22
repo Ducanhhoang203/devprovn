@@ -94,6 +94,14 @@
                 line-height: 1.2;
             }
         }
+        .main-hero-image {
+  border-radius: 0 !important;
+}
+
+.main-hero-image img {
+  border-radius: 0 !important;
+}
+
     </style>
 </head>
 <body>
