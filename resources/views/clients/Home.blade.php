@@ -40,7 +40,24 @@
 
 
 
-
+.destination-item .image .badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 2;            /* cao hơn ảnh */
+  padding: 5px 10px;
+  background: #ff5722;   /* hoặc màu bạn muốn */
+  color: #fff;
+  border-radius: 4px;
+  font-size: 14px;
+}
+.destination-item .image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  position: relative;
+  z-index: 1; /* thấp hơn badge */
+}
  </style>
         <!-- Destinations Area start -->
         <section class="destinations-area bgc-black pt-100 pb-70 rel z-1">
