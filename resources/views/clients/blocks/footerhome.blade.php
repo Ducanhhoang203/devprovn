@@ -32,6 +32,15 @@
 .footer-logo img:hover {
     transform: scale(1.05); /* zoom nhẹ khi hover */
 }
+.social-style-one {
+    display: flex;
+    justify-content: center; /* căn giữa ngang */
+    gap: 15px; /* khoảng cách giữa các icon */
+}
+.social-style-one a {
+    margin: 0 8px; /* khoảng cách giữa các icon */
+    font-size: 20px; /* chỉnh kích thước icon nếu muốn */
+}
 
 /* Responsive */
 
