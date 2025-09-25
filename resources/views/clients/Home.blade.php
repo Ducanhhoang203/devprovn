@@ -61,12 +61,12 @@
 .destination-footer {
     display: flex;
     align-items: center;         /* căn giữa theo chiều dọc */
-    justify-content: space-between; /* giãn đều 2 bên */
-    margin-top: 15px;
+    justify-content: space-between; /* giãn cách 2 bên */
+    margin-top: 12px;
 }
 
 .destination-footer .price {
-    color: #e63946;   /* đỏ nổi bật */
+    color: #e63946;  /* đỏ nổi bật */
     font-weight: bold;
     font-size: 18px;
     display: flex;
@@ -74,27 +74,24 @@
     gap: 6px;
 }
 
-
-
-
 .destination-footer .btn-register {
-     background: #f09e3b;
+    background: #f0ae33;
     color: #fff;
     padding: 8px 18px;
     border-radius: 25px;
     font-size: 14px;
     font-weight: 600;
     text-decoration: none;
-    transition: all 0.3s ease; /* thêm chuyển động mượt */
+    transition: all 0.3s ease;
     display: inline-flex;
     align-items: center;
     gap: 6px;
 }
 
 .destination-footer .btn-register:hover {
-    background: #21867a;        /* đổi màu nền */
-    transform: translateY(-3px); /* nổi lên nhẹ */
-    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* đổ bóng */
+    background: #e29e30;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
 }
 
 
