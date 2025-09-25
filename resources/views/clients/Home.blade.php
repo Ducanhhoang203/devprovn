@@ -60,13 +60,14 @@
 }
 .destination-footer {
     display: flex;
-    align-items: center;         /* căn giữa theo chiều dọc */
+    align-items: center;          /* căn giữa theo chiều dọc */
     justify-content: space-between; /* giãn cách 2 bên */
-    margin-top: 12px;
+    margin-top: 15px;
+    gap: 10px; /* khoảng cách giữa giá và nút */
 }
 
 .destination-footer .price {
-    color: #e63946;  /* đỏ nổi bật */
+    color: #e63946; /* đỏ nổi bật */
     font-weight: bold;
     font-size: 18px;
     display: flex;
@@ -75,24 +76,33 @@
 }
 
 .destination-footer .btn-register {
-    background: #f0ae33;
+    background: #f4a261;  /* màu cam */
     color: #fff;
-    padding: 8px 18px;
-    border-radius: 25px;
-    font-size: 14px;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 15px;
     font-weight: 600;
     text-decoration: none;
-    transition: all 0.3s ease;
     display: inline-flex;
     align-items: center;
     gap: 6px;
+    transition: all 0.3s ease;
 }
 
 .destination-footer .btn-register:hover {
-    background: #e29e30;
-    transform: translateY(-3px);
-    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+    background: #e76f51;  /* hover đỏ cam */
+    transform: translateY(-3px); /* nổi lên */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
 }
+
+.destination-footer .btn-register i {
+    transition: transform 0.3s ease;
+}
+
+.destination-footer .btn-register:hover i {
+    transform: translateX(4px); /* mũi tên chạy sang phải */
+}
+
 
 
 
