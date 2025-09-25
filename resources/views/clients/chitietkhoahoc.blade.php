@@ -73,12 +73,12 @@
 
 /* Links */
 .course-overview .inner-box a {
-    color: #1a73e8;
+    color: #4e93ed;
     text-decoration: underline;
 }
 
 .course-overview .inner-box a:hover {
-    color: #0c47b7;
+    color: #8face3;
 }
 
 /* Images */
@@ -146,57 +146,13 @@
     .course-overview .inner-box h3 { font-size: 18px; }
 }
 /* Nút accordion cơ bản */
+
 .accordion-button.sua {
-    background: linear-gradient(135deg, #1e90ff, #007bff); /* gradient xanh */
-    color: #fff;
-    border-radius: 10px; /* bo góc mềm */
-    margin-bottom: 8px; /* tách các item */
-    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
-    transition: all 0.3s ease;
+    color: blue; /* chữ màu xanh */
 }
-
-/* Hover */
 .accordion-button.sua:hover {
-    background: linear-gradient(135deg, #3399ff, #0069d9); 
-    transform: translateY(-2px);
-    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    color: darkblue; /* xanh đậm khi hover */
 }
-
-/* Khi mở */
-.accordion-button.sua:not(.collapsed) {
-    background: linear-gradient(135deg, #0056b3, #004494);
-    color: #fff;
-}
-
-/* Hover khi mở */
-.accordion-button.sua:not(.collapsed):hover {
-    background: linear-gradient(135deg, #004494, #003366);
-}
-
-/* Icon thư mục */
-.accordion-button.sua i {
-    color: #fff;
-    transition: color 0.3s ease;
-}
-
-/* Icon đổi màu vàng khi hover hoặc mở */
-.accordion-button.sua:hover i,
-.accordion-button.sua:not(.collapsed) i {
-    color: #ffcc00; /* vàng */
-}
-/* Nút cộng/trừ (caret) khi đóng */
-.accordion-button.sua::after {
-    filter: none;            /* bỏ filter mặc định */
-    background-image: var(--bs-accordion-btn-icon); /* icon gốc bootstrap */
-    color: #000;             /* ép màu đen */
-}
-
-/* Khi mở */
-.accordion-button.sua:not(.collapsed)::after {
-    background-image: var(--bs-accordion-btn-active-icon);
-    color: #000;  /* vẫn giữ màu đen */
-}
-
 
 
 </style>
