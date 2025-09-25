@@ -191,24 +191,26 @@
                         </div>
 
                         <!-- Curriculum -->
-                        <div class="tab-pane fade" id="prod-curriculum" role="tabpanel" aria-labelledby="prod-curriculum-tab">
-                            <div class="accordion" id="curriculumAccordion">
-                                @foreach ($curriculums as $key => $curri)
-                                <div class="accordion-item" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
-                                <h5 class="accordion-header">
-                                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#collapse{{ $key }}">
-                        <i class="fa fa-folder-open mr-2"></i>&nbsp;&nbsp;{{ $curri->curriculums_title  }}
+                      <!-- Curriculum -->
+                    <div class="tab-pane fade" id="prod-curriculum" role="tabpanel" aria-labelledby="prod-curriculum-tab">
+                        <div class="accordion" id="curriculumAccordion">
+                            @foreach ($curriculums as $key => $curri)
+                            <div class="accordion-item" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
+                                <h2 class="accordion-header" id="heading{{ $key }}">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse{{ $key }}" aria-expanded="false" aria-controls="collapse{{ $key }}">
+                                        <i class="fa fa-folder-open me-2"></i> {{ $curri->curriculums_title }}
                                     </button>
-                                </h5>
-                                <div id="collapse{{ $key }}" class="accordion-collapse collapse" data-bs-parent="#faq-accordion">
+                                </h2>
+                                <div id="collapse{{ $key }}" class="accordion-collapse collapse" aria-labelledby="heading{{ $key }}" data-bs-parent="#curriculumAccordion">
                                     <div class="accordion-body">
-                                        <p>{!! $curri->content_html !!}</p>
+                                        {!! $curri->content_html !!}
                                     </div>
                                 </div>
                             </div>
-                                @endforeach
-                            </div>
+                            @endforeach
                         </div>
+                    </div>
+
 
                         <!-- Instructor -->
                         <div class="tab-pane fade" id="prod-instructor" role="tabpanel" aria-labelledby="prod-instructor-tab">
