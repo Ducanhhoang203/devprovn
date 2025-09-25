@@ -181,7 +181,7 @@
                                 <div class="course-overview">
                                     <div class="inner-box">
                                        
-                                            <h4>{{ $product->product_name }}</h4>
+                                            <h1>{{ $product->product_name }}</h1>
                                  
                                             <p>{!! $product->product_content_html !!}</p>
                                  
