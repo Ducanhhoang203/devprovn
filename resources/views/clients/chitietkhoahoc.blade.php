@@ -194,30 +194,18 @@
                         <div class="tab-pane fade" id="prod-curriculum" role="tabpanel" aria-labelledby="prod-curriculum-tab">
                             <div class="accordion" id="curriculumAccordion">
                                 @foreach ($curriculums as $key => $curri)
-                                <div class="card mb-3">
-                                    <div class="card-header" id="heading{{ $key }}">
-                                        <h5 class="mb-0">
-                                            <button class="btn btn-link text-primary font-weight-bold collapsed" 
-                                                    data-toggle="collapse" 
-                                                    data-target="#collapse{{ $key }}" 
-                                                    aria-expanded="false" 
-                                                    aria-controls="collapse{{ $key }}">
-                                                <i class="fa fa-folder-open mr-2"></i> {{ $curri->curriculums_title }}
-                                            </button>
-                                        </h5>
-                                    </div>
-                                    <div id="collapse{{ $key }}" class="collapse" aria-labelledby="heading{{ $key }}" data-parent="#curriculumAccordion">
-                                        <div class="card-body">
-                                            <ul class="list-unstyled lesson-list">
-                                                <li class="d-flex justify-content-between align-items-center py-2 border-bottom">
-                                                    <span><i class="fa fa-file-text-o text-muted mr-2"></i>{!! $curri->content_html !!}
-</span>
-                                                    <span class="badge badge-secondary">35 mins</span>
-                                                </li>
-                                            </ul>
-                                        </div>
+                                <div class="accordion-item" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
+                                <h5 class="accordion-header">
+                                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#collapse{{ $key }}">
+                        <i class="fa fa-folder-open mr-2"></i>&nbsp;&nbsp;{{ $curri->curriculums_title  }}
+                                    </button>
+                                </h5>
+                                <div id="collapse{{ $key }}" class="accordion-collapse collapse" data-bs-parent="#faq-accordion">
+                                    <div class="accordion-body">
+                                        <p>{!! $curri->content_html !!}</p>
                                     </div>
                                 </div>
+                            </div>
                                 @endforeach
                             </div>
                         </div>
