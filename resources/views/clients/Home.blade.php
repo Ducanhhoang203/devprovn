@@ -280,6 +280,10 @@
                                     <i class="far fa-money-bill"></i>
                                     {{ number_format($new_pro->product_price, 0, ',', '.') }} VNĐ
                                 </span>
+                                 <div class="image">
+                            <img src="{{ URL::to('uploads/product/'.$new_pro->product_image) }}" 
+                                 alt="{{ $new_pro->product_name }}">
+                        </div>
                                 <a href="{{ URL::to('/lienhedevpro/#dangkykhoahoc') }}" class="theme-btn">
                                     <span data-hover="Đăng ký ngay">Đăng ký ngay</span>
                                     <i class="fal fa-arrow-right"></i>
@@ -287,10 +291,7 @@
                             </div>
                         </div>
 
-                        <div class="image">
-                            <img src="{{ URL::to('uploads/product/'.$new_pro->product_image) }}" 
-                                 alt="{{ $new_pro->product_name }}">
-                        </div>
+                       
                     </div>
                 </div>  
             @endforeach
