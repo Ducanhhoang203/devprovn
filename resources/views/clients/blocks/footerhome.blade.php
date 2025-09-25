@@ -151,7 +151,7 @@
               <div class="footer-title"><h5>Event & FAQ</h5></div>
               <ul class="list-style-three">
                 <li><a href="{{ url('/event') }}">Tất cả Event</a></li>
-                <li><a href="{{ url('/faq') }}">Tất cả FAQ</a></li>
+                <li><a href="{{ url('/hoidap') }}">Tất cả FAQ</a></li>
               </ul>
             </div>
           </div>

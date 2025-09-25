@@ -83,7 +83,7 @@
                         </div>
                            <ul class="list-style-three">
                                <li><a href="{{URl::to('/event')  }}">Tất cả event</a></li>
-                            <li><a href="{{URl::to('/faq')  }}">Tất cả Faq</a></li>
+                            <li><a href="{{URl::to('/hoidap')  }}">Tất cả Faq</a></li>
                         </ul>
                     </div>
                 </div>
