@@ -78,16 +78,17 @@
                 <!-- Logo + Slogan + Social -->
                 <div class="col-xl-5 col-lg-6" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
                     <div class="footer-widget footer-text">
-                        <div class="footer-logo mb-25">
-                            <a href="{{ url('/') }}">
-                                @if(!empty($footer_info2) && $footer_info2->logo_path)
-                                    <img src="{{ asset($footer_info2->logo_path) }}" alt="Logo">
-                                @else
-                                    <img src="{{ asset('uploads/default-logo.png') }}" alt="Logo">
-                                @endif
-                            </a>
-                        </div>
-                        <p>{{ optional($footer_info2)->slogan_text ?? 'Slogan mặc định' }}</p>
+                       <div class="footer-logo mb-25 text-center">
+                  <a href="{{ url('/') }}">
+                      @if(!empty($footer_info2) && $footer_info2->logo_path)
+                          <img src="{{ asset($footer_info2->logo_path) }}" alt="Logo">
+                      @else
+                          <img src="{{ asset('uploads/default-logo.png') }}" alt="Logo">
+                      @endif
+                  </a>
+              </div>
+
+                        <p style="text-align: center;" >{{ optional($footer_info2)->slogan_text ?? 'Slogan mặc định' }}</p>
                         <div class="social-style-one mt-15">
                             <a href="https://www.facebook.com/devpro.edu.vn?locale=vi_VN"><i class="fab fa-facebook-f"></i></a>
                             <a href="https://www.youtube.com/@devprovn"><i class="fab fa-youtube"></i></a>

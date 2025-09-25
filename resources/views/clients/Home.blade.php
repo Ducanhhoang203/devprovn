@@ -102,17 +102,17 @@
          
          
         <!-- About Us Area start -->
-        <section class="about-us-area py-100 rpb-90 rel z-1">
-            <div class="container">
-                <div class="row align-items-center">
+        <section class="about-us-area d-flex align-items-center justify-content-center min-vh-100">
+    <div class="container">
+        <div class="row align-items-center justify-content-center text-center">
                     <div class="col-xl-5 col-lg-6">
                         <div class="about-us-content rmb-55" data-aos="fade-left" data-aos-duration="1500" data-aos-offset="50">
                             <div class="section-title mb-25">
                                @if($about1 && $about1->title)
-    <h2>{{ $about1->title }}</h2>
-@else
-    <h2>Chưa có tiêu đề</h2>
-@endif
+                                                    <h2>{{ $about1->title }}</h2>
+                                                @else
+                                                    <h2>Chưa có tiêu đề</h2>
+                                                @endif
 
                             </div>
                            <p>{{ $about1?->description ?? 'Chưa có nội dung' }}</p>
