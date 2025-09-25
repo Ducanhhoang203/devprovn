@@ -59,6 +59,7 @@
   z-index: 1; /* thấp hơn badge */
 }
 
+
  </style>
         <!-- Destinations Area start -->
         <section class="destinations-area bgc-black pt-100 pb-70 rel z-1">
@@ -88,7 +89,7 @@
                  <span class="price">
     {{ number_format($pro->product_price, 0, ',', '.') }} VNĐ
 </span>
-                                <a href="{{ URL::to('/lienhedevpro/#dangkykhoahoc') }}" class="read-more" style="margin-top: 3.3%">Đăng Kí ngay<i class="fal fa-angle-right"></i></a>
+                                <a href="{{ URL::to('/lienhedevpro/#dangkykhoahoc') }}" class="read-more" style="margin-top: 9px">Đăng Kí ngay<i class="fal fa-angle-right"></i></a>
                             </div>
                         </div>
                     </div> 
