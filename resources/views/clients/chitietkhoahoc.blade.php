@@ -148,10 +148,10 @@
 /* Nút accordion cơ bản */
 
 .accordion-button.sua {
-    color: blue; /* chữ màu xanh */
+    color: rgb(242, 154, 72); /* chữ màu xanh */
 }
 .accordion-button.sua:hover {
-    color: darkblue; /* xanh đậm khi hover */
+    color: rgb(238, 161, 61); /* xanh đậm khi hover */
 }
 
 
