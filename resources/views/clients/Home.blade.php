@@ -107,7 +107,7 @@
         <div class="row align-items-center justify-content-center text-center">
                     <div class="col-xl-5 col-lg-6">
                         <div class="about-us-content rmb-55" data-aos="fade-left" data-aos-duration="1500" data-aos-offset="50">
-                            <div class="section-title mb-25">
+                            <div class="section-title mb-25" style="margin-top: 5%;">
                                @if($about1 && $about1->title)
                                                     <h2>{{ $about1->title }}</h2>
                                                 @else
