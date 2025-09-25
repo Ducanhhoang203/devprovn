@@ -145,6 +145,59 @@
     .course-overview .inner-box h2 { font-size: 20px; }
     .course-overview .inner-box h3 { font-size: 18px; }
 }
+/* Nút accordion cơ bản */
+.accordion-button.sua {
+    background: linear-gradient(135deg, #1e90ff, #007bff); /* gradient xanh */
+    color: #fff;
+    border-radius: 10px; /* bo góc mềm */
+    margin-bottom: 8px; /* tách các item */
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+
+/* Hover */
+.accordion-button.sua:hover {
+    background: linear-gradient(135deg, #3399ff, #0069d9); 
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Khi mở */
+.accordion-button.sua:not(.collapsed) {
+    background: linear-gradient(135deg, #0056b3, #004494);
+    color: #fff;
+}
+
+/* Hover khi mở */
+.accordion-button.sua:not(.collapsed):hover {
+    background: linear-gradient(135deg, #004494, #003366);
+}
+
+/* Icon thư mục */
+.accordion-button.sua i {
+    color: #fff;
+    transition: color 0.3s ease;
+}
+
+/* Icon đổi màu vàng khi hover hoặc mở */
+.accordion-button.sua:hover i,
+.accordion-button.sua:not(.collapsed) i {
+    color: #ffcc00; /* vàng */
+}
+/* Nút cộng/trừ (caret) khi đóng */
+.accordion-button.sua::after {
+    filter: none;            /* bỏ filter mặc định */
+    background-image: var(--bs-accordion-btn-icon); /* icon gốc bootstrap */
+    color: #000;             /* ép màu đen */
+}
+
+/* Khi mở */
+.accordion-button.sua:not(.collapsed)::after {
+    background-image: var(--bs-accordion-btn-active-icon);
+    color: #000;  /* vẫn giữ màu đen */
+}
+
+
 
 </style>
 
@@ -197,7 +250,7 @@
                             @foreach ($curriculums as $key => $curri)
                             <div class="accordion-item" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
                                 <h2 class="accordion-header" id="heading{{ $key }}">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse{{ $key }}" aria-expanded="false" aria-controls="collapse{{ $key }}">
+                                    <button class="accordion-button collapsed sua" type="button" data-bs-toggle="collapse" data-bs-target="#collapse{{ $key }}" aria-expanded="false" aria-controls="collapse{{ $key }}">
                                         <i class="fa fa-folder-open me-2"></i> {{ $curri->curriculums_title }}
                                     </button>
                                 </h2>
