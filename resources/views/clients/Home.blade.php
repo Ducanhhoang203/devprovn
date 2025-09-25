@@ -88,7 +88,7 @@
                  <span class="price">
     {{ number_format($pro->product_price, 0, ',', '.') }} VNĐ
 </span>
-                                <a href="{{ URL::to('/lienhedevpro/#dangkykhoahoc') }}" class="read-more" style="margin-top: 3.5%">Đăng Kí ngay<i class="fal fa-angle-right"></i></a>
+                                <a href="{{ URL::to('/lienhedevpro/#dangkykhoahoc') }}" class="read-more" style="margin-top: 3.3%">Đăng Kí ngay<i class="fal fa-angle-right"></i></a>
                             </div>
                         </div>
                     </div> 
