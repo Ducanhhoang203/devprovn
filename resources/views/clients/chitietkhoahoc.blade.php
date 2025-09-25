@@ -210,7 +210,8 @@
                                         <div class="card-body">
                                             <ul class="list-unstyled lesson-list">
                                                 <li class="d-flex justify-content-between align-items-center py-2 border-bottom">
-                                                    <span><i class="fa fa-file-text-o text-muted mr-2"></i>{{ $curri->curriculums_content }}</span>
+                                                    <span><i class="fa fa-file-text-o text-muted mr-2"></i>{!! $curri->content_html !!}
+</span>
                                                     <span class="badge badge-secondary">35 mins</span>
                                                 </li>
                                             </ul>

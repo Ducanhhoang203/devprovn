@@ -213,7 +213,13 @@ class ProductController extends Controller
         $product->product_content_html = $converter->convert($product->product_content);
 
         // Lấy dữ liệu liên quan
-        $curriculums = DB::table('tbl_curriculums')->where('product_id', $product->product_id)->get();
+       $curriculums = DB::table('tbl_curriculums')
+    ->where('product_id', $product->product_id)
+    ->get()
+    ->map(function ($curri) use ($converter) {
+        $curri->content_html = $converter->convert($curri->curriculums_content);
+        return $curri;
+    });
         $instructors = DB::table('tbl_instructors')->where('product_id', $product->product_id)->get();
         $faqs = DB::table('tbl_faqschitiet')->where('product_id', $product->product_id)->get();
         $reviews = DB::table('tbl_review')->where('product_id', $product->product_id)->where('reviews_start', 1)->get();
