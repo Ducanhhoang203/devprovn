@@ -12,13 +12,7 @@
  
 
 }
-.price {
-    font-size: 22px;         /* chữ to hơn */
-    font-weight: bold;       /* in đậm */
-    color: #e63946;          /* màu đỏ nổi bật */
-    display: inline-block;
-    margin-top: 8px;
-}
+
 
 .price::before {
     content: "💰 ";          /* icon tiền tệ phía trước (tùy chọn) */
@@ -64,6 +58,36 @@
     font-family: 'Courier New', Courier, monospace;
     font-weight: bold;
 }
+.price-register {
+    display: flex;
+    align-items: center;   /* căn giữa theo chiều dọc */
+    justify-content: space-between; /* giãn đều 2 bên */
+    margin-top: 10px;
+}
+
+.price {
+    color: #e63946; /* đỏ đẹp */
+    font-weight: bold;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.theme-btn {
+    background: #2a9d8f;
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.theme-btn:hover {
+    background: #21867a;
+}
+
  </style>
         <!-- Destinations Area start -->
         <section class="destinations-area bgc-black pt-100 pb-70 rel z-1">
@@ -137,8 +161,8 @@
                                 </div>
                             </div>
                             <a href="{{ URL::to('/lienhedevpro/#dangkykhoahoc') }}" class="theme-btn mt-10 style-two">
-                                <span data-hover="Đăng Ký Ngay">Đăng ký khóa học </span>
-                                <i class="fal fa-arrow-right"></i>
+                                <span data-hover="Đăng Ký Ngay">Đăng ký khóa học   <i class="fal fa-arrow-right"></i> </span>
+                              
                             </a>
                         </div>
                     </div>
@@ -205,45 +229,49 @@
      
      
         <!-- Blog Area start -->
-        <section class="blog-area py-70 rel z-1">
-            <div class="container">
-                <div class="row justify-content-center">
-                    <div class="col-lg-12">
-                        <div class="section-title text-center counter-text-wrap mb-70" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
-                            <h2 class="cs1">Khóa Học Mới Nhất</h2>
-                            
-                        </div>
-                    </div>
-                </div>
-                <div class="row justify-content-center">
-                 @foreach ($new as $key =>$new_pro)
-                      <div class="col-xl-4 col-md-6">
-                        <div class="blog-item" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
-                            <div class="content">
-                                <a href="{{ URL::to('/courses/'.$new_pro->slug) }}" class="category">{{ $new_pro->product_name }}</a>
-                                <ul class="blog-meta">
-                                   
-                                    <li>
-    <i class="far fa-money-bill"></i>
-    {{ number_format($new_pro->product_price, 0, ',', '.') }} VNĐ
-</li>
-                                </ul>
-                            </div>
-                            <div class="image">
-                                <img src="{{URL::to('uploads/product/'.$new_pro->product_image)}}" alt="course">
-                            </div>
-                            <a href="{{ URL::to('/lienhedevpro/#dangkykhoahoc') }}" class="theme-btn">
-                                <span data-hover="Đăng ký ngay">Đăng ký ngay </span>
-                                <i class="fal fa-arrow-right"></i>
-                            </a>
-                        </div>
-                    </div>  
-                 @endforeach
-                
-                  
+       <section class="blog-area py-70 rel z-1">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-12">
+                <div class="section-title text-center counter-text-wrap mb-70" 
+                     data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
+                    <h2 class="cs1">Khóa Học Mới Nhất</h2>
                 </div>
             </div>
-        </section>
+        </div>
+        <div class="row justify-content-center">
+            @foreach ($new as $key => $new_pro)
+                <div class="col-xl-4 col-md-6">
+                    <div class="blog-item" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
+                        <div class="content">
+                            <a href="{{ URL::to('/courses/'.$new_pro->slug) }}" class="category">
+                                {{ $new_pro->product_name }}
+                            </a>
+
+                            <!-- Giá + Nút đăng ký trên cùng một hàng -->
+                            <div class="price-register">
+                                <span class="price">
+                                    <i class="far fa-money-bill"></i>
+                                    {{ number_format($new_pro->product_price, 0, ',', '.') }} VNĐ
+                                </span>
+                                <a href="{{ URL::to('/lienhedevpro/#dangkykhoahoc') }}" class="theme-btn">
+                                    <span data-hover="Đăng ký ngay">Đăng ký ngay</span>
+                                    <i class="fal fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="image">
+                            <img src="{{ URL::to('uploads/product/'.$new_pro->product_image) }}" 
+                                 alt="{{ $new_pro->product_name }}">
+                        </div>
+                    </div>
+                </div>  
+            @endforeach
+        </div>
+    </div>
+</section>
+
         <!-- Blog Area end -->
   
 
