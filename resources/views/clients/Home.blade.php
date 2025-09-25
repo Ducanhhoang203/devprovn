@@ -57,6 +57,12 @@
   height: auto;
   position: relative;
   z-index: 1; /* thấp hơn badge */
+
+}
+.buff{
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
 }
  </style>
         <!-- Destinations Area start -->
@@ -107,9 +113,9 @@
                         <div class="about-us-content rmb-55" data-aos="fade-left" data-aos-duration="1500" data-aos-offset="50">
                             <div class="section-title mb-25">
                                @if($about1 && $about1->title)
-    <h2>{{ $about1->title }}</h2>
+    <h3 class="buff">{{ $about1->title }}</h3>
 @else
-    <h2>Chưa có tiêu đề</h2>
+    <h3>Chưa có tiêu đề</h3>
 @endif
 
                             </div>
@@ -139,19 +145,19 @@
                     <div class="col-xl-7 col-lg-6" data-aos="fade-right" data-aos-duration="1500" data-aos-offset="50">
                         <div class="about-us-image">
                             @foreach ($about as $abouts)
-    @php
-        $shapes = json_decode($abouts->shapes, true);
-    @endphp
+                        @php
+                            $shapes = json_decode($abouts->shapes, true);
+                        @endphp
 
-    @if(is_array($shapes))
-        @foreach($shapes as $shape)
-            <div class="shape">
-                <img src="{{ asset(  $shape) }}" alt="Shape">
-            </div>
-        @endforeach
-    @endif
-@endforeach
-                          
+                        @if(is_array($shapes))
+                            @foreach($shapes as $shape)
+                                <div class="shape">
+                                    <img src="{{ asset(  $shape) }}" alt="Shape">
+                                </div>
+                            @endforeach
+                        @endif
+                    @endforeach
+                                                     
                            <img src="{{ URL::to('uploads/about/'.$about1?->image_main ?? '') }}" alt="About">
 
                         </div>
