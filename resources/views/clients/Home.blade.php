@@ -46,7 +46,7 @@
   left: 10px;
   z-index: 2;            /* cao hơn ảnh */
   padding: 5px 10px;
-  background: #ff5722;   /* hoặc màu bạn muốn */
+  background: #f99d25;   /* hoặc màu bạn muốn */
   color: #fff;
   border-radius: 4px;
   font-size: 14px;
