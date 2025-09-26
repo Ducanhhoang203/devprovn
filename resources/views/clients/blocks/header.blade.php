@@ -167,7 +167,7 @@
         <div class="mobile-logo">
             <a href="{{ URL::to('/') }}">
                 @if($footer_info2 && $footer_info2->logo_path)
-                    <img src="{{ URL::to($footer_info2->logo_path) }}" alt="Logo" title="Logo">
+                    <img src="{{ asset('assets/images/logos/edu5.png') }}" alt="Logo" title="Logo">
                 @else
                     <img src="{{ URL::to('uploads/footer/default-logo.png') }}" alt="Logo" title="Logo">
                 @endif
