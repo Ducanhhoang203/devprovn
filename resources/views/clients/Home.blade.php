@@ -15,7 +15,7 @@
 .price {
     font-size: 22px;         /* chữ to hơn */
     font-weight: bold;       /* in đậm */
-    color: #e63946;          /* màu đỏ nổi bật */
+    color: #e67e39;          /* màu đỏ nổi bật */
     display: inline-block;
     margin-top: 8px;
 }
