@@ -263,6 +263,23 @@ $(document).ready(function() {
       });
     });
   </script>
+ <script>
+  document.addEventListener("DOMContentLoaded", function() {
+  document.querySelectorAll(".main-menu .navigation > li.dropdown > a").forEach(item => {
+    item.addEventListener("click", function(e) {
+      if (window.innerWidth <= 991) {
+        e.preventDefault(); // chặn nhảy link
+        let submenu = this.nextElementSibling;
+        if (submenu && submenu.tagName === "UL") {
+          submenu.style.display = submenu.style.display === "block" ? "none" : "block";
+        }
+      }
+    });
+  });
+});
+
+ </script>
+
 
   <!-- JS Files -->
   <script src="{{ asset('assets/js/jquery-3.6.0.min.js') }}"></script>

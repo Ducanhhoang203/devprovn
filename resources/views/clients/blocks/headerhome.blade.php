@@ -102,68 +102,49 @@
   border-radius: 0 !important;
 }
 @media (max-width: 991px) {
-  .main-menu .navbar-collapse {
-    background: #fff;
-    border-radius: 12px;
-    padding: 15px;
-    margin: 10px;
-    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
-    animation: slideDown 0.4s ease forwards;
-  }
-
   .main-menu .navigation > li {
-    border-bottom: 1px solid #eee;
-  }
-
-  .main-menu .navigation > li:last-child {
-    border-bottom: none;
+    border-bottom: none !important; /* bỏ gạch ngang */
+    margin: 6px 0; /* tạo khoảng cách đều */
   }
 
   .main-menu .navigation > li > a {
+    background: #fff;
+    border: 1px solid #eee;       /* bo viền nhẹ thay cho gạch */
+    border-radius: 8px;
+    padding: 12px 15px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 12px;
-    color: #333;
-    font-weight: 500;
-    border-radius: 8px;
     transition: all 0.3s ease;
   }
 
   .main-menu .navigation > li > a:hover {
     background: #f5f5f5;
-    color: #3ce672;
+    border-color: #ddd;
+    color: #56f776;
   }
 
-  /* Submenu */
+  /* Submenu đẹp */
   .main-menu .navigation li ul {
-    display: none;
-    background: #fafafa;
+    border: 1px solid #eee;
     border-radius: 8px;
-    margin: 8px 0 12px;
-    padding: 8px 0;
-    box-shadow: inset 0 0 6px rgba(0,0,0,0.05);
+    margin: 8px 0 0 0;
+    padding: 6px 0;
+    background: #fafafa;
   }
 
   .main-menu .navigation li ul li a {
     padding: 10px 15px;
     font-size: 14px;
     color: #555;
-    display: block;
-    transition: all 0.3s ease;
   }
 
   .main-menu .navigation li ul li a:hover {
     background: #e9ecef;
-    color: #43db67;
+    color: #71f553;
   }
 }
 
-/* Hiệu ứng trượt */
-@keyframes slideDown {
-  from {opacity: 0; transform: translateY(-10px);}
-  to {opacity: 1; transform: translateY(0);}
-}
 
     </style>
 </head>

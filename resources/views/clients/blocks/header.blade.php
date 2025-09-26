@@ -174,36 +174,36 @@
             </a>
         </div>
 
-        <!-- Toggle Button -->
-        <button type="button" class="navbar-toggle" data-bs-toggle="collapse" data-bs-target=".navbar-collapse">
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-        </button>
-    </div>
+                        <!-- Toggle Button -->
+                        <button type="button" class="navbar-toggle" data-bs-toggle="collapse" data-bs-target=".navbar-collapse">
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                        </button>
+                    </div>
 
-    <div class="navbar-collapse collapse clearfix">
-        <ul class="navigation clearfix">
-            @foreach($menus as $menu)
-                @php
-                    $submenus = $children->where('parent_id', $menu->id);
-                @endphp
+                    <div class="navbar-collapse collapse clearfix">
+                        <ul class="navigation clearfix">
+                            @foreach($menus as $menu)
+                                @php
+                                    $submenus = $children->where('parent_id', $menu->id);
+                                @endphp
 
-                <li class="{{ $submenus->count() ? 'dropdown' : '' }}">
-                    <a href="{{ $menu->url ?? '#' }}">{{ $menu->title }}</a>
+                                <li class="{{ $submenus->count() ? 'dropdown' : '' }}">
+                                    <a href="{{ $menu->url ?? '#' }}">{{ $menu->title }}</a>
 
-                    @if($submenus->count())
-                        <ul>
-                            @foreach($submenus as $submenu)
-                                <li><a href="{{ $submenu->url ?? '#' }}">{{ $submenu->title }}</a></li>
+                                    @if($submenus->count())
+                                        <ul>
+                                            @foreach($submenus as $submenu)
+                                                <li><a href="{{ $submenu->url ?? '#' }}">{{ $submenu->title }}</a></li>
+                                            @endforeach
+                                        </ul>
+                                    @endif
+                                </li>
                             @endforeach
                         </ul>
-                    @endif
-                </li>
-            @endforeach
-        </ul>
-    </div>
-</nav>
+                    </div>
+                </nav>
 
                             <!-- Main Menu End-->
                         </div>
