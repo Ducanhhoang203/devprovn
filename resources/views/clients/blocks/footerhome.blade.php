@@ -41,10 +41,6 @@
     margin: 0 8px; /* khoảng cách giữa các icon */
     font-size: 20px; /* chỉnh kích thước icon nếu muốn */
 }
-
-/* Responsive */
-
-
 /* Section title chung */
 .section-title.counter-text-wrap {
     font-size: 28px;       /* kích thước chữ desktop */
