@@ -27,7 +27,8 @@
                                 <ul class="categoryname">
                                     <li>
                                         
-                                       <a href="{{ URL::to('/danh-muc-san-pham/{catgory_id}') }}">{{ $cate->catgory_name }}</a>
+                                      <a href="{{ URL::to('/danh-muc-san-pham/'.$cate->catgory_id) }}">{{ $cate->catgory_name }}</a>
+
                                     </li>
                                     
                                 </ul>
@@ -127,7 +128,7 @@
                         @foreach ($class as $key => $cla)
                             <div class="destination-item style-three bgc-lighter" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
                             <div class="image">
-                                   <span class="badge bgc-pink">{{ $pro->catgory_name }}</span>
+                                   <span class="badge bgc-pink">{{ $cla->catgory_name }}</span>
                              
                                 <img src="{{ asset('uploads/classes/' . $cla->class_image) }}" alt="course List">
                             </div>
