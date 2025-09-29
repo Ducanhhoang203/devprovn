@@ -179,7 +179,7 @@
                     <div class="container">
                         <div class="row justify-content-center">
                           @foreach ($event as $key =>$eva)
-                                <div class="col-xl-3 col-md-6">
+                                <div class="col-xl-4 col-md-6">
                                 <div class="destination-item style-two" data-aos="flip-up" data-aos-duration="1500" data-aos-offset="50">
                                     <div class="image">
                                         <a href="#" class="heart"><i class="fas fa-heart"></i></a>
