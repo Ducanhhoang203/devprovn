@@ -59,12 +59,12 @@ body {
 }
 
 .about-tabs .nav-link.active {
-  background: #ff6600;
+  background: #d00000;
   color: #fff;
 }
 
 .about-tabs .nav-link:hover {
-  background: #ff8533;
+  background: #d00000;
   transform: translateX(8px);
   box-shadow: 0 6px 18px rgba(0,0,0,0.2);
   text-decoration: none;

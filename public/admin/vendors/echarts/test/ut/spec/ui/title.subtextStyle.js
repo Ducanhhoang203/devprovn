@@ -22,7 +22,7 @@ describe('title.subtextStyle', function() {
                 title: {
                     subtext: 'an orange subtitle',
                     subtextStyle: {
-                        color: '#ff6600'
+                        color: '#d00000'
                     }
                 }
             }
@@ -33,7 +33,7 @@ describe('title.subtextStyle', function() {
                 title: {
                     subtext: 'an orange subtitle',
                     subtextStyle: {
-                        color: '#f60'
+                        color: '#d00000'
                     }
                 }
             }
@@ -44,7 +44,7 @@ describe('title.subtextStyle', function() {
                 title: {
                     subtext: 'an orange subtitle',
                     subtextStyle: {
-                        color: 'rgb(255, 127, 0)'
+                        color: 'rgba(255, 68, 0, 1)'
                     }
                 }
             }

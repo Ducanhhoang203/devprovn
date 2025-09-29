@@ -22,7 +22,7 @@ describe('title.textStyle', function() {
                 title: {
                     text: 'an orange title',
                     textStyle: {
-                        color: '#ff6600'
+                        color: '#d00000'
                     }
                 }
             }
@@ -33,7 +33,7 @@ describe('title.textStyle', function() {
                 title: {
                     text: 'an orange title',
                     textStyle: {
-                        color: '#f60'
+                        color: '#d00000'
                     }
                 }
             }

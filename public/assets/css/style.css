@@ -8142,7 +8142,7 @@ blockquote {
 .tab-btns .tab-btn.active {
     background-color: #d00000;
     color: #fff;
-    border-color: #ff6600;
+    border-color: #d00000;
     box-shadow: 0 4px 12px rgba(255, 102, 0, 0.2);
 }
 
