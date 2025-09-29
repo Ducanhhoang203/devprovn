@@ -71,6 +71,16 @@
         text-align: center;
     }
 }
+#newsletter-form .theme-btn {
+    background-color: #d00000 !important;   /* đỏ */
+    border-color: #d00000 !important;
+    color: #fff !important;
+}
+
+#newsletter-form .theme-btn:hover {
+    background-color: #d00000 !important;   /* đỏ đậm hơn khi hover */
+    border-color: #d00000 !important;
+}
 
 
 </style>

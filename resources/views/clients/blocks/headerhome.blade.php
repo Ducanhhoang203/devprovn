@@ -144,6 +144,18 @@
     color: #f19c47;
   }
 }
+.fixcolor .theme-btn {
+    background-color: #d80000 !important;  /* đỏ */
+    border-color: #d80000 !important;
+    color: #fff !important;
+}
+
+.fixcolor .theme-btn:hover {
+    background-color: #d80000 !important;  /* đỏ đậm hơn khi hover */
+    border-color: #d80000 !important;
+}
+
+
 
 
     </style>
@@ -209,7 +221,7 @@
                             </nav>
                         </div>
 
-                        <div class="menu-btns py-10">
+                        <div class="menu-btns py-10 fixcolor">
                             <a href="{{ URL::to('/lienhedevpro/#dangkykhoahoc') }}" class="theme-btn style-two bgc-secondary">
                                 <span data-hover="Đăng ký ngay">Đăng ký ngay</span>
                                 <i class="fal fa-arrow-right"></i>
