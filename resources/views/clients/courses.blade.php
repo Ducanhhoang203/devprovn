@@ -1,6 +1,7 @@
 @include('clients.blocks.header')
        
 <style>
+   
    .row {
     display: flex;
     flex-wrap: wrap;

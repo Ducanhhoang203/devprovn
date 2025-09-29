@@ -1,6 +1,7 @@
 @include('clients.blocks.header')
 
 <style>
+   
 .product_content {
     display: -webkit-box;
     -webkit-line-clamp: 3;         /* Giới hạn 3 dòng */

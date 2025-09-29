@@ -61,6 +61,11 @@
     <link rel="stylesheet" href="{{ asset('assets/css/style.css') }}">
 
     <style>
+        /* Custom styles for the hero section */
+       body{
+             --primary-color: #d00000; 
+    --secondary-color: #d00000;
+    }
         .hero-area {
             height: 650px;
             position: relative;

@@ -1,6 +1,8 @@
 @include('clients.blocks.header')
 
 <style>
+   
+             
     .alight {
         margin-left: 30%;
     }

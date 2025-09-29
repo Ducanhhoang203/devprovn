@@ -61,6 +61,10 @@
     <link rel="stylesheet" href="{{ asset('assets/css/style.css') }}">
 
     <style>
+         body{
+             --primary-color: #d00000; 
+    --secondary-color: #d00000;
+    }
         .page-banner-area {
             min-height: 450px;
         }

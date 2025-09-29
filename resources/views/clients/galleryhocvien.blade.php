@@ -1,5 +1,7 @@
 @include('clients.blocks.header')
-
+<style>
+   
+</style>
 <!-- Gallery Area start -->
 <section class="gallery-two-area py-100 rel z-1">
     <div class="container">

@@ -1,5 +1,6 @@
 @include('clients.blocks.header')
    <style>
+ 
  .product_desc {
     display: -webkit-box;          /* Tạo box flex theo chiều dọc */
     -webkit-line-clamp: 2;         /* Giới hạn 2 dòng */

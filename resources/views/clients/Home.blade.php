@@ -1,6 +1,7 @@
 @include('clients.blocks.headerhome')
         <!--Form Back Drop-->
  <style>
+
     .destination-item .content span {
     display: -webkit-box;         /* hiển thị dạng box */
     -webkit-line-clamp: 2;        /* giới hạn 2 dòng */

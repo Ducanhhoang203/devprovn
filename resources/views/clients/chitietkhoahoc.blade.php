@@ -1,6 +1,7 @@
 @include('clients.blocks.header')
 
 <style>
+  
     .margin-top {
         margin-top: 20px;
     }

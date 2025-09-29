@@ -1,6 +1,7 @@
 @include('clients.blocks.header')
 <style>
 	/* ================== RESET ================== */
+  
 body {
     font-family: 'Segoe UI', Arial, sans-serif;
     color: #333;

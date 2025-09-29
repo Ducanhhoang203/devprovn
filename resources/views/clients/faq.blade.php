@@ -1,4 +1,7 @@
 @include('clients.blocks.header');
+<STYle>
+   
+</STYle>
         <section class="faq-page-area pt-70 pb-85 rel z-1">
             <div class="container">
                 <div class="row justify-content-center">

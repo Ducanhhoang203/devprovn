@@ -25,6 +25,7 @@
 
 
 
+
     </style>  
         
         <!-- Gallery Area start -->

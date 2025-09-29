@@ -1,5 +1,6 @@
 @include('clients.blocks.header');
 <style>
+   
     /* Gallery item */
 .gallery-two-item {
     background-color: #fff;
