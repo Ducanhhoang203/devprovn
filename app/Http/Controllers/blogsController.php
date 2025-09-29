@@ -14,7 +14,7 @@ class BlogsController extends Controller
      */
     public function index()
     {
-        $title = "Trang Blogs";
+        $title = "Courses Of DevPro";
 
         // Lấy danh mục sản phẩm đang hoạt động
         $category = DB::table('tbl_category_product')
@@ -27,7 +27,7 @@ class BlogsController extends Controller
             ->select('tbl_product.*', 'tbl_category_product.catgory_name')
             ->leftJoin('tbl_category_product', 'tbl_product.category_id', '=', 'tbl_category_product.catgory_id')
             ->orderBy('product_id', 'desc')
-            ->paginate(3);
+            ->paginate(6);
 
         return view('clients.blogs', compact('title', 'products', 'category'));
     }
