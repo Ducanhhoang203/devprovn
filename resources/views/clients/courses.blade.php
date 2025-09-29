@@ -62,10 +62,11 @@
                                 <div class="destination-footer">
                                    <span class="price">
     <span>{{ number_format($pro->product_price, 0, ',', '.') }}</span><span class="currency">/VNĐ</span>
-</span>    <a href="{{ URL::to('/lienhedevpro/#dangkykhoahoc') }}"> class="theme-btn style-two style-three">
-                                        <span data-hover="đăng ký ngay ">đăng ký ngay </span>
-                                        <i class="fal fa-arrow-right"></i>
-                                    </a>
+</span>  <a href="{{ url('/lienhedevpro/#dangkykhoahoc') }}" class="theme-btn style-two style-three">
+    <span data-hover="Đăng ký ngay">Đăng ký ngay</span>
+    <i class="fal fa-arrow-right"></i>
+</a>
+
                                 </div>
                             </div>
                         </div>
