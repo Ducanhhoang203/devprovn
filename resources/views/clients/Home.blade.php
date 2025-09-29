@@ -58,6 +58,30 @@
   position: relative;
   z-index: 1; /* thấp hơn badge */
 }
+.fixed-img {
+    width: 100%;
+    height: 250px;     /* chiều cao cố định */
+    overflow: hidden;
+    border-radius: 10px;
+    position: relative;
+}
+
+.fixed-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* vừa khung, không méo */
+    display: block;
+}
+.title-limit {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;     /* giới hạn 2 dòng */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 1.4em;        /* chiều cao mỗi dòng */
+    max-height: 2.8em;         /* = 2 dòng * line-height */
+}
+
 
 
  </style>
@@ -181,12 +205,12 @@
                           @foreach ($all_baiviet as $key =>$bv)
                                 <div class="col-xl-4 col-md-6">
                                 <div class="destination-item style-two" data-aos="flip-up" data-aos-duration="1500" data-aos-offset="50">
-                                    <div class="image">
+                                    <div class="image fixed-img">
                                         <a href="#" class="heart"><i class="fas fa-heart"></i></a>
                                         <img src="{{ asset('uploads/posts/' . $bv->Baiviet_image_main) }}" alt="Destination">
                                     </div>
                                     <div class="content">
-                                    <h6><a href="{{ URL::to('/baiviet/'.$bv->Baiviet_slug ) }}">{{ $bv->Baiviet_title }}</a></h6>
+                                    <h6 class="title-limit"><a href="{{ URL::to('/baiviet/'.$bv->Baiviet_slug ) }}">{{ $bv->Baiviet_title }}</a></h6>
                                    
                                     <a href="{{ URL::to('/baiviet/'.$bv->Baiviet_slug ) }}" class="more"><i class="fas fa-chevron-right"></i></a>
                                 </div>
