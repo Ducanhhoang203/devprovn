@@ -1,5 +1,31 @@
 @include('clients.blocks.header');
-    
+  <style>
+    .gallery-two-item .image {
+    width: 100%;
+    height: 250px;          /* chiều cao cố định */
+    overflow: hidden;
+    border-radius: 10px;    /* bo góc nếu muốn */
+}
+
+.gallery-two-item .image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;      /* cắt ảnh vừa khung, không méo */
+    display: block;
+}
+.title-2line {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;        /* Giới hạn 2 dòng */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;      /* Hiện dấu 3 chấm */
+  line-height: 1.5em;
+  max-height: 3em;              /* = line-height x số dòng */
+}
+
+
+
+    </style>  
         
         <!-- Gallery Area start -->
         <section class="gallery-two-area py-100 rel z-1">
@@ -15,10 +41,14 @@
                               <img src="{{ asset('uploads/posts/' . $baiviet->Baiviet_image_main) }}" alt="Gallery">
                                 <a href="{{ URL::to('/baiviet/'.$baiviet->Baiviet_slug ) }}" class="link"><i class="fal fa-arrow-right"></i></a>
                             </div>
-                             <div class="content">
-                               
-                                <h5><a href="{{ URL::to('/baiviet/'.$baiviet->Baiviet_slug ) }}">{{ $baiviet->Baiviet_title }}</a></h5>
-                            </div>
+                            <div class="content">
+    <h5 class="title-2line">
+        <a href="{{ URL::to('/baiviet/'.$baiviet->Baiviet_slug ) }}">
+            {{ $baiviet->Baiviet_title }}
+        </a>
+    </h5>
+</div>
+
                         </div>
                     </div>
                    @endforeach
