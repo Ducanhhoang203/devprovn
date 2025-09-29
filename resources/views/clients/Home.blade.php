@@ -58,9 +58,10 @@
   position: relative;
   z-index: 1; /* thấp hơn badge */
 }
+/* fix chiều cao ảnh */
 .fixed-img {
     width: 100%;
-    height: 250px;     /* chiều cao cố định */
+    height: 250px;       /* cố định chiều cao ảnh */
     overflow: hidden;
     border-radius: 10px;
     position: relative;
@@ -69,9 +70,29 @@
 .fixed-img img {
     width: 100%;
     height: 100%;
-    object-fit: cover; /* vừa khung, không méo */
+    object-fit: cover;   /* giữ tỷ lệ, cắt cho vừa khung */
     display: block;
 }
+
+/* fix tiêu đề 2 dòng */
+.title-limit {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;      /* tối đa 2 dòng */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 1.4em;
+    max-height: 2.8em;          /* 2 dòng * line-height */
+}
+
+/* fix chiều cao tổng item để đều nhau */
+.destination-item.style-two {
+    height: 400px;              /* bạn chỉnh cho hợp */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
 .title-limit {
     display: -webkit-box;
     -webkit-line-clamp: 2;     /* giới hạn 2 dòng */
