@@ -148,12 +148,19 @@
 }
 /* Nút accordion cơ bản */
 
-.accordion-button.sua {
-    color: #d00000; /* chữ màu xanh */
+.intro-info-tabs .nav-link {
+    background-color: #fff;      /* nền trắng mặc định */
+    color: #000;                 /* chữ đen mặc định */
+    border: 1px solid #d00000;   /* viền đỏ */
+    transition: all 0.3s ease;   /* hiệu ứng mượt */
 }
-.accordion-button.sua:hover {
-    color: #d00000; /* xanh đậm khi hover */
+
+.intro-info-tabs .nav-link:hover {
+    background-color: #d00000;   /* nền đỏ khi hover */
+    color: #fff;                 /* chữ trắng khi hover */
 }
+
+
 
 
 </style>
