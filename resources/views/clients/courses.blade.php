@@ -29,6 +29,10 @@
     text-align: center;
     font-weight: bold;
 }
+.badge.bgc-primary {
+    background-color: #D00000 !important;
+}
+
 
 </style>
         <!--Form Back Drop-->

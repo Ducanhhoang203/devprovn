@@ -154,6 +154,9 @@
     background-color: #d80000 !important;  /* đỏ đậm hơn khi hover */
     border-color: #d80000 !important;
 }
+.fixcolor .theme-btn:focus {
+    box-shadow: 0 0 0 0.2rem rgba(216,  0, 0, 0.5) !important; /* bóng đỏ khi focus */
+}                   
 
 
 

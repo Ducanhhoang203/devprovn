@@ -95,7 +95,7 @@
 
   .main-menu .navigation > li > a:hover {
     background: #f5f5f5;
-    color: #3ce672;
+    color: #d00000;
   }
 
   /* Submenu */
@@ -118,7 +118,7 @@
 
   .main-menu .navigation li ul li a:hover {
     background: #e9ecef;
-    color: #43db67;
+    color: #d00000;
   }
 }
 
@@ -127,6 +127,8 @@
   from {opacity: 0; transform: translateY(-10px);}
   to {opacity: 1; transform: translateY(0);}
 }
+
+
         
     </style>
 </head>

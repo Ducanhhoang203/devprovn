@@ -83,7 +83,7 @@ body {
 .sec-title .sub-title {
     font-size: 15px;
     font-weight: 600;
-    color: #ff6600;
+    color: #d00000;
     text-transform: uppercase;
     letter-spacing: 1px;
     margin-bottom: 10px;
@@ -100,7 +100,7 @@ body {
     display: block;
     width: 60px;
     height: 3px;
-    background: #ff6600;
+    background: #d00000;
     margin-top: 8px;
     border-radius: 2px;
     transition: width 0.4s ease-in-out;
@@ -134,7 +134,7 @@ body {
 
 /* ================== CTA ================== */
 .rs-cta {
-    background: linear-gradient(135deg, #ff6600, #ff944d);
+    background: linear-gradient(135deg, #d00000, #d00000);
     color: #fff;
     border-radius: 15px;
     overflow: hidden;
@@ -161,14 +161,14 @@ body {
 }
 .rs-cta .video-wrap a:hover i {
     background: #fff;
-    color: #ff6600;
+    color: #d00000;
 }
 .rs-cta .btn-part .readon2 {
     display: inline-block;
     padding: 12px 28px;
     border-radius: 30px;
     background: #fff;
-    color: #ff6600;
+    color: #d00000;
     font-weight: 600;
     transition: all 0.4s ease;
 }
@@ -202,7 +202,7 @@ body {
 .rs-counter .counter-text .rs-count {
     font-size: 28px; /* nhỏ hơn mặc định */
     font-weight: 700;
-    color: #ff6600; /* màu nổi bật */
+    color: #d00000; /* màu nổi bật */
     margin: 0;
 }
 
@@ -281,13 +281,13 @@ body {
 
 /* Tab active */
 .histort-part .nav-link.active {
-    background: #ff6600;
+    background: #d00000;
     color: #fff;
 }
 
 /* Hover */
 .histort-part .nav-link:hover {
-    background: #ff8533;
+    background: #d00000;
     transform: translateX(5px);
     box-shadow: 0 6px 18px rgba(0,0,0,0.15);
 }
@@ -327,7 +327,7 @@ body {
 }
 .team-item .designation {
     font-size: 14px;
-    color: #ff6600;
+    color: #d00000;
     margin-bottom: 10px;
 }
 .team-item .social-links {
@@ -339,7 +339,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #ff6600;
+    background: #d00000;
     color: #fff;
     width: 32px;
     height: 32px;
@@ -382,7 +382,7 @@ body {
 .donation-part .title {
     font-size: 24px;
     font-weight: 700;
-    color: #ff6600;
+    color: #d00000;
     margin-bottom: 15px;
 }
 
@@ -396,7 +396,7 @@ body {
     display: inline-block;
     padding: 12px 28px;
     border-radius: 30px;
-    background: #ff6600;
+    background: #d00000;
     color: #fff;
     font-weight: 600;
     transition: all 0.3s ease;
@@ -436,7 +436,7 @@ body {
     height: 100%;
      /* giữ tỉ lệ ảnh */
  /* bo góc nhẹ */
-    border: 3px solid #ff6600; /* viền cam nổi bật */
+    border: 3px solid #d00000; /* viền cam nổi bật */
   
 }
 
@@ -462,7 +462,7 @@ body {
 
 .testi-wrap .content-part .info .designation {
     font-size: 14px;
-    color: #ff6600;
+    color: #d00000;
 }
 
 /* Responsive */
@@ -525,11 +525,11 @@ body {
 }
 
 .about-tabs .nav-link.active {
-  background: #ff5722;
+  background: #d00000;
 }
 
 .about-tabs .nav-link:hover {
-  background: #ff784e;
+  background: #d00000;
   transform: scale(1.05);
   box-shadow: 0 6px 18px rgba(0,0,0,0.25);
   text-decoration: none;
@@ -699,7 +699,7 @@ body {
 .video-img-part a i {
   font-size: 24px;
   margin-right: 8px;
-  color: #ff5722;
+  color: #d00000;
 }
 
 .video-img-part a:hover {
@@ -708,7 +708,7 @@ body {
 }
 .readon2.orange {
   display: inline-block;
-  background: linear-gradient(135deg, #ff5722, #ff784e);
+  background: linear-gradient(135deg, #d00000, #d00000);
   color: #fff;
   padding: 14px 32px;
   border-radius: 50px;
@@ -721,7 +721,7 @@ body {
 }
 
 .readon2.orange:hover {
-  background: linear-gradient(135deg, #ff784e, #ff5722);
+  background: linear-gradient(135deg, #d00000, #d00000);
   transform: translateY(-3px) scale(1.05);
   box-shadow: 0 8px 20px rgba(255, 87, 34, 0.5);
 }
