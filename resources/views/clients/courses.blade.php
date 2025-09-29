@@ -43,7 +43,7 @@
                         <div class="destination-item tour-grid style-three bgc-lighter" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="100" data-aos-offset="50">
                             <div class="image">
                                 <span class="badge bgc-primary">{{ $pro->brand_name }}</span>        
-                            <a href="{{ url('/courses/'.$pro->slug) }}">    <img src="{{ asset('uploads/product/' . $pro->product_image)}}" alt="courese list"></a>
+                            <a href="{{ url('/courses/'.$pro->slug) }}">    <img src="{{ asset('uploads/product/' . $pro->product_image)}}" alt="course list"></a>
                             </div>
                             <div class="content">
                                 <div class="destination-header">
@@ -62,7 +62,7 @@
                                 <div class="destination-footer">
                                    <span class="price">
     <span>{{ number_format($pro->product_price, 0, ',', '.') }}</span><span class="currency">/VNĐ</span>
-</span>    <a href="{{ URl::to('/lienhedevpro/#dangkykhoahoc') }}" class="theme-btn style-two style-three">
+</span>    <a href="{{ URL::to('/lienhedevpro/#dangkykhoahoc') }}"> class="theme-btn style-two style-three">
                                         <span data-hover="đăng ký ngay ">đăng ký ngay </span>
                                         <i class="fal fa-arrow-right"></i>
                                     </a>
