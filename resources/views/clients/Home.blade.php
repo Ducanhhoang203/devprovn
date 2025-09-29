@@ -183,7 +183,7 @@
                                 <div class="destination-item style-two" data-aos="flip-up" data-aos-duration="1500" data-aos-offset="50">
                                     <div class="image">
                                         <a href="#" class="heart"><i class="fas fa-heart"></i></a>
-                                        <img src="{{$bv->Baiviet_image_main }}" alt="Destination">
+                                        <img src="{{ asset('uploads/posts/' . $baiviet->Baiviet_image_main) }}" alt="Destination">
                                     </div>
                                     <div class="content">
                                     <h6><a href="{{ URL::to('/baiviet/'.$bv->Baiviet_slug ) }}">{{ $bv->Baiviet_title }}</a></h6>
