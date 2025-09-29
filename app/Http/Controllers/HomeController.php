@@ -48,7 +48,10 @@ class HomeController extends Controller
     $about_sections = DB::table('about_sections')->orderBy('id', 'desc')->get();
 
     $event = DB::table('tbl_event')->orderBy('id','desc')->limit(7)->get();
-
+       $all_baiviet = DB::table('posts')->join('tbl_category_product','tbl_category_product.catgory_id','=','posts.Baiviet_category')
+        ->where('Baiviet_status',1)
+        ->orderBy('id','desc')
+            ->paginate(6);
     return view('clients.Home', compact('title'))
         ->with('category', $cate_product)
         ->with('brand', $brand_product)
@@ -56,7 +59,8 @@ class HomeController extends Controller
         ->with('new',$product_new)
         ->with('about',$about_sections)
         ->with('about1',$about_sections1)
-        ->with('event',$event);
+        ->with('event',$event)
+        ->with('all_baiviet',$all_baiviet);
 
 
            

@@ -178,17 +178,17 @@
                     </div>
                     <div class="container">
                         <div class="row justify-content-center">
-                          @foreach ($event as $key =>$eva)
+                          @foreach ($all_baiviet as $key =>$bv)
                                 <div class="col-xl-4 col-md-6">
                                 <div class="destination-item style-two" data-aos="flip-up" data-aos-duration="1500" data-aos-offset="50">
                                     <div class="image">
                                         <a href="#" class="heart"><i class="fas fa-heart"></i></a>
-                                        <img src="{{$eva->image }}" alt="Destination">
+                                        <img src="{{$bv->Baiviet_image_main }}" alt="Destination">
                                     </div>
                                     <div class="content">
-                                    <h6><a href="{{ URL::to('/event') }}">{{ $eva->title }}</a></h6>
+                                    <h6><a href="{{ URL::to('/baiviet/'.$bv->Baiviet_slug ) }}">{{ $bv->Baiviet_title }}</a></h6>
                                    
-                                    <a href="{{ URL::to('/event') }}" class="more"><i class="fas fa-chevron-right"></i></a>
+                                    <a href="{{ URL::to('/baiviet/'.$bv->Baiviet_slug ) }}" class="more"><i class="fas fa-chevron-right"></i></a>
                                 </div>
                                 </div>
                             </div> 
