@@ -15,7 +15,7 @@
 .price {
     font-size: 22px;         /* chữ to hơn */
     font-weight: bold;       /* in đậm */
-    color: #e67e39;          /* màu đỏ nổi bật */
+    color: #d00000;          /* màu đỏ nổi bật */
     display: inline-block;
     margin-top: 8px;
 }
@@ -46,7 +46,7 @@
   left: 10px;
   z-index: 2;            /* cao hơn ảnh */
   padding: 5px 10px;
-  background: #f99d25;   /* hoặc màu bạn muốn */
+  background: #d00000;   /* hoặc màu bạn muốn */
   color: #fff;
   border-radius: 4px;
   font-size: 14px;
@@ -102,6 +102,18 @@
     line-height: 1.4em;        /* chiều cao mỗi dòng */
     max-height: 2.8em;         /* = 2 dòng * line-height */
 }
+.red-btn {
+    background-color: #D00000 !important;
+    border-color: #D00000 !important;
+    color: #fff !important;
+}
+
+.red-btn:hover {
+    background-color: #a00000 !important; /* đỏ đậm hơn khi hover */
+    border-color: #a00000 !important;
+    color: #fff !important;
+}
+
 
 
 
@@ -134,7 +146,7 @@
                  <span class="price">
     {{ number_format($pro->product_price, 0, ',', '.') }} VNĐ
 </span>
-                                <a href="{{ URL::to('/lienhedevpro/#dangkykhoahoc') }}" class="read-more" style="margin-top: 9px">Đăng Kí ngay<i class="fal fa-angle-right"></i></a>
+                                <a href="{{ URL::to('/lienhedevpro/#dangkykhoahoc') }}" class="read-more" style="margin-top: 9px">Đăng Kí Ngay</a>
                             </div>
                         </div>
                     </div> 
@@ -177,7 +189,7 @@
                                     </div>
                                 </div>
                             </div>
-                            <a href="{{ URL::to('/lienhedevpro/#dangkykhoahoc') }}" class="theme-btn mt-10 style-two">
+                            <a href="{{ URL::to('/lienhedevpro/#dangkykhoahoc') }}" class="theme-btn mt-10 style-two red-btn">
                                 <span data-hover="Đăng Ký Ngay">Đăng ký khóa học </span>
                                 <i class="fal fa-arrow-right"></i>
                             </a>
@@ -273,7 +285,7 @@
                             <div class="image">
                                 <img src="{{URL::to('uploads/product/'.$new_pro->product_image)}}" alt="course">
                             </div>
-                            <a href="{{ URL::to('/lienhedevpro/#dangkykhoahoc') }}" class="theme-btn">
+                            <a href="{{ URL::to('/lienhedevpro/#dangkykhoahoc') }}" class="theme-btn red-btn">
                                 <span data-hover="Đăng ký ngay">Đăng ký ngay </span>
                                 <i class="fal fa-arrow-right"></i>
                             </a>

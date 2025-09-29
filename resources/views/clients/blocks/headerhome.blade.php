@@ -121,7 +121,7 @@
   .main-menu .navigation > li > a:hover {
     background: #f5f5f5;
     border-color: #ddd;
-    color: #f7b156;
+    color: #d00000;
   }
 
   /* Submenu đẹp */
@@ -141,7 +141,7 @@
 
   .main-menu .navigation li ul li a:hover {
     background: #e9ecef;
-    color: #f19c47;
+    color: #d00000;
   }
 }
 .fixcolor .theme-btn {

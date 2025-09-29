@@ -81,14 +81,14 @@
 }
 
 .form-input:focus-within {
-  border-color: #00b4d8;
+  border-color: #d00000;
 }
 
 /* Submit Button */
 .Dkngay {
   width: 100%;
   padding: 14px;
-  background: linear-gradient(135deg, #00b4d8, #0077b6);
+  background: linear-gradient(135deg, #d00000, #d00000);
   color: #fff;
   border: none;
   border-radius: 12px;
@@ -100,7 +100,7 @@
 
 button[type="submit"]:hover {
   transform: scale(1.03);
-  background: linear-gradient(135deg, #0077b6, #023e8a);
+  background: linear-gradient(135deg, #d00000, #d00000);
 }
 
 /* Course Info */
@@ -214,7 +214,7 @@ button[type="submit"]:hover {
 
 
 h2 {
-  color: #1d4ed8;
+  color: #d00000;
   font-size: 24px;
   margin-bottom: 16px;
   border-left: 4px solid #3b82f6;
@@ -304,7 +304,7 @@ body {
   content: "✔";
   position: absolute;
   left: 0;
-  color: #2ecc71;
+  color: #d00000;
   font-weight: bold;
 }
 

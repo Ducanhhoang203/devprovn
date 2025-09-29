@@ -33,7 +33,7 @@
     display: inline-block;
     font-size: 0.8em;
     font-weight: 600;
-    color: #1a73e8;
+    color: #d00000;
     margin-bottom: 8px;
     text-transform: uppercase;
 }
@@ -53,7 +53,7 @@
 }
 
 .gallery-two-item h5 a:hover {
-    color: #1a73e8;
+    color: #d00000;
 }
 
 /* Responsive */

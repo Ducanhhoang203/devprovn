@@ -73,12 +73,12 @@
 
 /* Links */
 .course-overview .inner-box a {
-    color: #4e93ed;
+    color: #d00000;
     text-decoration: underline;
 }
 
 .course-overview .inner-box a:hover {
-    color: #8face3;
+    color: #d00000;
 }
 
 /* Images */
@@ -148,10 +148,10 @@
 /* Nút accordion cơ bản */
 
 .accordion-button.sua {
-    color: rgb(242, 154, 72); /* chữ màu xanh */
+    color: #d00000; /* chữ màu xanh */
 }
 .accordion-button.sua:hover {
-    color: rgb(238, 161, 61); /* xanh đậm khi hover */
+    color: #d00000; /* xanh đậm khi hover */
 }
 
 
