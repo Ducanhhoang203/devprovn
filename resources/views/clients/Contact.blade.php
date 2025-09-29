@@ -89,7 +89,7 @@
                     </div>
                     <div class="circle-logo mt-3 text-center">
                         <img src="/assets/images/logos/favicon1.png" alt="Logo" class="mb-2">
-                        <span class="title h2 d-block">Devpro</span>
+                        <span class="title h2 d-block">DevPro</span>
                     </div>
                 </div>
             </div>

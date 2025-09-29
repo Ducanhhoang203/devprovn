@@ -14,7 +14,7 @@ class ContacController extends Controller
      */
     public function index()
     {
-        $title = "Liên Hệ Devpro";
+        $title = "Liên Hệ DevPro";
         $product = DB::table('tbl_product')->orderBy('product_id', 'desc')->first();
         $event = DB::table('tbl_event')->orderBy('id', 'desc')->first();
         $instructors = DB::table('tbl_instructors')->orderBy('instructors_id', 'desc')->first();
