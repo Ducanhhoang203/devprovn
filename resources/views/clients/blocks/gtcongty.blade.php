@@ -1070,7 +1070,7 @@ body {
                         </a>
                     </div>
                 @endforeach
-                {{-- Lặp lại để hiệu ứng trơn tru --}}
+                {{-- Lặp lại để slider chạy mượt --}}
                 @foreach ($partners as $pa)
                     <div class="partner-item">
                         <a href="{{ $pa->partner_link ?? '#' }}">
@@ -1080,12 +1080,8 @@ body {
                 @endforeach
             </div>
         </div>
-
-        <!-- Nút điều hướng -->
-       
     </div>
 </div>
-
 
 
        
@@ -1167,9 +1163,6 @@ document.addEventListener("DOMContentLoaded", function () {
 </script>
 <script>
     const track = document.getElementById('partnerTrack');
-    const prevBtn = document.getElementById('prevBtn');
-    const nextBtn = document.getElementById('nextBtn');
-
     let offset = 0;
     const itemWidth = 210; // 180px + 30px gap
     const autoScrollSpeed = 2000; // 2s mỗi lần dịch
@@ -1182,18 +1175,6 @@ document.addEventListener("DOMContentLoaded", function () {
         }
         track.style.transform = `translateX(${offset}px)`;
     }
-
-    // Prev
-    function slidePrev() {
-        offset += itemWidth;
-        if (offset > 0) {
-            offset = -(track.scrollWidth / 2 - itemWidth);
-        }
-        track.style.transform = `translateX(${offset}px)`;
-    }
-
-    nextBtn.addEventListener('click', slideNext);
-    prevBtn.addEventListener('click', slidePrev);
 
     // Auto chạy
     let autoSlide = setInterval(slideNext, autoScrollSpeed);
