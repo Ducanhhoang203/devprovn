@@ -118,7 +118,7 @@
 /* Đảm bảo phần chứa ảnh có khung cố định */
 .fixed-img {
  
-
+   text-align: center;
     width: 90%;
     height: 250px;          /* hoặc auto nếu responsive */
     overflow: hidden;       /* ẩn phần ảnh tràn */
