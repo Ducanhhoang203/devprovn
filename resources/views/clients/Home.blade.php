@@ -117,7 +117,7 @@
 
 /* Đảm bảo phần chứa ảnh có khung cố định */
 .fixed-img {
-    padding:5px;
+ 
 
     width: 90%;
     height: 250px;          /* hoặc auto nếu responsive */
