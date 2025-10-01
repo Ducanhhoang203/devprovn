@@ -735,16 +735,7 @@ body {
         animation: scroll 25s linear infinite;
         gap: 30px;
     }
-    .partner-item {
-        flex: 0 0 auto;
-    }
-    .partner-item img {
-        height: 80px;
-        width: auto;
-        object-fit: contain;
-        filter: grayscale(100%);
-        transition: 0.3s;
-    }
+   
     .partner-item img:hover {
         filter: grayscale(0%);
         transform: scale(1.05);
