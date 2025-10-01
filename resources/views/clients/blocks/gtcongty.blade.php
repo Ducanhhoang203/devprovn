@@ -1165,7 +1165,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const track = document.getElementById('partnerTrack');
     let offset = 0;
     const itemWidth = 210; // 180px + 30px gap
-    const autoScrollSpeed = 2000; // 2s mỗi lần dịch
+    const autoScrollSpeed = 1000; // 2s mỗi lần dịch
 
     // Next
     function slideNext() {
