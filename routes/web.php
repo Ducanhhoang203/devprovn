@@ -229,7 +229,8 @@ Route::post('/save-partner', [PartnersController::class, 'save_partner'])->name(
 Route::get('/all-partner', [PartnersController::class, 'all_partner'])->name('all.partner');
 Route::get('/edit-partner/{id}', [PartnersController::class, 'edit_partner'])->name('edit.partner');
 Route::post('/update-partner/{id}', [PartnersController::class, 'update_partner'])->name('update.partner');
-Route::get('/delete-partner/{id}', [PartnersController::class, 'delete_partner'])->name('delete.partner');
+Route::delete('delete-partner/{id}', [PartnersController::class, 'delete_partner'])->name('delete.partner');
+
 ///
 Route::get('/add-testimonial', [TestimonialsController::class, 'add_testimonial'])->name('add.testimonial');
 
