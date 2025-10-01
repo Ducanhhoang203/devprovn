@@ -116,21 +116,21 @@
 }
 
 /* Đảm bảo phần chứa ảnh có khung cố định */
-.destination-item .image.fixed-img {
+.fixed-img {
     width: 100%;
-    height: 250px;        /* chiều cao cố định (có thể đổi theo ý) */
-    overflow: hidden;     /* ẩn phần ảnh thừa */
-    border-radius: 10px;  /* bo góc cho đẹp (tùy chọn) */
+    height: 250px;          /* đặt chiều cao khung ảnh */
+    overflow: hidden;       /* ẩn phần ảnh thừa */
+    border-radius: 10px;    /* bo góc nếu muốn */
     position: relative;
 }
 
-/* Đảm bảo ảnh lấp đầy khung nhưng không méo */
-.destination-item .image.fixed-img img {
+.fixed-img img {
     width: 100%;
     height: 100%;
-    object-fit: cover;    /* cắt ảnh vừa khung */
+    object-fit: cover;      /* cắt ảnh cho vừa khung */
     display: block;
 }
+
 
 
 
