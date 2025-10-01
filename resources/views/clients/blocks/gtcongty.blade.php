@@ -178,6 +178,7 @@ body {
     color: #fff;
 }
 
+
 /* ================== COUNTER ================== */
 /* Container chung */
 .rs-counter .counter-item {
@@ -728,6 +729,31 @@ body {
 }
 
 
+    .partner-slider {
+        display: flex;
+        width: max-content;
+        animation: scroll 25s linear infinite;
+        gap: 30px;
+    }
+    .partner-item {
+        flex: 0 0 auto;
+    }
+    .partner-item img {
+        height: 80px;
+        width: auto;
+        object-fit: contain;
+        filter: grayscale(100%);
+        transition: 0.3s;
+    }
+    .partner-item img:hover {
+        filter: grayscale(0%);
+        transform: scale(1.05);
+    }
+    @keyframes scroll {
+        from { transform: translateX(0); }
+        to   { transform: translateX(-50%); }
+    }
+
 
 </style>
 
@@ -1002,19 +1028,30 @@ body {
 
 			<!-- Partner Start -->
 			<div class="rs-partner pb-100 md-pb-70">
-				<div class="container">
-					<div class="rs-carousel owl-carousel" data-loop="true" data-items="5" data-margin="30" data-autoplay="true" data-hoverpause="true" data-autoplay-timeout="5000" data-smart-speed="800" data-dots="false" data-nav="true" data-nav-speed="false" data-center-mode="false" data-mobile-device="1" data-mobile-device-nav="false" data-mobile-device-dots="false" data-ipad-device="2" data-ipad-device-nav="false" data-ipad-device-dots="false" data-ipad-device2="2" data-ipad-device-nav2="false" data-ipad-device-dots2="false" data-md-device="5" data-md-device-nav="true" data-md-device-dots="false">
-    						@foreach ($partners as $pa)
-                    <div class="partner-item">
-    							<a href="#"><img src="{{ asset('/uploads/partners/'.$pa->partner_logo) }}" alt=""></a>
-    						</div>
-                @endforeach
-            
-    						
-    						
-					</div>
-				</div> 
-			</div>
+    <div class="container">
+        <div class="partner-slider">
+            @foreach ($partners as $pa)
+                <div class="partner-item">
+                    <a href="{{ $pa->partner_link ?? '#' }}">
+                        <img src="{{ asset('uploads/partners/'.$pa->partner_logo) }}" alt="{{ $pa->partner_name }}">
+                    </a>
+                </div>
+            @endforeach
+
+            {{-- Lặp lại để slider chạy mượt --}}
+            @foreach ($partners as $pa)
+                <div class="partner-item">
+                    <a href="{{ $pa->partner_link ?? '#' }}">
+                        <img src="{{ asset('uploads/partners/'.$pa->partner_logo) }}" alt="{{ $pa->partner_name }}">
+                    </a>
+                </div>
+            @endforeach
+        </div>
+    </div>
+</div>
+
+
+
        
 			<!-- Testimonial Section End -->
 <script>document.addEventListener("DOMContentLoaded", function() {
