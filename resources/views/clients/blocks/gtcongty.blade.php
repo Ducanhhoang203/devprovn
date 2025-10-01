@@ -729,20 +729,61 @@ body {
 }
 
 
-    .partner-slider {
+  .partner-slider {
+        overflow: hidden;
+        width: 100%;
+        position: relative;
+    }
+
+    .partner-track {
         display: flex;
-        width: max-content;
-        animation: scroll 25s linear infinite;
         gap: 30px;
+        transition: transform 0.5s ease;
     }
-   
+
+    .partner-item {
+        flex: 0 0 auto;
+        width: 180px;
+        height: 100px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #fff;
+        padding: 10px;
+        border-radius: 8px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+
+    .partner-item img {
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;
+        transition: transform 0.3s ease;
+    }
+
     .partner-item img:hover {
-        filter: grayscale(0%);
-        transform: scale(1.05);
+        transform: scale(1.1);
     }
-    @keyframes scroll {
-        from { transform: translateX(0); }
-        to   { transform: translateX(-50%); }
+
+    .partner-nav {
+        text-align: center;
+        margin-top: 15px;
+    }
+
+    .partner-nav button {
+        background: #d00000;
+        border: none;
+        color: #fff;
+        padding: 8px 15px;
+        margin: 0 5px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 18px;
+        transition: background 0.3s;
+    }
+
+    .partner-nav button:hover {
+        background: #d00000;
     }
 
 
@@ -1018,26 +1059,30 @@ body {
 			<!-- Testimonial Section End -->
 
 			<!-- Partner Start -->
-			<div class="rs-partner pb-100 md-pb-70">
+	<div class="rs-partner pb-100 md-pb-70">
     <div class="container">
         <div class="partner-slider">
-            @foreach ($partners as $pa)
-                <div class="partner-item">
-                    <a href="{{ $pa->partner_link ?? '#' }}">
-                        <img src="{{ asset('uploads/partners/'.$pa->partner_logo) }}" alt="{{ $pa->partner_name }}">
-                    </a>
-                </div>
-            @endforeach
-
-            {{-- Lặp lại để slider chạy mượt --}}
-            @foreach ($partners as $pa)
-                <div class="partner-item">
-                    <a href="{{ $pa->partner_link ?? '#' }}">
-                        <img src="{{ asset('uploads/partners/'.$pa->partner_logo) }}" alt="{{ $pa->partner_name }}">
-                    </a>
-                </div>
-            @endforeach
+            <div class="partner-track" id="partnerTrack">
+                @foreach ($partners as $pa)
+                    <div class="partner-item">
+                        <a href="{{ $pa->partner_link ?? '#' }}">
+                            <img src="{{ asset('uploads/partners/'.$pa->partner_logo) }}" alt="{{ $pa->partner_name }}">
+                        </a>
+                    </div>
+                @endforeach
+                {{-- Lặp lại để hiệu ứng trơn tru --}}
+                @foreach ($partners as $pa)
+                    <div class="partner-item">
+                        <a href="{{ $pa->partner_link ?? '#' }}">
+                            <img src="{{ asset('uploads/partners/'.$pa->partner_logo) }}" alt="{{ $pa->partner_name }}">
+                        </a>
+                    </div>
+                @endforeach
+            </div>
         </div>
+
+        <!-- Nút điều hướng -->
+       
     </div>
 </div>
 
@@ -1119,6 +1164,43 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 });
+</script>
+<script>
+    const track = document.getElementById('partnerTrack');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+
+    let offset = 0;
+    const itemWidth = 210; // 180px + 30px gap
+    const autoScrollSpeed = 2000; // 2s mỗi lần dịch
+
+    // Next
+    function slideNext() {
+        offset -= itemWidth;
+        if (Math.abs(offset) >= track.scrollWidth / 2) {
+            offset = 0; // reset khi hết 1 vòng
+        }
+        track.style.transform = `translateX(${offset}px)`;
+    }
+
+    // Prev
+    function slidePrev() {
+        offset += itemWidth;
+        if (offset > 0) {
+            offset = -(track.scrollWidth / 2 - itemWidth);
+        }
+        track.style.transform = `translateX(${offset}px)`;
+    }
+
+    nextBtn.addEventListener('click', slideNext);
+    prevBtn.addEventListener('click', slidePrev);
+
+    // Auto chạy
+    let autoSlide = setInterval(slideNext, autoScrollSpeed);
+
+    // Hover dừng, rời chuột chạy lại
+    track.addEventListener('mouseenter', () => clearInterval(autoSlide));
+    track.addEventListener('mouseleave', () => autoSlide = setInterval(slideNext, autoScrollSpeed));
 </script>
 		@include('clients.blocks.footer')
 	<!-- jQuery (chỉ dùng 1 bản, không lặp lại) -->
