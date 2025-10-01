@@ -117,18 +117,22 @@
 
 /* Đảm bảo phần chứa ảnh có khung cố định */
 .fixed-img {
-    width: 100%;
-    height: 250px;          /* đặt chiều cao khung ảnh */
-    overflow: hidden;       /* ẩn phần ảnh thừa */
-    border-radius: 10px;    /* bo góc nếu muốn */
+    padding:5px;
+
+    width: 90%;
+    height: 250px;          /* hoặc auto nếu responsive */
+    overflow: hidden;       /* ẩn phần ảnh tràn */
+    border-radius: 20px;    /* bo góc */
     position: relative;
 }
 
 .fixed-img img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;      /* cắt ảnh cho vừa khung */
+    width: 90%;
+    height: 90%;
+    object-fit: cover;      /* ảnh vừa khung, không méo */
     display: block;
+    border-radius: inherit; /* ăn theo border-radius của khung cha */
+
 }
 
 
