@@ -27,9 +27,12 @@
                         </div>
                     </div>
                 </div>
+                  
             @endforeach
+              
         </div>
+       <div style="padding: 20px">  {{ $hocvien->links('pagination::bootstrap-4') }}  </div>
     </div>
-</section>
+   
 
 @include('clients.blocks.footer')

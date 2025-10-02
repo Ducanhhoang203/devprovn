@@ -16,7 +16,7 @@ class galleryhocvienController extends Controller
     {
         $title ="Học Viên DevPro";
        
-        $hocvien = DB::table('tbl_galleris')->orderBy('id','desc')->get();
+        $hocvien = DB::table('tbl_galleris')->orderBy('id','desc')->paginate(12);
         return view('clients.galleryhocvien',compact('title','hocvien'));
     }
 
