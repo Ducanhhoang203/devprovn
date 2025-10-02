@@ -821,19 +821,17 @@ body {
     <div class="row align-items-center">
       
       <!-- Cột trái: Video -->
-      <div class="col-lg-6 col-md-12 mb-4 mb-lg-0">
-        <div class="video-img-part">
-  
-          <img src="{{ asset($videos->thumbnail) }}" alt="Video Bg Image" class="img-fluid">
-                  <?php
-    $embedUrl = str_replace("watch?v=", "embed/", $videos->video_url);
-?>
-          <a class="popup-videos" href="#" data-video="{{$embedUrl}}">
+   <div class="col-lg-6 col-md-12 mb-4 mb-lg-0">
+    <div class="video-img-part">
+        <img src="{{ asset($videos->thumbnail) }}" alt="Video Bg Image" class="img-fluid">
+
+        <a class="popup-videos" href="#" data-video="{{ $videos->video_url }}">
             <i class="fa fa-play"></i>
             <span>Xem ngay</span>
-          </a>
-        </div>
-      </div>
+        </a>
+    </div>
+</div>
+
       
       <!-- Cột phải: Nội dung -->
       <div class="col-lg-6 col-md-12">
