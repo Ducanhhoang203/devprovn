@@ -7,6 +7,23 @@ use Illuminate\Support\Facades\DB;
 
 class VideoController extends Controller
 {
+    // Hàm convert link YouTube sang dạng embed
+    private function convertYoutubeUrl($url)
+    {
+        // Nếu là dạng youtube.com/watch?v=xxxx
+        if (strpos($url, "watch?v=") !== false) {
+            return str_replace("watch?v=", "embed/", $url);
+        }
+
+        // Nếu là dạng youtu.be/xxxx
+        if (strpos($url, "youtu.be") !== false) {
+            $id = basename($url);
+            return "https://www.youtube.com/embed/" . $id;
+        }
+
+        return $url; // fallback giữ nguyên nếu không phải YouTube
+    }
+
     // Hiển thị form thêm video
     public function add_video()
     {
@@ -30,7 +47,10 @@ class VideoController extends Controller
             'thumbnail.max'      => 'Ảnh không được vượt quá 2MB',
         ]);
 
-        $data = $request->only(['title','description','video_url']);
+        $data = $request->only(['title','description']);
+
+        // Convert link video sang dạng embed
+        $data['video_url'] = $this->convertYoutubeUrl($request->video_url);
 
         // Upload thumbnail nếu có
         if ($request->hasFile('thumbnail')) {
@@ -73,7 +93,10 @@ class VideoController extends Controller
             'video_url.url'      => 'Link video không hợp lệ',
         ]);
 
-        $data = $request->only(['title','description','video_url']);
+        $data = $request->only(['title','description']);
+
+        // Convert link YouTube sang dạng embed
+        $data['video_url'] = $this->convertYoutubeUrl($request->video_url);
 
         // Nếu có upload thumbnail mới
         if ($request->hasFile('thumbnail')) {
