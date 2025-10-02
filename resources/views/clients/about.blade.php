@@ -1,18 +1,16 @@
 @include('clients.blocks.header')
 
 <style>
-   
-             
-    .alight {
-        margin-left: 30%;
-    }
-    .alight p {
-        text-align: center;
-    }
-    .alight-top {
-        margin-top: 20px;
-    }
-    .product-desc {
+.alight {
+    margin-left: 30%;
+}
+.alight p {
+    text-align: center;
+}
+.alight-top {
+    margin-top: 20px;
+}
+.product-desc {
     display: -webkit-box;
     -webkit-line-clamp: 4;   /* Giới hạn 4 dòng */
     -webkit-box-orient: vertical;
@@ -21,7 +19,6 @@
     line-height: 1.5em;      /* chiều cao mỗi dòng */
     max-height: 6em;         /* 4 dòng x 1.5em */
 }
-
 </style>
 
 <!-- About Area Start -->
@@ -48,7 +45,6 @@
                         </div>
                         <div class="col-md-8">
                             <ul class="list-style-two mt-35">
-                             
                                 <li>Hỗ trợ 24/7</li>
                                 <li>Các Khóa học chất lượng cao</li>
                             </ul>
@@ -71,13 +67,12 @@
         <div class="row justify-content-center">
             <div class="col-lg-12">
                 <div class="section-title text-center counter-text-wrap mb-50" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
-                    <h2> Giảng Viên - Cố Vấn Giảng Dạy</h2>
+                    <h2>Giảng Viên - Cố Vấn Giảng Dạy</h2>
                 </div>
             </div>
         </div>
-          
         <div class="row justify-content-center">
-          @foreach ($instructors as $gv)
+            @foreach ($instructors as $gv)
             <div class="col-xl-3 col-lg-4 col-sm-6">
                 <div class="team-item hover-content" data-aos="fade-up" data-aos-delay="50" data-aos-duration="1500" data-aos-offset="50">
                     <img src="{{ asset('uploads/instructors/'.$gv->instructors_image) }}" alt="giangvien">
@@ -93,9 +88,8 @@
                     </div>
                 </div>
             </div>
-              @endforeach
+            @endforeach
         </div>
-      
     </div>
 </section>
 <!-- Team Area End -->
@@ -104,25 +98,20 @@
 <section class="about-feature-two bgc-black pt-100 pb-45 rel z-1">
     <div class="container">
         <div class="section-title text-center text-white counter-text-wrap mb-50" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
- 
-            <p>Các Khóa Học Mới Nhất </p>
+            <p>Các Khóa Học Mới Nhất</p>
         </div>
         <div class="row">
-        
-           @foreach ($product as $key=>$pro)
-                <div class="col-xl-3 col-lg-4 col-md-6" data-aos="fade-up"  data-aos-duration="1500" data-aos-offset="50">
+            @foreach ($product as $key=>$pro)
+            <div class="col-xl-3 col-lg-4 col-md-6" data-aos="fade-up"  data-aos-duration="1500" data-aos-offset="50">
                 <div class="feature-item style-two">
                     <div class="icon"><i class="flaticon-booking"></i></div>
                     <div class="content">
                         <h5><a href="{{ url('/courses/'.$pro->slug) }}">{{ $pro->product_name }}</a></h5>
-                        <p class="product-desc">
-                            {{ $pro->product_desc }}
-                        </p>
+                        <p class="product-desc">{{ $pro->product_desc }}</p>
                     </div>
                 </div>
             </div>
-           @endforeach
-        
+            @endforeach
         </div>
     </div>
     <div class="shape">
@@ -136,11 +125,7 @@
     <div class="container">
         <div class="video-wrap" data-aos="zoom-in" data-aos-duration="1500" data-aos-offset="50">
             <img src="{{ $video->thumbnail }}" alt="Video">
-
-            {{-- link Youtube ở DB: có thể là watch?v=xxx hoặc youtu.be/xxx --}}
-            <a href="https://www.youtube.com/watch?v=ftiHWJI-gmo&list=PLOxRl_MBrBg8rhGPK3coHuF020AiT__92&index=15" 
-               class="video-play popup-youtube mfp-iframe" 
-               tabindex="-1">
+            <a href="https://www.youtube.com/watch?v=ftiHWJI-gmo" class="video-play popup-youtube mfp-iframe">
                 <i class="fas fa-play"></i>
             </a>
         </div>
@@ -151,8 +136,6 @@
         </div>
     </div>
 </div>
-
-
 <!-- Video Area End -->
 
 <!-- Client Logo Area Start -->
@@ -162,12 +145,11 @@
             <div class="text-center mb-40" data-aos="zoom-in" data-aos-duration="1500" data-aos-offset="50">
                 <h6>DevPro Edu – Học Để Làm</h6>
             </div>
-            
-            </div>
         </div>
     </div>
 </div>
 <!-- Client Logo Area End -->
+
 <script>
 $(document).ready(function () {
     $('.popup-youtube').magnificPopup({
@@ -177,19 +159,23 @@ $(document).ready(function () {
                 youtube: {
                     index: 'youtube.com/',
                     id: function(url) {
-                        // Xử lý link watch?v=xxxx hoặc embed/xxxx
+                        // Xử lý tất cả dạng link youtube
                         var match = url.match(/(?:youtube\.com\/(?:watch\?v=|embed\/)|youtu\.be\/)([a-zA-Z0-9_-]+)/);
-                        return match && match[1] ? match[1] : null;
+                        return match ? match[1] : null;
                     },
-                    src: 'https://www.youtube.com/embed/%id%?autoplay=1'
+                    src: function(item) {
+                        // Lấy video ID và giữ nguyên query string (list/index)
+                        var url = item.src;
+                        var query = url.split('?')[1];
+                        var idMatch = url.match(/(?:youtube\.com\/(?:watch\?v=|embed\/)|youtu\.be\/)([a-zA-Z0-9_-]+)/);
+                        var id = idMatch ? idMatch[1] : '';
+                        return 'https://www.youtube.com/embed/' + id + (query ? '?' + query + '&autoplay=1' : '?autoplay=1');
+                    }
                 }
             }
         }
     });
 });
-
-
-
-
 </script>
+
 @include('clients.blocks.footer')
