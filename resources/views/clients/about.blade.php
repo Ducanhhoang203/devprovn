@@ -124,7 +124,7 @@
 <div class="video-area pt-25 rel z-1">
     <div class="container">
         <div class="video-wrap" data-aos="zoom-in" data-aos-duration="1500" data-aos-offset="50">
-            <img src="{{ $video->thumbnail }}" alt="Video">
+            <img src="assets/images/icon/gioi-thieu-congty.png" alt="Video">
             <a href="https://www.youtube.com/watch?v=ftiHWJI-gmo" class="video-play popup-youtube mfp-iframe">
                 <i class="fas fa-play"></i>
             </a>
