@@ -880,7 +880,7 @@ body {
 						<div class="col-md-4 sm-mb-30">
 							<div class="counter-item text-center">
 								<div class="counter-bg">
-									<img src="assets/images/icon/bg5.jpg" alt="Counter Image">
+									<img src="assets/images/icon/bg.jpg" alt="Counter Image">
 								</div>
 								<div class="counter-text">
 									<h2 class="rs-count">100+</h2>

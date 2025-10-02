@@ -138,7 +138,7 @@
             <img src="{{ $video->thumbnail }}" alt="Video">
 
             {{-- link Youtube ở DB: có thể là watch?v=xxx hoặc youtu.be/xxx --}}
-            <a href="https://www.youtube.com/watch?v=n-etlfVH8NE" 
+            <a href="https://www.youtube.com/watch?v=ftiHWJI-gmo&list=PLOxRl_MBrBg8rhGPK3coHuF020AiT__92&index=15" 
                class="video-play popup-youtube mfp-iframe" 
                tabindex="-1">
                 <i class="fas fa-play"></i>
