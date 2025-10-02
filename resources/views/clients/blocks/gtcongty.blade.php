@@ -202,7 +202,7 @@ body {
 
 /* Số (counter) */
 .rs-counter .counter-text .rs-count {
-    font-size: 50px; /* nhỏ hơn mặc định */
+    font-size: 49px; /* nhỏ hơn mặc định */
     font-weight: 700;
     color: #d00000; /* màu nổi bật */
     margin: 0;
@@ -211,13 +211,13 @@ body {
 /* Nếu muốn thêm K+ hay % */
 .rs-counter .counter-text .rs-count.kplus::after {
     content: '+';
-    font-size: 50px;
+    font-size: 49px;
     margin-left: 2px;
 }
 
 .rs-counter .counter-text .rs-count.percent::after {
     content: '%';
-    font-size: 50px;
+    font-size: 49px;
     margin-left: 2px;
 }
 
