@@ -869,7 +869,7 @@ body {
 						<div class="col-md-4 sm-mb-30">
 							<div class="counter-item text-center">
 								<div class="counter-bg">
-									<img src="assets/images/icon/bg.png" alt="Counter Image">
+									<img src="assets/images/icon/bg6.jpg" alt="Counter Image">
 								</div>
 								<div class="counter-text">
 									<h2 class="rs-count kplus">10K</h2>
@@ -880,7 +880,7 @@ body {
 						<div class="col-md-4 sm-mb-30">
 							<div class="counter-item text-center">
 								<div class="counter-bg">
-									<img src="assets/images/icon/bg2.png" alt="Counter Image">
+									<img src="assets/images/icon/bg5.jpg" alt="Counter Image">
 								</div>
 								<div class="counter-text">
 									<h2 class="rs-count">100+</h2>
@@ -891,7 +891,7 @@ body {
 						<div class="col-md-4">
 							<div class="counter-item text-center">
 								<div class="counter-bg">
-									<img src="assets/images/icon/bg3.png" alt="Counter Image">
+									<img src="assets/images/icon/bg7.png" alt="Counter Image">
 								</div>
 								<div class="counter-text">
 									<h2 class="rs-count percent">100</h2>

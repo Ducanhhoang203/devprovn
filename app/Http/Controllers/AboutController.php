@@ -27,6 +27,7 @@ class AboutController extends Controller
         ->get();
 
     $title = "Lớp Học Lập Trình";
+   
 
     // Lấy tất cả lớp học còn hiển thị (class_status = 1)
     $all_classes = DB::table('classes')
@@ -38,15 +39,19 @@ class AboutController extends Controller
     return view('clients.aboutTwo', compact('title'))
         ->with('category', $cate_product)
         ->with('brand', $brand_product)
-        ->with('class', $all_classes); // Đổi 'product' thành 'all_classes' nếu muốn
+        ->with('class', $all_classes)
+
+
+        ; // Đổi 'product' thành 'all_classes' nếu muốn
         
 }
  public function About1(){
     $title ='DevPro Edu';
     $instructors = DB::table('tbl_instructors')->orderBy('instructors_id','desc')->get();
     $product = DB::table('tbl_product')->orderBy('product_id','desc')->limit(4)->get();
+    $video = DB::table('videos')->orderBy('id', 'desc')->first();
 
-    return view('clients.about', compact('title','instructors','product'));
+    return view('clients.about', compact('title','instructors','product','video'));
  }
 
 

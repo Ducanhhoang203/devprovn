@@ -13,7 +13,7 @@ class AboutTwoController extends Controller
      * @return \Illuminate\Http\Response
      */
     public function index()
-    {
+    {   
         $title ="DevPro Edu";
         return view('clients.aboutTwo',compact('title'));
     }

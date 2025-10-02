@@ -8,21 +8,34 @@ use Illuminate\Support\Facades\DB;
 class VideoController extends Controller
 {
     // Hàm convert link YouTube sang dạng embed
-    private function convertYoutubeUrl($url)
-    {
-        // Nếu là dạng youtube.com/watch?v=xxxx
-        if (strpos($url, "watch?v=") !== false) {
-            return str_replace("watch?v=", "embed/", $url);
-        }
+   private function convertYoutubeUrl($url)
+{
+    $videoId = null;
 
-        // Nếu là dạng youtu.be/xxxx
-        if (strpos($url, "youtu.be") !== false) {
-            $id = basename($url);
-            return "https://www.youtube.com/embed/" . $id;
-        }
-
-        return $url; // fallback giữ nguyên nếu không phải YouTube
+    // Trường hợp dạng youtube.com/watch?v=xxxx
+    if (preg_match('/v=([a-zA-Z0-9_-]{11})/', $url, $matches)) {
+        $videoId = $matches[1];
     }
+
+    // Trường hợp dạng youtu.be/xxxx
+    elseif (preg_match('#youtu\.be/([a-zA-Z0-9_-]{11})#', $url, $matches)) {
+        $videoId = $matches[1];
+    }
+
+    // Trường hợp đã là embed
+    elseif (preg_match('#embed/([a-zA-Z0-9_-]{11})#', $url, $matches)) {
+        $videoId = $matches[1];
+    }
+
+    // Nếu bắt được videoId thì trả về link chuẩn
+    if ($videoId) {
+        return "https://www.youtube.com/embed/" . $videoId;
+    }
+
+    // fallback giữ nguyên nếu không match
+    return $url;
+}
+
 
     // Hiển thị form thêm video
     public function add_video()

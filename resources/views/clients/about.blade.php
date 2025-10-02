@@ -135,8 +135,12 @@
 <div class="video-area pt-25 rel z-1">
     <div class="container">
         <div class="video-wrap" data-aos="zoom-in" data-aos-duration="1500" data-aos-offset="50">
-            <img src="assets/images/video/video-bg.jpg" alt="Video">
-            <a href="https://www.youtube.com/watch?v=n-etlfVH8NE" class="mfp-iframe video-play" tabindex="-1">
+            <img src="{{ $video->thumbnail }}" alt="Video">
+
+            {{-- link Youtube ở DB: có thể là watch?v=xxx hoặc youtu.be/xxx --}}
+            <a href="https://www.youtube.com/watch?v=n-etlfVH8NE" 
+               class="video-play popup-youtube mfp-iframe" 
+               tabindex="-1">
                 <i class="fas fa-play"></i>
             </a>
         </div>
@@ -147,6 +151,8 @@
         </div>
     </div>
 </div>
+
+
 <!-- Video Area End -->
 
 <!-- Client Logo Area Start -->
@@ -162,5 +168,28 @@
     </div>
 </div>
 <!-- Client Logo Area End -->
+<script>
+$(document).ready(function () {
+    $('.popup-youtube').magnificPopup({
+        type: 'iframe',
+        iframe: {
+            patterns: {
+                youtube: {
+                    index: 'youtube.com/',
+                    id: function(url) {
+                        // Xử lý link watch?v=xxxx hoặc embed/xxxx
+                        var match = url.match(/(?:youtube\.com\/(?:watch\?v=|embed\/)|youtu\.be\/)([a-zA-Z0-9_-]+)/);
+                        return match && match[1] ? match[1] : null;
+                    },
+                    src: 'https://www.youtube.com/embed/%id%?autoplay=1'
+                }
+            }
+        }
+    });
+});
 
+
+
+
+</script>
 @include('clients.blocks.footer')
