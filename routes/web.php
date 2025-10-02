@@ -221,7 +221,7 @@ Route::get('/delete-class/{id}', [ClassController::class, 'delete_class'])
 // Xem chi tiết lớp theo slug
 Route::get('/class/{slug}', [ClassController::class, 'detail_class_by_slug'])
     ->name('class-detail');
-Route::get('/gtcongty',[GTController::class, 'index'])->name('gtct');
+Route::get('/gioi-thieu-cong-ty',[GTController::class, 'index'])->name('gtct');
 //
 // Partner CRUD
 Route::get('/add-partner', [PartnersController::class, 'add_partner'])->name('add.partner');
