@@ -20,7 +20,7 @@
                                 </h5>
                                 <div id="collapse{{ $key }}" class="accordion-collapse collapse" data-bs-parent="#faq-accordion">
                                     <div class="accordion-body">
-                                        <p>{{ $fa->answer }}</p>
+                                        <p> {!! $fa->answer !!}</p>
                                     </div>
                                 </div>
                             </div>

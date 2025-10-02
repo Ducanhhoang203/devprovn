@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use App\Http\Controllers\Controller;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
+use League\CommonMark\CommonMarkConverter;
 
 class FaqController extends Controller
 {
@@ -17,6 +18,10 @@ class FaqController extends Controller
     { 
         $title ="Câu hỏi";
         $faqct = DB::table('faqct')->orderBy('id','desc')->get();
+        $conversions = new CommonMarkConverter();
+        foreach($faqct as $faq){
+            $faq->answer= $conversions->convert($faq->answer);
+        }
         return view('clients.faq',compact('title','faqct'));
 
         //
