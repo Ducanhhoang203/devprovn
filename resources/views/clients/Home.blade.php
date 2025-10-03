@@ -193,13 +193,13 @@
                             <div class="row">
                                 <div class="col-6">
                                     <div class="counter-item counter-text-wrap">
-                                        <span class="count-text k-plus" data-speed="3000" data-stop="{{ $about1->popular_destinations ??'chưa có mô tả'}}">0</span>
+                                        <span class="count-text K-plus" data-speed="3000" data-stop="{{ $about1->popular_destinations ??'chưa có mô tả'}}">0</span>
                                         <span class="counter-title">Tham gia học</span>
                                     </div>
                                 </div>
                                 <div class="col-6">
                                     <div class="counter-item counter-text-wrap">
-                                        <span class="count-text m-plus" data-speed="3000" data-stop="{{ $about1->satisfied_clients??'' }}">0</span>
+                                        <span class="count-text M-plus" data-speed="3000" data-stop="{{ $about1->satisfied_clients??'' }}">0</span>
                                         <span class="counter-title">Số người quan tâm</span>
                                     </div>
                                 </div>
