@@ -81,14 +81,14 @@
 }
 
 .form-input:focus-within {
-  border-color: #d00000;
+  border-color: #f30101;
 }
 
 /* Submit Button */
 .Dkngay {
   width: 100%;
   padding: 14px;
-  background: linear-gradient(135deg, #d00000, #d00000);
+  background: linear-gradient(135deg, #f30101, #f30101);
   color: #fff;
   border: none;
   border-radius: 12px;
@@ -100,7 +100,7 @@
 
 button[type="submit"]:hover {
   transform: scale(1.03);
-  background: linear-gradient(135deg, #d00000, #d00000);
+  background: linear-gradient(135deg, #f30101, #f30101);
 }
 
 /* Course Info */
@@ -175,7 +175,7 @@ button[type="submit"]:hover {
 }
 
 .phandoi h3 {
-  color: #e53935;
+  color: #f30101;
   margin-bottom: 20px;
 }
 
@@ -214,7 +214,7 @@ button[type="submit"]:hover {
 
 
 h2 {
-  color: #d00000;
+  color: #f30101;
   font-size: 24px;
   margin-bottom: 16px;
   border-left: 4px solid #3b82f6;
@@ -304,7 +304,7 @@ body {
   content: "✔";
   position: absolute;
   left: 0;
-  color: #d00000;
+  color: #f30101;
   font-weight: bold;
 }
 

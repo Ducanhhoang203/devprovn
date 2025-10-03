@@ -16,7 +16,7 @@
 .price {
     font-size: 22px;         /* chữ to hơn */
     font-weight: bold;       /* in đậm */
-    color: #d00000;          /* màu đỏ nổi bật */
+    color: #f30101;          /* màu đỏ nổi bật */
     display: inline-block;
     margin-top: 8px;
 }
@@ -47,7 +47,7 @@
   left: 10px;
   z-index: 2;            /* cao hơn ảnh */
   padding: 5px 10px;
-  background: #d00000;   /* hoặc màu bạn muốn */
+  background: #f30101;   /* hoặc màu bạn muốn */
   color: #fff;
   border-radius: 4px;
   font-size: 14px;
@@ -104,14 +104,14 @@
     max-height: 2.8em;         /* = 2 dòng * line-height */
 }
 .red-btn {
-    background-color: #D00000 !important;
-    border-color: #D00000 !important;
+    background-color: #f30101 !important;
+    border-color: #f30101 !important;
     color: #fff !important;
 }
 
 .red-btn:hover {
-    background-color: #a00000 !important; /* đỏ đậm hơn khi hover */
-    border-color: #a00000 !important;
+    background-color: #f30101 !important; /* đỏ đậm hơn khi hover */
+    border-color: #f30101 !important;
     color: #fff !important;
 }
 

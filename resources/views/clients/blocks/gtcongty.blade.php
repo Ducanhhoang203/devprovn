@@ -59,12 +59,12 @@ body {
 }
 
 .about-tabs .nav-link.active {
-  background: #d00000;
+  background: #f30101;
   color: #fff;
 }
 
 .about-tabs .nav-link:hover {
-  background: #d00000;
+  background: #f30101;
   transform: translateX(8px);
   box-shadow: 0 6px 18px rgba(0,0,0,0.2);
   text-decoration: none;
@@ -84,7 +84,7 @@ body {
 .sec-title .sub-title {
     font-size: 15px;
     font-weight: 600;
-    color: #d00000;
+    color: #f30101;
     text-transform: uppercase;
     letter-spacing: 1px;
     margin-bottom: 10px;
@@ -101,7 +101,7 @@ body {
     display: block;
     width: 60px;
     height: 3px;
-    background: #d00000;
+    background: #f30101;
     margin-top: 8px;
     border-radius: 2px;
     transition: width 0.4s ease-in-out;
@@ -135,7 +135,7 @@ body {
 
 /* ================== CTA ================== */
 .rs-cta {
-    background: linear-gradient(135deg, #d00000, #d00000);
+    background: linear-gradient(135deg, #f30101, #f30101);
     color: #fff;
     border-radius: 15px;
     overflow: hidden;
@@ -162,14 +162,14 @@ body {
 }
 .rs-cta .video-wrap a:hover i {
     background: #fff;
-    color: #d00000;
+    color: #f30101;
 }
 .rs-cta .btn-part .readon2 {
     display: inline-block;
     padding: 12px 28px;
     border-radius: 30px;
     background: #fff;
-    color: #d00000;
+    color: #f30101;
     font-weight: 600;
     transition: all 0.4s ease;
 }
@@ -204,7 +204,7 @@ body {
 .rs-counter .counter-text .rs-count {
     font-size: 49px; /* nhỏ hơn mặc định */
     font-weight: 700;
-    color: #d00000; /* màu nổi bật */
+    color: #f30101; /* màu nổi bật */
     margin: 0;
 }
 

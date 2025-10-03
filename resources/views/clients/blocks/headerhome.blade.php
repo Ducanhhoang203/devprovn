@@ -63,8 +63,8 @@
     <style>
         /* Custom styles for the hero section */
        body{
-             --primary-color: #d00000; 
-    --secondary-color: #d00000;
+    --primary-color: #f30101; 
+    --secondary-color: #f30101;
     }
         .hero-area {
             height: 650px;

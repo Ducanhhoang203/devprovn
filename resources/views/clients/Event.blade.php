@@ -34,7 +34,7 @@
     display: inline-block;
     font-size: 0.8em;
     font-weight: 600;
-    color: #d00000;
+    color: #f30101;
     margin-bottom: 8px;
     text-transform: uppercase;
 }
@@ -54,7 +54,7 @@
 }
 
 .gallery-two-item h5 a:hover {
-    color: #d00000;
+    color: #f30101;
 }
 
 /* Responsive */

@@ -31,7 +31,7 @@
     font-weight: bold;
 }
 .badge.bgc-primary {
-    background-color: #D00000 !important;
+    background-color: #f30101 !important;
 }
 
 

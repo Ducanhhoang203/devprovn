@@ -85,7 +85,7 @@
     border-radius: 4px;
     font-size: 0.85em;
     font-family: 'Fira Code', monospace;
-    color: #d00000;
+    color: #f30101;
 }
 
 /* Code block */
@@ -102,14 +102,14 @@
 
 /* Links */
 .markdown-content a {
-    color: #d00000;
+    color: #f30101;
     text-decoration: none;
-    border-bottom: 1px dashed #d00000;
+    border-bottom: 1px dashed #f30101;
     transition: 0.2s ease;
 }
 .markdown-content a:hover {
-    color: #d00000;
-    border-bottom-color: #d00000;
+    color: #f30101;
+    border-bottom-color: #f30101;
 }
 
 /* Images */

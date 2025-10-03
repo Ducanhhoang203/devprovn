@@ -151,12 +151,12 @@
 .intro-info-tabs .nav-link {
     background-color: #fff;      /* nền trắng mặc định */
     color: #000;                 /* chữ đen mặc định */
-    border: 1px solid #d00000;   /* viền đỏ */
+    border: 1px solid #f30101;   /* viền đỏ */
     transition: all 0.3s ease;   /* hiệu ứng mượt */
 }
 
 .intro-info-tabs .nav-link:hover {
-    background-color: #d00000;   /* nền đỏ khi hover */
+    background-color: #f30101;   /* nền đỏ khi hover */
     color: #fff;                 /* chữ trắng khi hover */
 }
 
