@@ -103,17 +103,7 @@
     line-height: 1.4em;        /* chiều cao mỗi dòng */
     max-height: 2.8em;         /* = 2 dòng * line-height */
 }
-.red-btn {
-    background-color: #f30101 !important;
-    border-color: #f30101 !important;
-    color: #fff !important;
-}
 
-.red-btn:hover {
-    background-color: #f30101 !important; /* đỏ đậm hơn khi hover */
-    border-color: #f30101 !important;
-    color: #fff !important;
-}
 
 /* Đảm bảo phần chứa ảnh có khung cố định */
 .fixed-img {
@@ -298,9 +288,9 @@
                                 <ul class="blog-meta">
                                    
                                     <li>
-    <i class="far fa-money-bill"></i>
-    {{ number_format($new_pro->product_price, 0, ',', '.') }} VNĐ
-</li>
+                                <i class="far fa-money-bill"></i>
+                                {{ number_format($new_pro->product_price, 0, ',', '.') }} VNĐ
+                            </li>
                                 </ul>
                             </div>
                             <div class="image">
