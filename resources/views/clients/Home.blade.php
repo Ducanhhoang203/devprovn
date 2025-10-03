@@ -124,7 +124,20 @@
     border-radius: inherit; /* ăn theo border-radius của khung cha */
 
 }
+.blog-item .content {
+    text-align: center; /* căn giữa mọi thứ bên trong */
+    padding: 15px;
+}
 
+.blog-item .content .btn-dangky {
+    display: inline-block;
+    margin-top: 15px;
+    text-align: center;
+}
+.blog-item .content .btn-dangky span {
+    font-size: 16px;
+    font-weight: bold;
+}
 
 
 
@@ -296,7 +309,7 @@
                             <div class="image">
                                 <img src="{{URL::to('uploads/product/'.$new_pro->product_image)}}" alt="course">
                             </div>
-                            <a href="{{ URL::to('/lienhedevpro/#dangkykhoahoc') }}" class="theme-btn red-btn">
+                            <a href="{{ URL::to('/lienhedevpro/#dangkykhoahoc') }}" class="theme-btn red-btn btn-dangky">
                                 <span data-hover="Đăng ký ngay">Đăng ký ngay </span>
                                 <i class="fal fa-arrow-right"></i>
                             </a>
