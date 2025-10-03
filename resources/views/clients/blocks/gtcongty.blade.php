@@ -916,7 +916,7 @@ body {
           <!-- Bọc ảnh trong container -->
           <div class="image-container">
             <!-- Ảnh nền -->
-            <img src="assets/images/icon/history.png" alt="About Image" class="img-fluid">
+            <img src="assets/images/icon/history2.png" alt="About Image" class="img-fluid">
 
             <!-- Tabs (menu đè lên ảnh) -->
            <ul class="nav nav-tabs about-tabs" id="aboutTab" role="tablist">

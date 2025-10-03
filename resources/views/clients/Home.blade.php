@@ -132,10 +132,6 @@
 }
 
 
-
-
-
-
  </style>
         <!-- Destinations Area start -->
         <section class="destinations-area bgc-black pt-100 pb-70 rel z-1">
