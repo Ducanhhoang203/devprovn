@@ -124,33 +124,12 @@
     border-radius: inherit; /* ăn theo border-radius của khung cha */
 
 }
-/* đảm bảo nội dung căn giữa */
-.blog-item .content {
-  text-align: center;
+.blog-item .btn-dangky {
+    display: block;
+    margin: 15px auto 0; /* auto sẽ tự căn giữa trong thẻ cha */
+    width: fit-content;  /* để nút ôm gọn chữ, không full width */
+    text-align: center;
 }
-
-/* biến ul thành inline-block để nó được căn giữa bởi text-align */
-.blog-item .content .blog-meta {
-  list-style: none;
-  padding: 0;
-  margin: 10px auto 0; /* auto để căn giữa */
-  display: inline-block;
-}
-
-/* mỗi li hiển thị inline (nếu bạn có nhiều item) */
-.blog-item .content .blog-meta li {
-  display: inline-block;
-  float: none; /* buộc bỏ float nếu có */
-  margin: 0 6px;
-  vertical-align: middle;
-}
-
-/* căn icon với chữ */
-.blog-item .content .blog-meta li i {
-  margin-right: 6px;
-  vertical-align: middle;
-}
-
 
 
 
@@ -312,28 +291,24 @@
                  @foreach ($new as $key =>$new_pro)
                       <div class="col-xl-4 col-md-6">
                         <div class="blog-item" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
-                        <div class="image">
-                            <img src="{{ URL::to('uploads/product/'.$new_pro->product_image) }}" alt="course">
-                        </div>
-                        <div class="content">
-                            <a href="{{ URL::to('/courses/'.$new_pro->slug) }}" class="category">
-                                {{ $new_pro->product_name }}
-                            </a>
-                            <ul class="blog-meta">
-                                <li>
-                                    <i class="far fa-money-bill"></i>
-                                    {{ number_format($new_pro->product_price, 0, ',', '.') }} VNĐ
-                                </li>
-                            </ul>
-
-                            <!-- Nút đưa vào đây -->
+                            <div class="content">
+                                <a href="{{ URL::to('/courses/'.$new_pro->slug) }}" class="category">{{ $new_pro->product_name }}</a>
+                                <ul class="blog-meta">
+                                   
+                                    <li>
+                                <i class="far fa-money-bill"></i>
+                                {{ number_format($new_pro->product_price, 0, ',', '.') }} VNĐ
+                            </li>
+                                </ul>
+                            </div>
+                            <div class="image">
+                                <img src="{{URL::to('uploads/product/'.$new_pro->product_image)}}" alt="course">
+                            </div>
                             <a href="{{ URL::to('/lienhedevpro/#dangkykhoahoc') }}" class="theme-btn red-btn btn-dangky">
-                                <span data-hover="Đăng ký ngay">Đăng ký ngay</span>
+                                <span data-hover="Đăng ký ngay">Đăng ký ngay </span>
                                 <i class="fal fa-arrow-right"></i>
                             </a>
                         </div>
-</div>
-
                     </div>  
                  @endforeach
                 
