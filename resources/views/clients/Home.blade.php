@@ -314,5 +314,21 @@
         </section>
         <!-- Blog Area end -->
   
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const counters = document.querySelectorAll(".count-text");
 
+    counters.forEach(counter => {
+        let value = counter.getAttribute("data-stop");
+        // Kiểm tra nếu là số
+        if (!isNaN(value)) {
+            // Chuyển thành dạng có dấu phẩy ngăn cách hàng nghìn
+            let formatted = Number(value).toLocaleString('vi-VN');
+            counter.textContent = formatted;
+        } else {
+            counter.textContent = value; // nếu không phải số, hiển thị nguyên văn
+        }
+    });
+});
+</script>
         @include('clients.blocks.footerhome')
