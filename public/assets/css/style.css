@@ -4383,7 +4383,7 @@ h6, .h6, blockquote {
         font-size: 24px;
         font-weight: 500; }
     .destination-item .destination-footer .read-more {
-      color: white;
+      color: rgb(12, 12, 12);
       margin-bottom: 5px; }
   .destination-item:hover .image img {
     -webkit-transform: scale(1.15);
