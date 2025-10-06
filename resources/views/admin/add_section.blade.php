@@ -72,7 +72,7 @@
                         </div>
 
                         <div class="item form-group">
-                            <label class="col-form-label col-md-3 col-sm-3 label-align"> Số người chú ý <span class="required">*</span></label>
+                            <label class="col-form-label col-md-3 col-sm-3 label-align"> Số người tiếp cận<span class="required">*</span></label>
                             <div class="col-md-6 col-sm-6">
                                 <input type="number" name="popular_destinations" class="form-control" required value="{{ old('popular_destinations') }}">
                                 @error('popular_destinations')
