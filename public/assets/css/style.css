@@ -8751,7 +8751,7 @@ margin-left: 20%;
 .text-white .breadcrumb .breadcrumb-item {
   color: rgb(5, 5, 5); }
   .text-white .breadcrumb .breadcrumb-item + .breadcrumb-item:before {
-    color: rgb(2, 2, 2); }
+    color: rgb(248, 244, 244); }
 
 @media only screen and (max-width: 991px) {
   .banner-and-search {
