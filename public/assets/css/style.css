@@ -135,7 +135,7 @@ textarea,
   width: 100%;
   height: auto;
   font-weight: 400;
-  border-radius: 0;
+  border-radius: 20px;
   font-size: 16px;
   padding: 15px 30px;
   background-color: #fff;
@@ -8021,7 +8021,7 @@ blockquote {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
-  background: #fff;
+  background: #9f9999;
   position: relative;
   border-radius: 35px; }
   .newsletter-form input {
