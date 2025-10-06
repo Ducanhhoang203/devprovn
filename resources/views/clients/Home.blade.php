@@ -193,13 +193,28 @@
                             <div class="row">
                                 <div class="col-6">
                                     <div class="counter-item counter-text-wrap">
-                                        <span class="count-text K-plus" data-speed="3000" data-stop="{{ $about1->popular_destinations ??'chưa có mô tả'}}">0</span>
+       <span class="count-text M-plus"
+      data-speed="3000"
+   >
+    {{ number_format($about1->satisfied_clients ?? 0, 0, ',', '.') }}
+</span>
+
+
                                         <span class="counter-title">Tham gia học</span>
                                     </div>
                                 </div>
                                 <div class="col-6">
                                     <div class="counter-item counter-text-wrap">
-                                        <span class="count-text M-plus" data-speed="3000" data-stop="{{ $about1->satisfied_clients??'' }}">0</span>
+
+                                        
+                             <span class="count-text K-plus" 
+                                       
+      data-speed="3000" 
+      data-stop="{{ number_format($about1->popular_destinations ?? 0, 0, ',', '.') }}">
+      {{ number_format($about1->popular_destinations ?? 0, 0, ',', '.') }}
+</span>
+
+
                                         <span class="counter-title">Số người quan tâm</span>
                                     </div>
                                 </div>
@@ -313,22 +328,8 @@
             </div>
         </section>
         <!-- Blog Area end -->
-  
-<script>
-document.addEventListener("DOMContentLoaded", function() {
-    const counters = document.querySelectorAll(".count-text");
 
-    counters.forEach(counter => {
-        let value = counter.getAttribute("data-stop");
-        // Kiểm tra nếu là số
-        if (!isNaN(value)) {
-            // Chuyển thành dạng có dấu phẩy ngăn cách hàng nghìn
-            let formatted = Number(value).toLocaleString('vi-VN');
-            counter.textContent = formatted;
-        } else {
-            counter.textContent = value; // nếu không phải số, hiển thị nguyên văn
-        }
-    });
-});
-</script>
+
+
+
         @include('clients.blocks.footerhome')
