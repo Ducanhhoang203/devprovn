@@ -119,7 +119,7 @@
 
                 <!-- Newsletter -->
               <div class="col-xl-5 col-lg-6" data-aos="fade-up" data-aos-delay="50" data-aos-duration="1500">
-                    <div class="section-title counter-text-wrap">
+                    <div class="section-title counter-text-wrap text-center">
                        Nhận Tư Vấn !
                     </div>
                     <form id="newsletter-form" class="newsletter-form mb-30">
