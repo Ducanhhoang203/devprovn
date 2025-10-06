@@ -23,7 +23,7 @@
   max-height: 3em;              /* = line-height x số dòng */
 }
   .gallery-two-item .content h5 {
-      font-size: 15px; } 
+      font-size: 18px; } 
 
 
 
