@@ -193,7 +193,7 @@
                             <div class="row">
                                 <div class="col-6">
                                     <div class="counter-item counter-text-wrap">
-       <span class="count-text M-plus"
+       <span class="count-text k-plus"
       data-speed="3000"
    >
     {{ number_format($about1->satisfied_clients ?? 0, 0, ',', '.') }}
@@ -207,7 +207,7 @@
                                     <div class="counter-item counter-text-wrap">
 
                                         
-                             <span class="count-text K-plus" 
+                             <span class="count-text m-plus" 
                                        
       data-speed="3000" 
       data-stop="{{ number_format($about1->popular_destinations ?? 0, 0, ',', '.') }}">
