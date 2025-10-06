@@ -164,9 +164,9 @@ h2{
                           <div class="logo-outer">
                             <a href="{{ URL::to('/') }}">
         @if($footer_info2 && $footer_info2->logo_path)
-              <div class="logo"><img src="{{ asset('assets/images/logos/edu5.png') }}" alt="Logo" title="Logo" ></div>
+              <div class="logo"><img src="{{ asset('assets/images/logos/edu5.png') }}" alt="Logo devpro" title="Logo" ></div>
         @else
-            <img src="{{ URL::to('uploads/footer/default-logo.png') }}" alt="Logo" title="Logo">
+            <img src="{{ URL::to('uploads/footer/default-logo.png') }}" alt="Logo" title="Logo devpro">
         @endif
     </a>
                         </div>
@@ -178,9 +178,9 @@ h2{
         <div class="mobile-logo">
             <a href="{{ URL::to('/') }}">
                 @if($footer_info2 && $footer_info2->logo_path)
-                    <img src="{{ asset('assets/images/logos/edu5.png') }}" alt="Logo" title="Logo">
+                    <img src="{{ asset('assets/images/logos/edu5.png') }}" alt="Logo devpro" title="Logo">
                 @else
-                    <img src="{{ URL::to('uploads/footer/default-logo.png') }}" alt="Logo" title="Logo">
+                    <img src="{{ URL::to('uploads/footer/default-logo.png') }}" alt="Logo devpro" title="Logo">
                 @endif
             </a>
         </div>

@@ -75,7 +75,7 @@
             @foreach ($instructors as $gv)
             <div class="col-xl-3 col-lg-4 col-sm-6">
                 <div class="team-item hover-content" data-aos="fade-up" data-aos-delay="50" data-aos-duration="1500" data-aos-offset="50">
-                    <img src="{{ asset('uploads/instructors/'.$gv->instructors_image) }}" alt="giangvien">
+                    <img src="{{ asset('uploads/instructors/'.$gv->instructors_image) }}" alt="giangvien devpro">
                     <div class="content">
                         <h6>{{ $gv->instructors_name }}</h6>
                         <span class="designation">{{ $gv->instructors_bio }}</span>
@@ -115,7 +115,7 @@
         </div>
     </div>
     <div class="shape">
-        <img src="assets/images/video/shape1.png" alt="shape">
+        <img src="assets/images/video/shape1.png" alt="shape Devpro">
     </div>
 </section>
 <!-- Features Area End -->
@@ -124,7 +124,7 @@
 <div class="video-area pt-25 rel z-1">
     <div class="container">
         <div class="video-wrap" data-aos="zoom-in" data-aos-duration="1500" data-aos-offset="50">
-            <img src="assets/images/icon/gioi-thieu-congty.png" alt="Video">
+            <img src="assets/images/icon/gioi-thieu-congty.png" alt="Video Devpro">
             <a href="https://www.youtube.com/watch?v=ftiHWJI-gmo" class="video-play popup-youtube mfp-iframe">
                 <i class="fas fa-play"></i>
             </a>
@@ -132,7 +132,7 @@
     </div>
     <div class="for-bg bgc-black">
         <div class="shape">
-            <img src="assets/images/video/shape2.png" alt="shape">
+            <img src="assets/images/video/shape2.png" alt="shape Devpro">
         </div>
     </div>
 </div>

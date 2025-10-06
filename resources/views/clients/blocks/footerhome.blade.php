@@ -320,7 +320,7 @@ $(document).ready(function() {
 
   <a href="https://www.facebook.com/messages/t/1024334354261395" target="_blank">
     <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" 
-         alt="Facebook" 
+         alt="Facebook devpro" 
          style="width:50px;height:50px;position:fixed;bottom:120px;right:60px;z-index:1000;">
   </a>
 

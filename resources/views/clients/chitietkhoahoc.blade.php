@@ -319,7 +319,7 @@
          <div class="video-column col-lg-4">
     <div class="inner-column">
         <div class="intro-video media-icon orange-color2">
-            <img src="{{ asset('uploads/instructors/' . ($instructors3->instructors_image ?? 'default.png')) }}" alt="Video Giới thiệu">
+            <img src="{{ asset('uploads/instructors/' . ($instructors3->instructors_image ?? 'default.png')) }}" alt="Video Giới thiệu devpro">
             
             <a href="https://www.youtube.com/watch?v=n-etlfVH8NE" 
                class="mfp-iframe video-play video-center" 

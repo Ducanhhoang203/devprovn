@@ -89,7 +89,7 @@
                     <div class="col-lg-4 col-sm-6">
                         <div class="gallery-two-item" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
                             <div class="image">
-                                <img src="{{ $eva->image }}" alt="Gallery">
+                                <img src="{{ $eva->image }}" alt="Event Devpro">
                              
                             </div>
                             <div class="content">

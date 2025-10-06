@@ -41,7 +41,7 @@
                         <div class="col-lg-4 col-sm-6">
                         <div class="gallery-two-item" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50" data-aos-delay="100">
                             <div class="image">
-                              <img src="{{ asset('uploads/posts/' . $baiviet->Baiviet_image_main) }}" alt="Gallery">
+                              <img src="{{ asset('uploads/posts/' . $baiviet->Baiviet_image_main) }}" alt="bài viết devpro">
                                 <a href="{{ URL::to('/baiviet/'.$baiviet->Baiviet_slug ) }}" class="link"><i class="fal fa-arrow-right"></i></a>
                             </div>
                             <div class="content">

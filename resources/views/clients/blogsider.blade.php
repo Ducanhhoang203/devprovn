@@ -168,7 +168,7 @@
    
 
     <div class="image mt-40 mb-30">
-        <img src="{{ asset('/uploads/posts/' . $baiviet->Baiviet_image_main) }}" alt="Blog Details">
+        <img src="{{ asset('/uploads/posts/' . $baiviet->Baiviet_image_main) }}" alt="Blog Devpro">
     </div>
 
     <h5>{{ $baiviet->Baiviet_author }}</h5>
@@ -178,12 +178,12 @@
     <div class="row mb-10">
         <div class="col-sm-6">
             <div class="image mb-30">
-                <img src="{{ asset('/uploads/posts/' . $baiviet->Baiviet_image_extra1) }}" alt="Blog">
+                <img src="{{ asset('/uploads/posts/' . $baiviet->Baiviet_image_extra1) }}" alt="Blog Devpro">
             </div>
         </div>
         <div class="col-sm-6">
             <div class="image mb-30">
-                <img src="{{ asset('/uploads/posts/' . $baiviet->Baiviet_image_extra2) }}" alt="Blog">
+                <img src="{{ asset('/uploads/posts/' . $baiviet->Baiviet_image_extra2) }}" alt="Blog Devpro">
             </div>
         </div>
     </div>
@@ -215,7 +215,7 @@
                             @foreach ($product as $sanpham)
                                 <li>
                                     <div class="image">
-                                        <img src="{{ asset('uploads/product/' . $sanpham->product_image) }}" alt="News">
+                                        <img src="{{ asset('uploads/product/' . $sanpham->product_image) }}" alt="News Devpro">
                                     </div>
                                     <div class="content">
                                         <h6>

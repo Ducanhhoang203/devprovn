@@ -182,9 +182,9 @@
                             <div class="section-title mb-25" style="margin-top: 5%;">
                           <a href="{{ URL::to('/') }}">
         @if($footer_info2 && $footer_info2->logo_path)
-              <div class="logo"><img src="{{ asset('assets/images/logos/edu5.png') }}" alt="Logo" title="Logo" ></div>
+              <div class="logo"><img src="{{ asset('assets/images/logos/edu5.png') }}" alt="Logo Devpro" title="Logo" ></div>
         @else
-            <img src="{{ URL::to('uploads/footer/default-logo.png') }}" alt="Logo" title="Logo">
+            <img src="{{ URL::to('uploads/footer/default-logo.png') }}" alt="Logo Devpro" title="Logo">
         @endif
     </a>
 
@@ -236,13 +236,13 @@
                         @if(is_array($shapes))
                             @foreach($shapes as $shape)
                                 <div class="shape">
-                                    <img src="{{ asset(  $shape) }}" alt="Shape">
+                                    <img src="{{ asset(  $shape) }}" alt="icon devpro">
                                 </div>
                             @endforeach
                         @endif
                     @endforeach
                                                      
-                           <img src="{{ URL::to('uploads/about/'.$about1?->image_main ?? '') }}" alt="About">
+                           <img src="{{ URL::to('uploads/about/'.$about1?->image_main ?? '') }}" alt="About chính Devpro" ">
 
                         </div>
                     </div>
@@ -271,7 +271,7 @@
                                 <div class="destination-item style-two" data-aos="flip-up" data-aos-duration="1500" data-aos-offset="50">
                                     <div class="image fixed-img">
                                         <a href="#" class="heart"><i class="fas fa-heart"></i></a>
-                                        <img src="{{ asset('uploads/posts/' . $bv->Baiviet_image_main) }}" alt="Destination">
+                                        <img src="{{ asset('uploads/posts/' . $bv->Baiviet_image_main) }}" alt="Bài viết tại Devpro">
                                     </div>
                                     <div class="content">
                                     <h6 class="title-limit"><a href="{{ URL::to('/baiviet/'.$bv->Baiviet_slug ) }}">{{ $bv->Baiviet_title }}</a></h6>
@@ -314,7 +314,7 @@
                                 </ul>
                             </div>
                             <div class="image">
-                                <img src="{{URL::to('uploads/product/'.$new_pro->product_image)}}" alt="course">
+                                <img src="{{URL::to('uploads/product/'.$new_pro->product_image)}}" alt="Khóa học mới tại Devpro">
                             </div>
                             <a href="{{ URL::to('/lienhedevpro/#dangkykhoahoc') }}" class="theme-btn red-btn btn-dangky">
                                 <span data-hover="Đăng ký ngay">Đăng ký ngay </span>

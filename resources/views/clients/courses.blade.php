@@ -48,7 +48,7 @@
                         <div class="destination-item tour-grid style-three bgc-lighter" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="100" data-aos-offset="50">
                             <div class="image">
                                 <span class="badge bgc-primary">{{ $pro->brand_name }}</span>        
-                            <a href="{{ url('/courses/'.$pro->slug) }}">    <img src="{{ asset('uploads/product/' . $pro->product_image)}}" alt="course list"></a>
+                            <a href="{{ url('/courses/'.$pro->slug) }}">    <img src="{{ asset('uploads/product/' . $pro->product_image)}}" alt="Khóa học devpro"></a>
                             </div>
                             <div class="content">
                                 <div class="destination-header">

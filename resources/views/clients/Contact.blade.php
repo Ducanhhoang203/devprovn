@@ -75,22 +75,22 @@
                 <div class="contact-images-part" data-aos="fade-right" data-aos-duration="1500" data-aos-offset="50">
                     <div class="row g-2">
                         <div class="col-12">
-                            <img src="{{ URL::to('uploads/product/'.$product->product_image) }}" class="img-fluid rounded" alt="Contact">
+                            <img src="{{ URL::to('uploads/product/'.$product->product_image) }}" class="img-fluid rounded" alt="Contact Devpro">
                         </div>
                         <div class="col-6">
                             @if($event && $event->image)
-                    <img src="{{ asset($event->image) }}" class="img-fluid rounded" alt="Event">
+                    <img src="{{ asset($event->image) }}" class="img-fluid rounded" alt="Event devpro">
                 @else
-                    <img src="{{ asset('') }}" class="img-fluid rounded" alt="Event">
+                    <img src="{{ asset('') }}" class="img-fluid rounded" alt="Event devpro">
                 @endif
 
                         </div>
                         <div class="col-6">
-                            <img src="{{ URL::to('uploads/instructors/'.$instructors->instructors_image) }}" class="img-fluid rounded" alt="Instructor">
+                            <img src="{{ URL::to('uploads/instructors/'.$instructors->instructors_image) }}" class="img-fluid rounded" alt="giáo viên devpro">
                         </div>
                     </div>
                     <div class="circle-logo mt-3 text-center">
-                        <img src="/assets/images/logos/favicon1.png" alt="Logo" class="mb-2">
+                        <img src="/assets/images/logos/favicon1.png" alt="Logo devpro" class="mb-2">
                         <span class="title h2 d-block">DevPro</span>
                     </div>
                 </div>

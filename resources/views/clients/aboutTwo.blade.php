@@ -131,7 +131,7 @@
                             <div class="image">
                                    <span class="badge bgc-pink">{{ $cla->catgory_name }}</span>
                              
-                                <img src="{{ asset('uploads/classes/' . $cla->class_image) }}" alt="course List">
+                                <img src="{{ asset('uploads/classes/' . $cla->class_image) }}" alt="Class Devpro">
                             </div>
                             <div class="content">
                                 <div class="destination-header">
