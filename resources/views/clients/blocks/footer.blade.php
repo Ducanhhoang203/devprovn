@@ -31,6 +31,10 @@
         height: 150px;       /* map thấp hơn trên điện thoại */
     }
 }
+.list-style-one {
+    color: #000; /* Màu đen */
+}
+
 
   </style>
   <!-- footer area start -->

@@ -894,7 +894,7 @@ a.theme-btn {
     top: 0;
     left: 0;
     opacity: 0.95;
-    background-color: #1D231F; }
+    background-color: var(--lighter-color); }
 
 /* Backgruond Size */
 .bgs-cover {
@@ -4296,9 +4296,9 @@ h6, .h6, blockquote {
   z-index: 1; /* thấp hơn badge */
 }
 .destination-item {
-  color: #92A498;
+  color: black;
   margin-bottom: 30px;
-  background: #232C26;
+  background: var(--lighter-color);
   border-radius: 10px;
   border: 1px solid rgba(255, 255, 255, 0.1); }
   .destination-item .image {
@@ -4390,7 +4390,7 @@ h6, .h6, blockquote {
     -ms-transform: scale(1.15);
     transform: scale(1.15); }
   .destination-item.style-two {
-    background: white;
+    background:#F9F9F7;
     text-align: center;
     margin-bottom: 10px;
     border: 1px solid var(--border-color); }
@@ -7969,11 +7969,11 @@ blockquote {
 /*******************************************************/
 .main-footer {
   background-image: url(assets/images/backgrounds/footer-two.jpg);
-  color: #d6dfd9; }
+  color: #050505; }
   .main-footer a {
-    color: #B6CABC; }
+    color: #050505; }
     .main-footer a:hover {
-      color: white;
+      color: rgb(7, 7, 7);
       text-decoration: underline; }
 
 .footer-widget {
@@ -7982,7 +7982,7 @@ blockquote {
 .footer-title {
   margin-bottom: 24px; }
   .footer-title h5 {
-    color: white;
+    color: rgb(8, 8, 8);
     font-size: 22px;
     text-transform: capitalize; }
 
@@ -8014,7 +8014,7 @@ blockquote {
       height: 100%;
       background:#d00000 } }
   .footer-top .section-title h2 {
-    color: rgb(243, 238, 238); }
+    color: rgb(3, 3, 3); }
 
 .newsletter-form {
   padding: 10px;

@@ -44,9 +44,9 @@
 /* Section title chung */
 .section-title.counter-text-wrap {
     font-size: 28px;       /* kích thước chữ desktop */
-    font-weight: 700;      /* in đậm */
+     /* in đậm */
     line-height: 1.3;      /* khoảng cách dòng */
-    color: #fff;           /* màu chữ */
+    color: #030303;           /* màu chữ */
     margin-bottom: 20px;   /* khoảng cách dưới */
     text-align: left;      /* căn trái */
 }
@@ -74,13 +74,17 @@
 #newsletter-form .theme-btn {
     background-color: #f30101 !important;   /* đỏ */
     border-color: #f30101 !important;
-    color: #fff !important;
+    color: #000000 !important;
 }
 
 #newsletter-form .theme-btn:hover {
     background-color: #f30101 !important;   /* đỏ đậm hơn khi hover */
     border-color: #f30101 !important;
 }
+.list-style-one {
+    color: #000; /* Màu đen */
+}
+
 
 
 </style>
