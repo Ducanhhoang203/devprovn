@@ -125,8 +125,8 @@
                     <form id="newsletter-form" class="newsletter-form mb-30">
                         @csrf
                         <input id="news-phone" name="phone" type="text" placeholder="Nhập SĐT" required>
-                        <button type="submit" class="theme-btn bgc-secondary style-two">
-                            <span data-hover="Gửi" style="margin-left: 4px">Gửi</span>
+                        <button type="submit" class="theme-btn bgc-secondary style-two" style="margin-left: 4px">
+                            <span data-hover="Gửi">Gửi</span>
                             <i class="fal fa-arrow-right"></i>
                         </button>
                     </form>
