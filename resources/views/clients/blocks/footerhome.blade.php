@@ -120,7 +120,7 @@
                 <!-- Newsletter -->
               <div class="col-xl-5 col-lg-6" data-aos="fade-up" data-aos-delay="50" data-aos-duration="1500">
                     <div class="section-title counter-text-wrap">
-                       Nhập SĐT để nhận hỗ trợ nhanh nhất
+                       Nhận Tư Vấn !
                     </div>
                     <form id="newsletter-form" class="newsletter-form mb-30">
                         @csrf

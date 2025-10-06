@@ -4354,7 +4354,7 @@ h6, .h6, blockquote {
       .destination-item .content h5 {
         font-size: 22px; } }
     .destination-item .content h5 a {
-      color: white; }
+      color: rgb(1, 1, 1); }
       .destination-item .content h5 a:hover {
         text-decoration: underline; }
   .destination-item .destination-footer {

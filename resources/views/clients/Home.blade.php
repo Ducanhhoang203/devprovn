@@ -150,7 +150,7 @@
                             <div class="image">
                                   <span class="badge bgc-primary" >{{ $pro->brand_name }}</span>
                                 <a href="#" class="heart"><i class="fas fa-heart"></i></a>
-                                <img src="{{ asset('uploads/product/' . $pro->product_image)}}" alt="Destination">
+                                <img src="{{ asset('uploads/product/' . $pro->product_image)}}" alt="bai viet tai Devpro">
                             </div>
                              <div class="content">
 
