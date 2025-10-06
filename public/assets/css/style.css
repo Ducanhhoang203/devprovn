@@ -8426,7 +8426,7 @@ blockquote {
 
 /* Tiêu đề chương */
 .card-header {
-  background-color: #fff3e6;
+  background-color: #F9F9F7;
   padding: 15px 20px;
   border-bottom: 1px solid #ffd9b3;
 }
@@ -8524,7 +8524,7 @@ blockquote {
 /* Box mỗi đánh giá */
 .cource-review-box {
   background-color: #fffdfc;
-  border: 1px solid #ffe0cc;
+  border: 1px solid #bab9b9;
   border-radius: 12px;
   padding: 20px 25px;
   margin-bottom: 20px;
@@ -8533,7 +8533,7 @@ blockquote {
 }
 
 .cource-review-box:hover {
-  background-color: #fff7f2;
+  background-color: #b2b2b2;
   transform: translateY(-2px);
   box-shadow: 0 4px 16px rgba(255, 107, 0, 0.1);
 }

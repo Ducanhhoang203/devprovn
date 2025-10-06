@@ -142,7 +142,7 @@
     .course-overview .inner-box {
         font-size: 15px;
     }
-    .course-overview .inner-box h1 { font-size: 22px; }
+    .course-overview .inner-box h1 { font-size: 30px; }
     .course-overview .inner-box h2 { font-size: 20px; }
     .course-overview .inner-box h3 { font-size: 18px; }
 }

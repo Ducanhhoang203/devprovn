@@ -298,7 +298,7 @@ body {
 
 /* ================== TEAM ================== */
 #rs-team {
-    background: #fff7f2;
+    background: #F9F9F7;
 }
 .team-item {
     position: relative;
