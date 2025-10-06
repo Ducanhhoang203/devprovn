@@ -180,11 +180,13 @@
                     <div class="col-xl-5 col-lg-6">
                         <div class="about-us-content rmb-55" data-aos="fade-left" data-aos-duration="1500" data-aos-offset="50">
                             <div class="section-title mb-25" style="margin-top: 5%;">
-                               @if($about1 && $about1->title)
-                                                    <h2>{{ $about1->title }}</h2>
-                                                @else
-                                                    <h2>Chưa có tiêu đề</h2>
-                                                @endif
+                          <a href="{{ URL::to('/') }}">
+        @if($footer_info2 && $footer_info2->logo_path)
+              <div class="logo"><img src="{{ asset('assets/images/logos/edu5.png') }}" alt="Logo" title="Logo" ></div>
+        @else
+            <img src="{{ URL::to('uploads/footer/default-logo.png') }}" alt="Logo" title="Logo">
+        @endif
+    </a>
 
                             </div>
                            <p>{{ $about1?->description ?? 'Chưa có nội dung' }}</p>
@@ -193,10 +195,9 @@
                             <div class="row">
                                 <div class="col-6">
                                     <div class="counter-item counter-text-wrap">
-       <span class="count-text k-plus"
-      data-speed="3000"
-   >
-    {{ number_format($about1->satisfied_clients ?? 0, 0, ',', '.') }}
+       <span class="count-text "
+      data-speed="3000">
+      {{ number_format($about1->satisfied_clients ?? 0, 0, ',', '.') }}K+
 </span>
 
 
@@ -207,11 +208,11 @@
                                     <div class="counter-item counter-text-wrap">
 
                                         
-                             <span class="count-text m-plus" 
+                             <span class="count-text" 
                                        
       data-speed="3000" 
-      data-stop="{{ number_format($about1->popular_destinations ?? 0, 0, ',', '.') }}">
-      {{ number_format($about1->popular_destinations ?? 0, 0, ',', '.') }}
+   >
+      {{ number_format($about1->popular_destinations ?? 0, 0, ',', '.') }}M+
 </span>
 
 
