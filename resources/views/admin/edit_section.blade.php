@@ -73,7 +73,7 @@
 
                         <!-- Popular Destinations -->
                         <div class="item form-group">
-                            <label class="col-form-label col-md-3 col-sm-3 label-align">Số người tham gia <span class="required">*</span></label>
+                            <label class="col-form-label col-md-3 col-sm-3 label-align">Số theo dõi<span class="required">*</span></label>
                             <div class="col-md-6 col-sm-6 ">
                                 <input type="number" name="popular_destinations" required class="form-control" value="{{ old('popular_destinations', $section->popular_destinations) }}">
                                 @error('popular_destinations')
@@ -84,7 +84,7 @@
 
                         <!-- Satisfied Clients -->
                         <div class="item form-group">
-                            <label class="col-form-label col-md-3 col-sm-3 label-align">Số người theo học <span class="required">*</span></label>
+                            <label class="col-form-label col-md-3 col-sm-3 label-align">Số người tham gia học <span class="required">*</span></label>
                             <div class="col-md-6 col-sm-6 ">
                                 <input type="number" name="satisfied_clients" required class="form-control" value="{{ old('satisfied_clients', $section->satisfied_clients) }}">
                                 @error('satisfied_clients')
