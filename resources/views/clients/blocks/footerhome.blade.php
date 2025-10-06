@@ -126,7 +126,7 @@
                         @csrf
                         <input id="news-phone" name="phone" type="text" placeholder="Nhập SĐT" required>
                         <button type="submit" class="theme-btn bgc-secondary style-two">
-                            <span data-hover="Gửi">Gửi</span>
+                            <span data-hover="Gửi" style="margin-left: 4px">Gửi</span>
                             <i class="fal fa-arrow-right"></i>
                         </button>
                     </form>
