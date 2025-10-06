@@ -268,7 +268,7 @@ h2{
                     <nav aria-label="breadcrumb">
                         <ol class="breadcrumb justify-content-center mb-20" data-aos="fade-right" data-aos-delay="200" data-aos-duration="1500" data-aos-offset="50">
                             <li class="breadcrumb-item"><a style="color: aliceblue" href="{{ URL::to('/') }}">Home</a></li>
-                            <li class="breadcrumb-item active" style="color: aliceblue">{{ $title }}</li>
+                            <li class="breadcrumb-item active" style="color: aliceblue"> {{ $title }}</li>
                         </ol>
                     </nav>
                 </div>
