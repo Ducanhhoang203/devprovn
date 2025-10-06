@@ -72,7 +72,7 @@
                         </div>
 
                         <div class="item form-group">
-                            <label class="col-form-label col-md-3 col-sm-3 label-align">Số người tham gia <span class="required">*</span></label>
+                            <label class="col-form-label col-md-3 col-sm-3 label-align"> Số người chú ý <span class="required">*</span></label>
                             <div class="col-md-6 col-sm-6">
                                 <input type="number" name="popular_destinations" class="form-control" required value="{{ old('popular_destinations') }}">
                                 @error('popular_destinations')
@@ -82,7 +82,7 @@
                         </div>
 
                         <div class="item form-group">
-                            <label class="col-form-label col-md-3 col-sm-3 label-align">Số người theo học <span class="required">*</span></label>
+                            <label class="col-form-label col-md-3 col-sm-3 label-align">Số người tham gia<span class="required">*</span></label>
                             <div class="col-md-6 col-sm-6">
                                 <input type="number" name="satisfied_clients" class="form-control" required value="{{ old('satisfied_clients') }}">
                                 @error('satisfied_clients')
