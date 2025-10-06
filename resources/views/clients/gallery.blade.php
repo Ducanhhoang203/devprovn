@@ -22,6 +22,8 @@
   line-height: 1.5em;
   max-height: 3em;              /* = line-height x số dòng */
 }
+  .gallery-two-item .content h5 {
+      font-size: 15px; } 
 
 
 

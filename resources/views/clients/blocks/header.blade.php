@@ -81,8 +81,7 @@
   .main-menu .navigation > li {
     border-bottom: 1px solid #eee;
   }
-  .gallery-two-item .content h5 {
-      font-size: 15px; } }
+
 
   .main-menu .navigation > li:last-child {
     border-bottom: none;
