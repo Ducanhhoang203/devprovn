@@ -58,7 +58,7 @@
                   
                     <div class="footer-widget footer-links ms-sm-5">
                         <div class="footer-title">
-                            <h5>Khóa Học mới</h5>
+                            <h5>Khóa Học Mới</h5>
                         </div>
                        <ul class="list-style-three">
                             @foreach ($product_ft as $key =>$pro)
