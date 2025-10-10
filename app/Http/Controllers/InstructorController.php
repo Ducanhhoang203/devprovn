@@ -48,7 +48,7 @@ class InstructorController extends Controller
     public function all_instructors()
     {
         $all_instructors = DB::table('tbl_instructors')
-            ->join('tbl_product', 'tbl_instructors.product_id', '=', 'tbl_product.product_id')
+            ->leftJoin('tbl_product', 'tbl_instructors.product_id', '=', 'tbl_product.product_id')
             ->orderBy('tbl_instructors.instructors_id', 'desc')
           ->paginate(6);
 
