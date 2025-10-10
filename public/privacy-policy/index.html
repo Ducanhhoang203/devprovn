@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevPro Việt Nam</title>
+</head>
+<style type="text/css">
+    body{
+        margin: 0;
+        padding: 0;
+        font-family: Arial;
+        background-color: #f7f4ef;
+    }
+    .all{
+        width: 100%;
+        color: black;
+    }
+    .top{
+        width: 100%;
+        height: 77px;
+        box-shadow: 0 10px 5px #c0bdbd;
+        z-index: 999;
+        background-color: #fff;
+    }
+    .top .img{
+        width: 65%;
+        float: left;
+        padding-left: 100px;
+    }
+    .top .img img{
+        height: 72px;
+    }
+    .top ul{
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        padding-left: 25px;
+        height: 77px;
+    }
+    .top ul li{
+        display: inline-block;
+        line-height: 68px;
+        padding: 5px 15px;
+    }
+    .top ul li a{
+        text-decoration: none;
+        cursor: pointer;
+        color: #464646;
+        font-weight: 700;
+    }
+    .top ul li:first-child a{
+        color: #ff6a00;
+    }
+    .top ul li:first-child a::after{
+        content: "";
+        height: 3px;
+        background-color: #ff6a00;
+        position: absolute;
+        bottom: 0;
+        left: 20%;
+        right: 20%;
+    }
+    .top ul li a:hover{
+        color: #ff6a00;
+    }
+    .top ul li a:hover::before{
+        background-color: #ff6a00;
+    }
+    .top ul li a{
+        padding-bottom: 5px;
+        position: relative;
+    }
+    .top ul li a::before{
+        pointer-events: none;
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 20%;
+        right: 20%;
+        height: 3px;
+        -webkit-border-radius: 999em;
+        border-radius: 999em;
+        background-color: transparent;
+    }
+    .contentVN{
+        display: none;
+        margin: 45px 85px;
+        z-index: 998;
+    }
+    .contentVN h2{
+        color: #ff6a00;
+        position: relative;
+        padding-bottom: 7px;
+    }
+    .contentVN h2::after{
+        content: "";
+        width: 7.5%;
+        height: 3px;
+        background-color: #ff6a00;
+        position: absolute;
+        bottom: 0;
+        left: 0;
+    }
+    .contentEN{
+        margin: 45px 85px;
+        z-index: 998;
+    }
+    .contentEN h2{
+        color: #ff6a00;
+        position: relative;
+        padding-bottom: 7px;
+    }
+    .contentEN h2::after{
+        content: "";
+        width: 7.5%;
+        height: 3px;
+        background-color: #ff6a00;
+        position: absolute;
+        bottom: 0;
+        left: 0;
+    }
+    .text1{
+        margin: 15px 0;
+    }
+    .bold{
+        font-weight: bold;
+    }
+    .text1 p{
+        color: #595554;
+        margin-left: 15px;
+        line-height: 20px;
+    }
+    .bottom{
+        width: 100%;
+        background-color: #464646;
+        color: #fff;
+        padding: 20px 15px;
+        height: 140px;
+    }
+    .bottomL{
+        width: 50%;
+        text-align: center;
+        float: left;
+    }
+    .bottomL img{
+        height: 80px;
+    }
+    .bottomR{
+        width: 50%;
+        float: left;
+    }
+    .bottomR ul{
+        list-style-type: none;
+    }
+    .bottomR ul li{
+        line-height: 28px;
+    }
+    .select{
+        line-height: 74px;
+    }
+    .VN{
+        border: none;
+        background: none;
+        font-weight: bold;
+        cursor: pointer;
+    }
+    .EN{
+        font-weight: bold;
+        cursor: pointer;
+        border: 1px solid gray !important;
+        border-radius: 3px;
+        background: #ff6a00 !important;
+        color: #fff;
+    }
+    .button{
+        border: 1px solid gray !important;
+        border-radius: 3px;
+        background: #ff6a00 !important;
+        color: #fff;
+    }
+    .none{
+        border: none !important;
+        background: none !important;
+        color: #000;
+    }
+</style>
+<body>
+    <div class="all">
+        <div class="top">
+            <div class="img">
+                <img src="https://www.devpro.edu.vn/uploads/settings/1535530628.png" alt="Devpro Việt Nam">
+            </div>
+            <div class="select">
+                <input type="button" class="EN" value="English">&nbsp;|&nbsp;
+                <input type="button" class="VN" value="Tiếng việt">
+            </div>
+        </div>
+        <div id="VN" class="contentVN">
+            <h2>Chính sách bảo mật</h2>
+            <div class="text">
+                <div class="text1">
+                    <span class="bold">1.Tổng hợp</span>
+                    <p>Để cung cấp nhiều dịch vụ tốt hơn và giúp bạn trải nghiệm các tính năng đầy đủ của các ứng dụng của chúng tôi, chúng tôi cần thu thập một số thông tin về bạn. Chính sách bảo mật này được sử dụng để giải thích cách chúng tôi thu thập, sử dụng và chia sẻ thông tin cá nhân của bạn. Tùy thuộc vào dịch vụ bạn sử dụng và truy cập, bạn đồng ý với các điều khoản của Chính sách bảo mật của chúng tôi.</p>
+                </div>
+                <div class="text1">
+                    <span class="bold">2.Thông tin chúng tôi thu thập và cách chúng tôi sử dụng nó</span>
+                    <p>Chúng tôi thu thập địa chỉ email của bạn để liên lạc với bạn. Chúng tôi sử dụng thông tin này để trả lời bạn khi bạn có phản hồi về sản phẩm hoặc dịch vụ của chúng tôi. Ngoài ra, chúng tôi có thể gửi cho bạn một số thông tin tiếp thị để giới thiệu về một số tính năng mới của ứng dụng hoặc dịch vụ.</p>
+                    <p>Trong một số phần thực hành, bạn có thể được yêu cầu truy cập bộ nhớ ngoài hoặc micrô của thiết bị. Chúng tôi sử dụng bộ nhớ ngoài của thiết bị của bạn để lưu trữ hình ảnh, dữ liệu đã tải xuống, điều này sẽ giúp bạn mở chúng nhanh hơn.</p>
+                    <p>Với thông tin của bạn về các mạng, chúng tôi sử dụng thông tin này để kiểm tra trạng thái kết nối nếu bạn muốn tải lên, tải xuống hoặc đồng bộ hóa dữ liệu ứng dụng.</p>
+                </div>
+                <div class="text1">
+                    <span class="bold">3.Thay đổi chính sách bảo mật này</span>
+                    <p>Chúng tôi có toàn quyền cập nhật chính sách bảo mật này bất cứ lúc nào.</p>
+                    <p>Khi chúng tôi làm, chúng tôi sẽ đăng một thông báo trên trang chính của Trang web của chúng tôi.</p>
+                    <p>Chúng tôi khuyến khích bạn thường xuyên kiểm tra trang này xem có bất kỳ thay đổi nào để được thông báo về cách chúng tôi đang giúp bảo vệ thông tin cá nhân chúng tôi thu thập hay không.</p>
+                </div>
+                <div class="text1">
+                    <span class="bold">4.Chấp nhận các điều khoản</span>
+                    <p>Bằng cách sử dụng các ứng dụng của chúng tôi, bạn biểu thị sự chấp nhận chính sách này.</p>
+                    <p>Nếu bạn không đồng ý với chính sách này, vui lòng không sử dụng ứng dụng của chúng tôi.</p>
+                    <p>Việc bạn tiếp tục sử dụng ứng dụng sau khi đăng các thay đổi đối với chính sách này sẽ được coi là bạn chấp nhận những thay đổi đó.</p>
+                </div>
+                <div class="text1">
+                    <span class="bold">5.Liên hệ với chúng tôi</span>
+                    <p>Nếu bạn có bất kỳ câu hỏi nào về Chính sách quyền riêng tư của chúng tôi, các ứng dụng, vui lòng liên hệ với chúng tôi tại: admin@devpro.vn</p>
+                </div>
+            </div>
+        </div>
+        <div id="EN" class="contentEN">
+            <h2>Privacy Policy</h2>
+            <div class="text">
+                <div class="text1">
+                    <span class="bold">1.General</span>
+                    <p>To provide more good services and to help you to experience full features of our applications, we need to collect some information about you. This privacy policy is used for explaining how we collect, use and share your personal information. Depending on which services you use and access, you agree to the terms of our Privacy Policy.</p>
+                </div>
+                <div class="text1">
+                    <span class="bold">2.Information we collect and how we use it</span>
+                    <p>We collect your email address to communicate with you. We use this information to respond to you when you have feedback about our products or services. Besides, we may send you some marketing communications to introduce about some new features of applications or services.</p>
+                    <p>In some practice parts, you may be asked for accessing your device’s external storage or microphone. We use your device’s external storage to store downloaded images, data, which will help you open them more quickly.</p>
+                    <p>With your information about networks, we use this to check connection state if you want upload, download or sync app data.</p>
+                </div>
+                <div class="text1">
+                    <span class="bold">3.Changes to this privacy policy</span>
+                    <p>We have the discretion to update this privacy policy at any time.</p>
+                    <p>When we do, we will post a notification on the main page of our Site.</p>
+                    <p>We encourage you to frequently check this page for any changes to stay informed about how we are helping to protect the personal information we collect.</p>
+                </div>
+                <div class="text1">
+                    <span class="bold">4.Your acceptance of these terms</span>
+                    <p>By using our applications, you signify your acceptance of this policy.</p>
+                    <p>If you do not agree to this policy, please do not use our application.</p>
+                    <p>Your continued use of the application following the posting of changes to this policy will be deemed your acceptance of those changes.</p>
+                </div>
+                <div class="text1">
+                    <span class="bold">5.Contact us</span>
+                    <p>If you have any questions about our Privacy Policy, the applications, please contact us at: admin@devpro.vn</p>
+                </div>
+            </div>
+        </div>
+        <div class="bottom">
+            <div class="bottomL">
+                <img src="https://www.devpro.edu.vn/uploads/settings/1535530628.png" alt="Devpro Việt Nam">
+                <p>© 2018 DEV PRO. All rights reserved</p>
+            </div>
+            <div class="bottomR">
+                <ul>
+                    <li>Công ty cổ phần DevPro Việt Nam</li>
+                    <li>Địa chỉ: 147 Mai Dịch - Cầu Giấy - Hà Nội</li>
+                    <li>Số điện thoại: 0985.95.08.95</li>
+                    <li>Email: admin@devpro.vn</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+<script>
+    var VN = $("#VN");
+    var EN = $("#EN");
+    $(document).ready(function(){
+        $(".VN").click(function(){
+            $(".VN").removeClass('none');
+            $(".EN").removeClass('button');
+            $(".EN").addClass('none');
+            $(".VN").addClass('button');
+            EN.hide();
+            VN.show();
+        });
+        $(".EN").click(function(){
+            VN.hide();
+            EN.show();
+            $(".VN").removeClass('button');
+            $(".EN").removeClass('none');
+            $(".VN").addClass('none');
+            $(".EN").addClass('button');
+        });
+    });
+</script>
+</html>
