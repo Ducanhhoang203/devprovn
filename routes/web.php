@@ -44,7 +44,7 @@ Route::post('/logout', [AuthController::class, 'logout'])->name('logout'); // lo
 
 Route::get('/dashboard', [AuthController::class, 'dashboard'])->name('dashboard')->middleware('auth:admin'); // dashboard admin
 
-Route::get('/danh-muc-san-pham/{catgory_id}',[DanhmucController::class,'showcategory_about'])->name('showcategory_about');
+Route::get('/Lop-Hoc-DEVPROEDU/{catgory_id}',[DanhmucController::class,'showcategory_about'])->name('showcategory_about');
 Route::get('/khoa-hoc/{brand_id}',[BrandController::class,'showcategory_brand'])->name('showcategory_brand');
 Route::get('/chi-tiet-san-pham/{product_id}',[ProductController::class,'chi_tiet_san_pham'])->name('chi_tiet_san_pham');
 //route home

@@ -28,7 +28,7 @@
                                 <ul class="categoryname">
                                     <li>
                                         
-                                      <a href="{{ URL::to('/danh-muc-san-pham/'.$cate->catgory_id) }}">{{ $cate->catgory_name }}</a>
+                                      <a href="{{ URL::to('/Lop-Hoc-DEVPROEDU/'.$cate->catgory_id) }}">{{ $cate->catgory_name }}</a>
 
                                     </li>
                                     
