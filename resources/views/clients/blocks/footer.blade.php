@@ -58,11 +58,11 @@
                   
                     <div class="footer-widget footer-links ms-sm-5">
                         <div class="footer-title">
-                            <h5>Khóa Học mới</h5>
+                            <h5>Khóa Học Mới</h5>
                         </div>
                        <ul class="list-style-three">
                             @foreach ($product_ft as $key =>$pro)
-                                <li><a href="{{ url('/courses/'.$pro->product_id) }}">{{ $pro->product_name }}</a></li>
+                                <li><a href="{{ url('/courses/'.$pro->slug) }}">{{ $pro->product_name }}</a></li>
                            @endforeach
                            
                         </ul>

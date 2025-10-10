@@ -70,7 +70,7 @@
                         <ul class="list-style-three">
                             @foreach ($category as $dm)
                                 <li>
-                                    <a href="{{ url('/danh-muc-san-pham/' . $dm->catgory_id) }}">{{ $dm->catgory_name }}</a>
+                                    <a href="{{ url('/lop-hoc-tai-devproedu/' . $dm->catgory_id) }}">{{ $dm->catgory_name }}</a>
                                 </li>
                             @endforeach
                         </ul>

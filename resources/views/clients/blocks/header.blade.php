@@ -29,25 +29,25 @@
           "@type": "ListItem",
           "position": 4,
           "name": "Lập trình reactjs-full",
-          "item": "http://uat.devpro.edu.vn/courses/reactjs-full"
+          "item": "http://devpro.edu.vn/courses/reactjs-full"
         }
         {
           "@type": "ListItem",
           "position": 5,
           "name": "manual-test-kiem-thu",
-          "item": "http://uat.devpro.edu.vn/courses/manual-test-kiem-thu"
+          "item": "http://devpro.edu.vn/courses/manual-test-kiem-thu"
         }
         {
           "@type": "ListItem",
           "position": 6,
           "name": "Lập trình mobile-kotlin-full",
-          "item": "http://uat.devpro.edu.vn/courses/mobile-kotlin-full"
+          "item": "http://devpro.edu.vn/courses/mobile-kotlin-full"
         }
         {
           "@type": "ListItem",
           "position": 3,
           "name": "Lập trình khoa-auto-test",
-          "item": "http://uat.devpro.edu.vn/courses/khoa-auto-test"
+          "item": "http://devpro.edu.vn/courses/khoa-auto-test"
         }
 
       ]
