@@ -32,7 +32,7 @@ class HomeController extends Controller
         ->join('tbl_brand', 'tbl_brand.brand_id', '=', 'tbl_product.brand_id')
         ->where('product_status', 1)
         ->orderBy('tbl_product.product_id', 'desc')
-      
+        ->limit(6)
         ->get();
         
     $product_new = DB::table('tbl_product')
