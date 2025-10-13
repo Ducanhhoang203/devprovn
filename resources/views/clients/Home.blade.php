@@ -116,14 +116,17 @@
     position: relative;
 }
 
-.fixed-img img {
-    width: 90%;
-    height: 90%;
-    object-fit: cover;      /* ảnh vừa khung, không méo */
+.fixed-img img,
+.blog-item .image img,
+.destination-item .image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;    /* giữ tỷ lệ */
     display: block;
-    border-radius: inherit; /* ăn theo border-radius của khung cha */
-
+    border-radius: inherit;
+    image-rendering: -webkit-optimize-contrast; /* nét hơn trên mobile Safari */
 }
+
 .blog-item .btn-dangky {
     display: block;
     margin: 15px auto 0; /* auto sẽ tự căn giữa trong thẻ cha */
