@@ -157,7 +157,7 @@
                             </div>
                              <div class="content">
 
-                                <h5><a href="{{ URL::to('/courses/'.$pro->slug) }}">{{$pro->product_name }}</a></h5>
+                                <h5><a href="{{ URL::to('/khoahoc/'.$pro->slug) }}">{{$pro->product_name }}</a></h5>
                                 <span>{{ $pro->product_desc }}</span>
                             </div>
                             <div class="destination-footer">
@@ -307,7 +307,7 @@
                       <div class="col-xl-4 col-md-6">
                         <div class="blog-item" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
                             <div class="content">
-                                <a href="{{ URL::to('/courses/'.$new_pro->slug) }}" class="category">{{ $new_pro->product_name }}</a>
+                                <a href="{{ URL::to('/khoahoc/'.$new_pro->slug) }}" class="category">{{ $new_pro->product_name }}</a>
                                 <ul class="blog-meta">
                                    
                                     <li>

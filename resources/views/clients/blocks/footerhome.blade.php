@@ -148,7 +148,7 @@
               </div>
               <ul class="list-style-three">
                 @foreach ($product_ft as $pro)
-                  <li><a href="{{ url('/courses/'.$pro->slug) }}">{{ $pro->product_name }}</a></li>
+                  <li><a href="{{ url('/khoahoc/'.$pro->slug) }}">{{ $pro->product_name }}</a></li>
                 @endforeach
               </ul>
             </div>

@@ -81,7 +81,7 @@ Route::get('/edit-student/{id}',[StudentController::class, 'edit_student'])->nam
 Route::post('/update-student/{id}',[StudentController::class, 'update_student'])->name('update-student')->middleware('auth:admin');
 Route::get('/delete-student/{id}',[StudentController::class, 'delete_student'])->name('delete-student')->middleware('auth:admin');
 //chitietkhoahoc
-Route::get('/courses/{slug}', [ProductController::class, 'detail_product_by_slug'])->name('chitiet');
+Route::get('/khoahoc/{slug}', [ProductController::class, 'detail_product_by_slug'])->name('chitiet');
 Route::get('/add-chitietkhoahoc',[ChitietkhoahocController::class,'add_chitietkhoahoc'])->name('add-chitietkhoahoc')->middleware('auth:admin');
 route::get('/all-chitietkhoahoc',[ChitietkhoahocController::class,'all_chitietkhoahoc'])->name('all-chitietkhoahoc')->middleware('auth:admin'); 
 route::post('/save-chitietkhoahoc',[ChitietkhoahocController::class,'save_chitietkhoahoc'])->name('save-chitietkhoahoc')->middleware('auth:admin');
@@ -90,7 +90,7 @@ Route::post('/update-chitietkhoahoc/{id}',[ChitietkhoahocController::class, 'upd
 Route::get('/delete-chitietkhoahoc/{id}',[ChitietkhoahocController::class, 'delete_chitietkhoahoc'])->name('delete-chitietkhoahoc')->middleware('auth:admin');
 // web tinh chua co backend
 route::get('/DevProedu',[aboutController::class,'About1'])->name('about');
-Route::get('/courses',[CoursesController::class,'add_courses']);
+Route::get('/khoahoc',[CoursesController::class,'add_courses']);
 route::get('/hoidap',[FaqController::class,'index'])->name('faq');
 route::get('/event',[EventController::class,'index'])->name('Event');
 route::get('/gallery',[galleryController::class,'index'])->name('gallery');

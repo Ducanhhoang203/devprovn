@@ -219,7 +219,7 @@
                                     </div>
                                     <div class="content">
                                         <h6>
-                                            <a href="{{ url('/courses/'.$sanpham->slug) }}">{{ $sanpham->product_name }}</a>
+                                            <a href="{{ url('/khoahoc/'.$sanpham->slug) }}">{{ $sanpham->product_name }}</a>
                                         </h6>
                                        
                                     </div>
