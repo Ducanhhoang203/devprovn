@@ -230,7 +230,7 @@
                             </a>
                         </div>
                     </div>
-                    <div class="col-xl-7 col-lg-6" data-aos="fade-right" data-aos-duration="1500" data-aos-offset="50" style="background-color: #f30101">
+                    <div class="col-xl-7 col-lg-6" data-aos="fade-right" data-aos-duration="1500" data-aos-offset="50" >
                         <div class="about-us-image" >
                             @foreach ($about as $abouts)
                         @php
