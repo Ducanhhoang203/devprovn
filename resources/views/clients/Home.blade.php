@@ -13,6 +13,9 @@
  
 
 }
+body{
+    --primary-rgb: #E9E9E9;
+}
 
 .price {
     font-size: 22px;         /* chữ to hơn */
