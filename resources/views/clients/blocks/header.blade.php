@@ -62,7 +62,7 @@
     <!-- SEO Meta (import từ layouts.seo) -->
     @include('layouts.seo', [
         'title' => $title ?? 'DevproVN - Học lập trình chuyên nghiệp',
-        'description' => $description ?? 'Học lập trình PHP, Laravel, Java chuyên sâu cùng DevproVN. Khóa học thực chiến giúp bạn đi làm chỉ sau 3-6 tháng.',
+        'description' => $description ?? 'Học lập trình Khóa học thực chiến giúp bạn đi làm chỉ sau 3-6 tháng.',
         'keywords' => $keywords ?? 'học lập trình, devpro, học php, học laravel, khóa học devpro',
         'image' => $banner ? URL::to($banner->image) : asset('assets/images/default-banner.jpg')
     ])
@@ -201,13 +201,6 @@ h2{
                          <nav class="main-menu navbar-expand-lg">
     <div class="navbar-header">
         <div class="mobile-logo">
-            <a href="{{ URL::to('/') }}">
-                @if($footer_info2 && $footer_info2->logo_path)
-                    <img src="{{ asset('assets/images/logos/edu5.png') }}" alt="Logo devpro" title="Logo">
-                @else
-                    <img src="{{ URL::to('uploads/footer/default-logo.png') }}" alt="Logo devpro" title="Logo">
-                @endif
-            </a>
         </div>
 
                         <!-- Toggle Button -->
