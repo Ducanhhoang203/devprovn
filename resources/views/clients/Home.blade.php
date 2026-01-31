@@ -13,6 +13,7 @@
  
 
 }
+
 .price {
     font-size: 22px;         /* chữ to hơn */
     font-weight: bold;       /* in đậm */
