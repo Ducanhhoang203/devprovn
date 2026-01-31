@@ -74,7 +74,7 @@
                             </div>
                         </div>
                         <h5>
-                            <a href="{{ url('/courses/'.$pro->slug) }}">
+                            <a href="{{ url('/khoahoc/'.$pro->slug) }}">
                                 {{ $pro->product_name }}
                             </a>
                         </h5>

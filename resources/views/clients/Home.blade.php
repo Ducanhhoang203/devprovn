@@ -157,7 +157,7 @@
                             </div>
                              <div class="content">
 
-                                <h5><a href="{{ URL::to('/courses/'.$pro->slug) }}">{{$pro->product_name }}</a></h5>
+                                <h5><a href="{{ URL::to('/khoahoc/'.$pro->slug) }}">{{$pro->product_name }}</a></h5>
                                 <span>{{ $pro->product_desc }}</span>
                             </div>
                             <div class="destination-footer">
@@ -229,8 +229,8 @@
                             </a>
                         </div>
                     </div>
-                    <div class="col-xl-7 col-lg-6" data-aos="fade-right" data-aos-duration="1500" data-aos-offset="50">
-                        <div class="about-us-image">
+                    <div class="col-xl-7 col-lg-6" data-aos="fade-right" data-aos-duration="1500" data-aos-offset="50" style="background-color: #f30101">
+                        <div class="about-us-image" >
                             @foreach ($about as $abouts)
                         @php
                             $shapes = json_decode($abouts->shapes, true);
@@ -238,8 +238,8 @@
 
                         @if(is_array($shapes))
                             @foreach($shapes as $shape)
-                                <div class="shape">
-                                    <img src="{{ asset(  $shape) }}" alt="icon devpro">
+                                <div class="shape" >
+                                    <img  src="{{ asset(  $shape) }}" alt="icon devpro">
                                 </div>
                             @endforeach
                         @endif
@@ -307,7 +307,7 @@
                       <div class="col-xl-4 col-md-6">
                         <div class="blog-item" data-aos="fade-up" data-aos-duration="1500" data-aos-offset="50">
                             <div class="content">
-                                <a href="{{ URL::to('/courses/'.$new_pro->slug) }}" class="category">{{ $new_pro->product_name }}</a>
+                                <a href="{{ URL::to('/khoahoc/'.$new_pro->slug) }}" class="category">{{ $new_pro->product_name }}</a>
                                 <ul class="blog-meta">
                                    
                                     <li>

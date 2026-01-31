@@ -106,7 +106,7 @@
                 <div class="feature-item style-two">
                     <div class="icon"><i class="flaticon-booking"></i></div>
                     <div class="content">
-                        <h5><a href="{{ url('/courses/'.$pro->slug) }}">{{ $pro->product_name }}</a></h5>
+                        <h5><a href="{{ url('/khoahoc/'.$pro->slug) }}">{{ $pro->product_name }}</a></h5>
                         <p class="product-desc">{{ $pro->product_desc }}</p>
                     </div>
                 </div>

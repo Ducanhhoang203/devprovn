@@ -26,7 +26,7 @@
                             <img src="{{ asset('uploads/product/' . $pro->product_image) }}" alt="{{ $pro->product_name }}">
                         </div>
                         <div class="content">
-                            <a href="{{ url('/courses/' . $pro->slug) }}" class="category">{{ $pro->product_name }}</a>
+                            <a href="{{ url('/khoahoc/' . $pro->slug) }}" class="category">{{ $pro->product_name }}</a>
                             <h5 class="product_content">{{ $pro->product_desc }}</h5>
                             <ul class="blog-meta">
                                 <li>
@@ -87,7 +87,7 @@
                                     </div>
                                     <div class="content">
                                         <h6>
-                                            <a href="{{ url('/courses/' . $pro->slug) }}">{{ $pro->product_name }}</a>
+                                            <a href="{{ url('/khoahoc/' . $pro->slug) }}">{{ $pro->product_name }}</a>
                                         </h6>
                                         <span class="date">
                                             <i class="fas fa-money-bill"></i>

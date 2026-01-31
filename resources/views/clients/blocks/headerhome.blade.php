@@ -17,7 +17,7 @@
           "@type": "ListItem",
           "position": 2,
           "name": "Khóa học",
-          "item": "https://www.devpro.edu.vn/courses"
+          "item": "https://www.devpro.edu.vn/khoahoc"
         },
         {
           "@type": "ListItem",
