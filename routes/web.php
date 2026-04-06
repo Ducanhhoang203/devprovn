@@ -100,7 +100,7 @@ route::get('/blogsider',[BlogssiderController::class,'add_blogsider'])->name('bl
 route::get('/lienhedevpro',[ContacController::class,'index'])->name('contact');
 route::get('/Formdk',[formdk::class,'index'])->name('formdk');
 route::get('/formsummit',[SummitController::class,'index'])->name('formsummit');
-// quản lý giảng viên
+
 // Route::get('/',[ChitietkhoahocController::class,'index']);
 Route::get('/add-instructors',[InstructorController::class,'add_instructors'])->name('add-instructors')->middleware('auth:admin');
 route::get('/all-instructors',[InstructorController::class,'all_instructors'])->name('all-instructors')->middleware('auth:admin'); 
